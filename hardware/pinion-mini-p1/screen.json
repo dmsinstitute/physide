@@ -1,0 +1,17 @@
+{
+  "revision": "pinion-pilot-p1",
+  "aircraft_parts_usd": "314.93",
+  "parts_cap_usd": 325,
+  "ground_equipment_allowance_usd": "449.98",
+  "aircraft_and_ground_equipment_usd": "764.91",
+  "airborne_mass_allocation_g": 185,
+  "selection_margin_to_240_g": 55,
+  "maximum_planned_full_pack_v": "12.6",
+  "maximum_screened_pack_v": "13.05",
+  "catalog_typical_regulator_w": "12.5",
+  "minimum_bench_load_w": "10.2125",
+  "required_regulator_w": 10,
+  "bench_fit_and_power_checks_passed": null,
+  "flight_and_recording_checks_passed": null,
+  "physical_validation": false
+}

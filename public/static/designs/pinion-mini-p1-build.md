@@ -1,0 +1,59 @@
+# Pinion Mini P1
+
+A repairable 3-inch FPV prototype for short flights and stabilized onboard video. P1 uses the standard DarwinFPV BabyApe III airframe and flight system, with a separately regulated DJI O4 video system. The original Pinion Mini concept uses a different layout. P1 gives the project a flyable baseline to measure before designing a custom frame. There is no GNSS, position hold, or return to home in this configuration.
+
+The parts are specified for a first bench build. Physical fit, weight, power, and flight results are still open. The editable Franklin model locates the purchased components and wiring. Its frame and mount surfaces are approximate and must never be cut from the package.
+
+## Parts and cost
+
+| Qty | Order specification | USD | Flight mass allocation |
+| ---: | --- | ---: | ---: |
+| 1 | DarwinFPV BabyApe III Standard 3-inch **Without O4, ELRS 2.4 GHz**, with two 3S 500 mAh packs and two spare-prop packs. Variant `46100971684015` | $132.99 | 150 g including one battery |
+| 1 | DJI O4 Air Unit **standard**, `CP.FP.00000229.01`, with camera, coax, antenna and harness | $139.99 | 12 g |
+| 1 | Pololu D24V22F5, `#2858`, 5 V buck | $26.95 | 5 g |
+| 1 lot | Small-gauge stranded harness wire, heat shrink, insulating pad, ties, and any missing factory O4 mount hardware | $15.00 allowance | 18 g |
+| | **Aircraft and spares** | **$314.93** | **185 g allocated** |
+
+The kit bundles 1104 5000 KV motors, Gemfan 3016 props and the factory all-in-one flight controller, ESC and receiver. The 185 g total is a selection allowance. The bench target is at most 240 g, and the aircraft must weigh less than 250 g ready to fly. Reallocate $84.93 from the shared $800 project reserve to keep the eight-stage planned total at $8,945, with $715.07 left in reserve. [Donor and spare options](https://darwinfpv.com/products/darwinfpv-babyape-%E2%85%B2-3-inch-freestyle-fpv-drone?variant=46100971684015) · [Manufacturer lineup](https://darwinfpv.com/pages/babyape-%E2%85%B2-series-lineup) · [O4 listing](https://www.getfpv.com/dji-o4-air-unit.html) · [Pololu regulator](https://www.pololu.com/product/2858)
+
+Ground gear allowance from scratch is $449.98, or **$764.91 combined**, before tax, shipping and bench tools. Allow $90 for a RadioMaster Pocket **ELRS** with compatible 18650 cells, $269.99 for Goggles N3, $75 for an ISDT 608AC and $14.99 for the DarwinFPV **3S** OneLink adapter board `06.03.0007`. Reuse compatible gear if available. Allow up to $325 for aircraft parts. The matched factory frame and motors let the first build focus on packaging, video power and flight measurements. For aerial footage alone, a ready-to-fly camera drone avoids this build and its ground equipment. [RadioMaster Pocket](https://radiomasterrc.com/products/pocket-radio-controller-m2) · [Goggles N3](https://www.getfpv.com/dji-goggles-n3.html) · [ISDT 608AC manual](https://www.isdt.co/down/pdf/608AC_EN.pdf) · [OneLink adapter](https://darwinfpv.com/products/darwinfpv-onelink-2s-3s-4s-battery-parallel-charger)
+
+## Incoming inspection and dry fit
+
+Have a 0.1 g scale, calipers, multimeter, current-limited 0–15 V bench supply rated for at least 3 A, adjustable electronic load, cooling fan, soldering tools and the correct drivers. A 0.1 g scale is useful for logging the incremental mass from each change.
+
+1. Unbox with the props removed. Photograph the AIO board marking and connector side, frame mounts, and battery label. Confirm the factory O4 camera and VTX mount pieces, the XT30 connector, and the included OneLink battery SKU `06.02.0021`. Set aside the second pack and spare prop sets. If mount pieces are absent, get the matching Standard 3-inch factory mount before proceeding. Darwin also provides its own front and O4 camera TPU files. [Stock frame and mounts](https://darwinfpv.com/products/babyape-%E2%85%B2-3-inch-freestyle-fpv-drone-frame) · [Factory firmware and mount files](https://darwinfpv.com/blogs/news/babyape-%E2%85%B2-support) · [OneLink pack](https://darwinfpv.com/products/darwinfpv-onelink-3s-500mah-lipo-battery)
+2. Keep the factory FC, motor, and battery positions. Place the DJI camera in the front O4 holder and the VTX on the dedicated carrier, with airflow over the module and service access to USB. The camera body and bare VTX are 13.44 × 12.36 × 16.50 mm and 30 × 30 × 6 mm respectively. Check screw engagement with the supplied hardware and measure the actual coax route against DJI's 50 mm cable. Use the stock cage for the battery, and keep the XT30 and antenna leads secured well inside the body. [DJI dimensions](https://www.dji.com/o4-air-unit/specs) · [DJI installation video](https://www.youtube.com/watch?v=2y9qqzozqFM)
+3. Place the 17.8 × 17.8 × 8 mm regulator where its board can be insulated from carbon and hardware, with air around it and access to its leads. Keep it clear of antenna feedlines and battery insertion. Hand-sweep all four correct propellers with the pack physically disconnected, then remove them again. Require at least 3 mm between a gently flexed blade and any fixed part or retained cable. The native model has approximate component locations. Use the actual chassis to choose the regulator mount. [Pololu regulator dimensions](https://www.pololu.com/product/2858/specs)
+4. Charge one pack at a time. For the bundled OneLink type, connect the **3S** OneLink adapter power and balance leads to the 608AC per their manuals, and occupy a single adapter port. Confirm the pack label, cell chemistry, indicated polarity, per-cell readings and detected 3S count. For a verified 3S 500 mAh LiPo with a 4.20 V charge limit, use 3S LiPo balance mode and at most 0.5 A, or the label's lower limit. Pause if the label or connector differs. [OneLink adapter](https://darwinfpv.com/products/darwinfpv-onelink-2s-3s-4s-battery-parallel-charger) · [Charger manual](https://www.isdt.co/down/pdf/608AC_EN.pdf)
+
+## Harness
+
+Use the factory battery input pads as a low-current takeoff for the video branch while retaining the original propulsion wiring. Verify pad identity and polarity against the board in hand. Use 24 AWG stranded wire for the short regulator harness. Provide strain relief on both ends and insulate exposed joints from conductive carbon. Regulator and DJI grounds are common through the regulator. Leave the AIO and regulator positive outputs isolated.
+
+| From | To | Function |
+| --- | --- | --- |
+| Factory battery positive pad | Pololu VIN | Unregulated 3S for video branch |
+| Factory battery negative pad | Pololu GND | Common return |
+| Pololu VOUT | DJI red VCC | Dedicated 5 V |
+| Pololu GND | DJI black GND | Video power return |
+| AIO TX2, if the factory O4 pinout matches | DJI white RX | MSP / DisplayPort and FC arming state |
+| AIO RX2, if the factory O4 pinout matches | DJI gray TX | MSP / DisplayPort return |
+| DJI yellow S.Bus and brown signal ground | Individually insulate | ELRS handles flight controls. Common signal return uses the already connected black ground. |
+
+Verify the exact O4 harness with the DJI pinout and the board revision's factory pinout before soldering UART wires. Darwin’s O4 factory configuration for DARWINF4SX1280HD on Betaflight 4.4.2 puts MSP and DisplayPort on UART2. Compare `version`, `resource` and `serial` with the actual unit and use that config as a reference. Keep the receiver configuration intact. A spare UART with working DJI telemetry is a flight gate for P1. A failed match is a bench finding to resolve before flight. [Darwin O4 factory CLI](https://cdn.shopify.com/s/files/1/0585/5841/5023/files/BabyApe_III_O4_4.4.2.txt?v=1764138315) · [DJI pinout and supply requirements](https://dl.djicdn.com/downloads/DJI_O4_Air_Unit_Series/UM/DJI_O4_Air_Unit_Series_User_Manual_v1.0_en.pdf)
+
+## Bench release
+
+1. With battery, O4 and props removed, inspect the harness for polarity, shorts and unintended connections. Use a current-limited supply to check the regulator at the harness connector with O4 still disconnected. Log no-load and 2.15 A output at both 12.6 V and 10.5 V input. Require 4.75–5.25 V throughout and no shutdown during a three-minute, 2.15 A load at each input with representative bench airflow. Check that the installed regulator and loaded wiring remain stable. 12.5 W is the regulator's nominal catalogue rating. The bench load checks whether this installation delivers the DJI supply requirement. [Pololu electrical and thermal specs](https://www.pololu.com/product/2858) · [DJI user manual](https://dl.djicdn.com/downloads/DJI_O4_Air_Unit_Series/UM/DJI_O4_Air_Unit_Series_User_Manual_v1.0_en.pdf)
+2. Save the original Betaflight `version` and `diff all` with props off. Connect DJI camera and antenna before applying power to the DJI VTX. Use a fan across the module, bind and update the goggles and O4 as DJI directs, and check live view and a playable local recording. Assign MSP / DisplayPort to the verified UART following the installed Betaflight version's instructions. Check the voltage overlay against a multimeter and the FC arm state in the goggles. Confirm that video remains stable through arming, motor start, and disarm with props off. [DJI support](https://www.dji.com/support/product/o4-air-unit) · [Betaflight setup](https://betaflight.com/docs/wiki/getting-started/setup-guide)
+3. Match the transmitter's ELRS major version to the actual receiver. Confirm channel direction, arm and disarm, motor order and direction, and receiver-loss **Drop** with props off. Verify motors stop and stay stopped until deliberate re-arm after the link comes back. Save the new configuration alongside the original. [Betaflight failsafe](https://betaflight.com/docs/wiki/guides/current/Failsafe)
+4. Disconnect power. Install the correct handed props for the verified motor configuration. Recheck antenna retention, fasteners, harness, battery insertion, full prop clearance and final mass with one charged flight pack attached. Photograph the complete craft on the scale. Any failed or missing check keeps the aircraft on the bench.
+
+## First flight and decision
+
+Use a permitted open field, calm conditions, and an experienced FPV pilot. The pilot or co-located visual observer must maintain visual line of sight as applicable. Confirm the flight purpose, airspace and local requirements first. In the U.S. the weight-based registration exception applies to aircraft at or below 250 g flown exclusively under the recreational exception. [FAA recreational flight rules](https://www.faa.gov/uas/recreational_flyers) · [FAA registration](https://www.faa.gov/uas/getting_started/register_drone)
+
+Start with a 30-second low hover and land. Inspect the frame, propellers, retention and wiring and review the recording. Repeat with a 60-second pass close to the pilot. Stop for an unexpected warning, unstable behavior, video loss or damaged hardware. Start with 4K/60, 16:9, the standard lens angle and RockSteady on. Check the exported video for continuous playback, unacceptable vibration or horizon movement. Record flight time, minimum loaded voltage, landed per-cell voltages, and any thermal or link warnings on each flight. Land conservatively with a visible battery-voltage indication, using the pack maker's limits. [DJI recording settings](https://www.dji.com/o4-air-unit/specs)
+
+Keep this architecture if it stays under the weight and parts-cost limits, passes the bench checks, and completes three clean short flights including one usable stabilized recording and one three-minute flight with reserve. Treat three minutes as a decision threshold to test, never as a flight-time prediction. If the pilot fails, use the log to decide whether mass, heat, link, vibration or endurance warrants changing hardware. Record evidence in `acceptance.json`. Return-to-home remains a separate requirement with different hardware and testing.

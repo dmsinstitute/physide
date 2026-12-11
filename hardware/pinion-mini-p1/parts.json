@@ -1,0 +1,89 @@
+{
+  "revision": "pinion-pilot-p1",
+  "purpose": "Repairable short-range recreational HD FPV field prototype",
+  "physical_validation": false,
+  "parts": [
+    {
+      "name": "DarwinFPV BabyApe III Standard 3-inch Without O4, ELRS 2.4 GHz",
+      "supplier_variant": "46100971684015",
+      "sku": "01.27.001/06.02.0021/07.01.0000",
+      "included": "Airframe, factory F411 15 A AIO and ELRS receiver, 1104 5000 KV motors, Gemfan 3016 props, two DarwinFPV OneLink 3S 500 mAh XT30 packs (06.02.0021) and two spare-prop packs",
+      "price_usd": 132.99,
+      "price_status": "supplier listing snapshot",
+      "airborne_mass_allowance_g": 150,
+      "source": "https://darwinfpv.com/products/darwinfpv-babyape-%E2%85%B2-3-inch-freestyle-fpv-drone?variant=46100971684015"
+    },
+    {
+      "name": "DJI O4 Air Unit, standard non-Pro",
+      "sku": "CP.FP.00000229.01",
+      "price_usd": 139.99,
+      "price_status": "in-stock supplier listing snapshot",
+      "airborne_mass_allowance_g": 12,
+      "source": "https://www.getfpv.com/dji-o4-air-unit.html"
+    },
+    {
+      "name": "Pololu D24V22F5 5 V/2.5 A buck regulator",
+      "sku": "2858",
+      "price_usd": 26.95,
+      "price_status": "supplier listing snapshot",
+      "airborne_mass_allowance_g": 5,
+      "source": "https://www.pololu.com/product/2858"
+    },
+    {
+      "name": "Insulation, strain relief, O4 mounting hardware and harness consumables",
+      "price_usd": 15,
+      "price_status": "allowance",
+      "airborne_mass_allowance_g": 18
+    }
+  ],
+  "aircraft_budget_cap_usd": 325,
+  "mass_budget": {
+    "design_target_g": 240,
+    "hard_limit_exclusive_g": 250
+  },
+  "electrical": {
+    "pack_series_cells": 3,
+    "pack_capacity_mah": 500,
+    "nominal_cell_v": 3.7,
+    "full_cell_v": 4.2,
+    "minimum_planned_bus_v": 10.5,
+    "regulator_output_v": 5,
+    "regulator_catalog_typical_max_a": 2.5,
+    "air_unit_required_supply_w": 10,
+    "regulator_catalog_input_min_v": 5.3,
+    "regulator_catalog_input_max_v": 36,
+    "maximum_screened_cell_v": 4.35,
+    "bench_output_tolerance_v": 0.25,
+    "bench_load_a": 2.15,
+    "bench_load_duration_s": 180
+  },
+  "ground_equipment": [
+    {
+      "name": "RadioMaster Pocket ELRS 2.4 GHz with two compatible 18650 cells",
+      "price_allowance_usd": 90,
+      "source": "https://radiomasterrc.com/products/pocket-radio-controller-m2"
+    },
+    {
+      "name": "DJI Goggles N3",
+      "price_allowance_usd": 269.99,
+      "source": "https://www.getfpv.com/dji-goggles-n3.html"
+    },
+    {
+      "name": "ISDT 608AC 3S-capable balance charger",
+      "price_allowance_usd": 75,
+      "source": "https://www.isdt.co/608ac.html?lang=en",
+      "supplier": "https://isdtshop.com/products/isdt-608ac"
+    },
+    {
+      "name": "DarwinFPV OneLink 3S host-charger adapter, use one port only",
+      "sku": "06.03.0007",
+      "price_allowance_usd": 14.99,
+      "source": "https://darwinfpv.com/products/darwinfpv-onelink-2s-3s-4s-battery-parallel-charger"
+    }
+  ],
+  "exclusions": [
+    "Shipping and tax",
+    "Bench equipment and tools",
+    "Labor"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "revision": "pinion-pilot-p1",
+  "physical_validation": false,
+  "builder": null,
+  "aircraft_serial_or_photo": null,
+  "board_marking_and_revision": null,
+  "battery_label_and_balance_readings": null,
+  "factory_and_released_betaflight_configurations": null,
+  "bench": {
+    "mount_and_wire_retention_pass": null,
+    "minimum_prop_clearance_mm": null,
+    "ready_to_fly_mass_g": null,
+    "aircraft_parts_cost_usd": null,
+    "harness_polarity_isolation_pass": null,
+    "regulator_measurements": [
+      {"input_v": 12.6, "unloaded_output_v": null, "output_v_at_2_15_a": null, "180_second_load_pass": null},
+      {"input_v": 10.5, "unloaded_output_v": null, "output_v_at_2_15_a": null, "180_second_load_pass": null}
+    ],
+    "osd_uart_and_battery_overlay_pass": null,
+    "props_off_motor_order_direction_arm_and_drop_pass": null,
+    "no_video_reset_at_motor_start_pass": null,
+    "playable_bench_recording": null
+  },
+  "flight_records": [],
+  "flight_record_fields": [
+    "date_and_conditions", "duration_s", "minimum_loaded_pack_v",
+    "landed_cell_v", "flight_or_link_warnings", "postflight_inspection",
+    "usable_stabilized_recording_path"
+  ],
+  "pilot_acceptance": null
+}
