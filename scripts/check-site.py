@@ -43,7 +43,10 @@ def verify_archive(directory, entry):
     data = path.read_bytes()
     assert len(data) == entry["package"]["bytes"]
     assert hashlib.sha256(data).hexdigest() == entry["package"]["sha256"]
-    cached = ROOT / "hardware" / "small-drone-v0.1"
+    is_wren = entry["id"] == "wren-4"
+    source = ROOT / "hardware" / (
+        "small-drone-v0.1" if is_wren else f"{entry['id']}-v0.1"
+    )
     with ZipFile(io.BytesIO(data)) as archive:
         assert archive.testzip() is None
         manifest = json.loads(archive.read("device-manifest.json"))
@@ -53,7 +56,21 @@ def verify_archive(directory, entry):
             member = PurePosixPath(file.filename)
             assert not member.is_absolute() and ".." not in member.parts
             assert (file.external_attr >> 16) & 0o170000 != 0o120000
-            assert (cached.joinpath(*member.parts)).read_bytes() == archive.read(file)
+            if is_wren:
+                assert source.joinpath(*member.parts).read_bytes() == archive.read(file)
+        assert set(archive.namelist()) - {"device-manifest.json"} == set(manifest["files"])
+        for member, expected in manifest["files"].items():
+            content = archive.read(member)
+            assert len(content) == expected["bytes"]
+            assert hashlib.sha256(content).hexdigest() == expected["sha256"]
+        if not is_wren:
+            assert not manifest["evidence"]["build_ready"]
+            assert not manifest["evidence"]["fab_ready"]
+            native = json.loads((source / "assembly.document.json").read_text())
+            assembly = json.loads(archive.read("shop-package/assembly.json"))
+            # Device export attaches its generated traveler to the assembly.
+            assembly["parameter_records"].pop("assembly_traveler", None)
+            assert assembly == native["assembly"]
     return data
 
 
@@ -71,10 +88,15 @@ def main():
         data = verify_archive(DESIGNS, entry)
         assert (DESIGNS / entry["preview"]["url"]).is_file()
         assert (DESIGNS / entry["assembly_guide_url"]).is_file()
-        with ZipFile(DESIGNS / "hwr-starter.zip") as starter:
-            assert starter.testzip() is None
-            assert starter.read(entry["package"]["url"]) == data
-    print("Static routes, catalog, source files, and download checksums passed.")
+        if entry["id"] == "wren-4":
+            with ZipFile(DESIGNS / "hwr-starter.zip") as starter:
+                assert starter.testzip() is None
+                assert starter.read(entry["package"]["url"]) == data
+    budget = json.loads((DESIGNS / "robot-line-budget.json").read_text())
+    assert sum(budget["stages_usd"].values()) == budget["parts_usd"]
+    assert budget["parts_usd"] + budget["reserve_usd"] == budget["planned_total_usd"]
+    assert budget["planned_total_usd"] < budget["cap_exclusive_usd"]
+    print("Static routes, catalog, source files, budget, and download checksums passed.")
 
 
 if __name__ == "__main__":

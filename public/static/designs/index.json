@@ -20,6 +20,139 @@
         "bytes": 2946756,
         "sha256": "fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6"
       }
+    },
+    {
+      "id": "pinion-mini",
+      "title": "Extra Small Drone v0.1",
+      "summary": "Compact quadcopter packaging around a 240 g design target.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/pinion-mini.html",
+      "assembly_guide_url": "pinion-mini-v0-1.md",
+      "preview": {
+        "url": "pinion-mini-v0-1.png",
+        "alt": "Extra Small Drone envelope assembly diagram"
+      },
+      "package": {
+        "url": "5927a61d96406903be30134ad06612f9e1473b4e73bd4fb5727686861df41731.fdev.zip",
+        "bytes": 25274,
+        "sha256": "5927a61d96406903be30134ad06612f9e1473b4e73bd4fb5727686861df41731"
+      }
+    },
+    {
+      "id": "actuator-bench",
+      "title": "Shared Actuator Bench v0.1",
+      "summary": "Reusable fixture for S, M and L actuator prototypes.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/actuator-bench.html",
+      "assembly_guide_url": "actuator-bench-v0-1.md",
+      "preview": {
+        "url": "actuator-bench-v0-1.png",
+        "alt": "Shared Actuator Bench envelope assembly diagram"
+      },
+      "package": {
+        "url": "9421b97c1c36d8d922907d6abaebc8786de74b3754ffd32c4bacbc4ef0bd208f.fdev.zip",
+        "bytes": 24410,
+        "sha256": "9421b97c1c36d8d922907d6abaebc8786de74b3754ffd32c4bacbc4ef0bd208f"
+      }
+    },
+    {
+      "id": "shared-arm",
+      "title": "Shared 10 kg Arm v0.1",
+      "summary": "Six-axis arm with 600 mm reach to the nominal load center.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/shared-arm.html",
+      "assembly_guide_url": "shared-arm-v0-1.md",
+      "preview": {
+        "url": "shared-arm-v0-1.png",
+        "alt": "Shared 10 kg Arm envelope assembly diagram"
+      },
+      "package": {
+        "url": "f716c9dbd365e646730dbc68ccdf3dfe7ced12ed9225ed3659e54c9ec7e8bcb1.fdev.zip",
+        "bytes": 24166,
+        "sha256": "f716c9dbd365e646730dbc68ccdf3dfe7ced12ed9225ed3659e54c9ec7e8bcb1"
+      }
+    },
+    {
+      "id": "wheeled-dog",
+      "title": "Wheeled-Leg Dog v0.1",
+      "summary": "Four wheel pods on reusable two-pitch-axis leg layouts with room for optional abduction.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/wheeled-dog.html",
+      "assembly_guide_url": "wheeled-dog-v0-1.md",
+      "preview": {
+        "url": "wheeled-dog-v0-1.png",
+        "alt": "Wheeled-Leg Dog envelope assembly diagram"
+      },
+      "package": {
+        "url": "8ccdcccd152c270a90baa06d8b291a15cc64cf15527f52e799e25511ab097799.fdev.zip",
+        "bytes": 25212,
+        "sha256": "8ccdcccd152c270a90baa06d8b291a15cc64cf15527f52e799e25511ab097799"
+      }
+    },
+    {
+      "id": "dog-with-arm",
+      "title": "Dog With Arm v0.1",
+      "summary": "Common 10 kg target arm and raised front dock on the wheeled dog.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/dog-with-arm.html",
+      "assembly_guide_url": "dog-with-arm-v0-1.md",
+      "preview": {
+        "url": "dog-with-arm-v0-1.png",
+        "alt": "Dog With Arm envelope assembly diagram"
+      },
+      "package": {
+        "url": "b7d2a3d8aa439c44d931f304cfd0ecab294d314cf810b131a10eee305856974f.fdev.zip",
+        "bytes": 27817,
+        "sha256": "b7d2a3d8aa439c44d931f304cfd0ecab294d314cf810b131a10eee305856974f"
+      }
+    },
+    {
+      "id": "centaur",
+      "title": "Centaur v0.1",
+      "summary": "Two interchangeable arms and a fixed torso on the wheeled base.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/centaur.html",
+      "assembly_guide_url": "centaur-v0-1.md",
+      "preview": {
+        "url": "centaur-v0-1.png",
+        "alt": "Centaur envelope assembly diagram"
+      },
+      "package": {
+        "url": "2b0b9b0fdee8f98f009ef5b34ad35ec2c3229ad6c76f2fd713b002e390068265.fdev.zip",
+        "bytes": 29352,
+        "sha256": "2b0b9b0fdee8f98f009ef5b34ad35ec2c3229ad6c76f2fd713b002e390068265"
+      }
+    },
+    {
+      "id": "humanoid",
+      "title": "Humanoid v0.1",
+      "summary": "Biped lower body with the same torso and interchangeable arms.",
+      "version": "0.1.0",
+      "author": "DMS Institute",
+      "physical_validation": false,
+      "page_url": "robot-drafts/humanoid.html",
+      "assembly_guide_url": "humanoid-v0-1.md",
+      "preview": {
+        "url": "humanoid-v0-1.png",
+        "alt": "Humanoid envelope assembly diagram"
+      },
+      "package": {
+        "url": "90cf61c09b036215c871bcb8a1c7897b70a37c90de7b5ced7337c6de1dd05386.fdev.zip",
+        "bytes": 29180,
+        "sha256": "90cf61c09b036215c871bcb8a1c7897b70a37c90de7b5ced7337c6de1dd05386"
+      }
     }
   ]
 }

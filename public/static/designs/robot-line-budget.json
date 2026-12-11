@@ -1,0 +1,25 @@
+{
+  "stages_usd": {
+    "extra_small_drone": 230,
+    "small_drone": 100,
+    "bench": 495,
+    "arm": 1065,
+    "dog": 2570,
+    "dog_with_arm": 140,
+    "centaur": 1465,
+    "humanoid": 2080
+  },
+  "parts_usd": 8145,
+  "reserve_usd": 800,
+  "planned_total_usd": 8945,
+  "cap_exclusive_usd": 9000,
+  "two_axis_leg_option_unqualified": true,
+  "shared_electronics_sled_unqualified": true,
+  "excludes": [
+    "labor",
+    "tools",
+    "tax",
+    "shipping",
+    "purchased reference units"
+  ]
+}

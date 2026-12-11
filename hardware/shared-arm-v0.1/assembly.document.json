@@ -1,0 +1,852 @@
+{
+  "analysis": null,
+  "assembly": {
+    "allowed_contacts": [],
+    "constraint_records": [],
+    "description": "Six-axis arm with 600 mm reach to the nominal load center. Concept only. Output drives, parts tolerances, load retention, low-speed thermal capacity and lift tests are open.",
+    "free_standing": false,
+    "id": "shared-arm",
+    "instances": [
+      {
+        "instance_id": "arm_dock",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_dock",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Dock",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "to_arm_shoulder_yaw",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.025,
+                0.14,
+                0.14
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  -0.0125,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": {
+          "position_m": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "arm_shoulder_yaw",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_shoulder_yaw",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Shoulder Yaw",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_shoulder_pitch",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  1.5707963267948966
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.14,
+                0.14,
+                0.06
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.04999999999999999
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_shoulder_pitch",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_shoulder_pitch",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Shoulder Pitch",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  1.5707963267948966,
+                  1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_upper_arm_roll",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.13,
+                0.13,
+                0.13
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_upper_arm_roll",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_upper_arm_roll",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Upper Arm Roll",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_elbow_pitch",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.27,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  1.5707963267948966
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#327bb3",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.27,
+                0.06,
+                0.04
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.135,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_elbow_pitch",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_elbow_pitch",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Elbow Pitch",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  1.5707963267948966,
+                  1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_wrist_pitch",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22999999999999998,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  1.5707963267948966
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#327bb3",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.22999999999999998,
+                0.05,
+                0.03
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.11499999999999999,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_wrist_pitch",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_wrist_pitch",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Wrist Pitch",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  1.5707963267948966,
+                  1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_wrist_roll",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.075,
+                0.075,
+                0.075
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_wrist_roll",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_wrist_roll",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Wrist Roll",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_tote_capture_tool",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.07499999999999996,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.055,
+                0.06,
+                0.06
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.04500000000000004,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_tote_capture_tool",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "shared-arm.arm_tote_capture_tool",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm Tote Capture Tool",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.05,
+                0.11,
+                0.035
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      }
+    ],
+    "mates": [
+      {
+        "child": "arm_shoulder_yaw",
+        "child_port": "root",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.57,
+          1.57
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_dock",
+        "parent_port": "to_arm_shoulder_yaw",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_shoulder_pitch",
+        "child_port": "root",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.2,
+          1.2
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_shoulder_yaw",
+        "parent_port": "to_arm_shoulder_pitch",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_upper_arm_roll",
+        "child_port": "root",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.57,
+          1.57
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_shoulder_pitch",
+        "parent_port": "to_arm_upper_arm_roll",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_elbow_pitch",
+        "child_port": "root",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.8,
+          0.15
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_upper_arm_roll",
+        "parent_port": "to_arm_elbow_pitch",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_wrist_pitch",
+        "child_port": "root",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.2,
+          1.2
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_elbow_pitch",
+        "parent_port": "to_arm_wrist_pitch",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_wrist_roll",
+        "child_port": "root",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.57,
+          1.57
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_wrist_pitch",
+        "parent_port": "to_arm_wrist_roll",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_tote_capture_tool",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_wrist_roll",
+        "parent_port": "to_arm_tote_capture_tool",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "name": "Shared 10 kg Arm v0.1",
+    "parameter_records": {},
+    "requirement_records": []
+  },
+  "author": "DMS Institute",
+  "content_sha256": "811b8d278ef4953600813e77ca53ea4ec0786ca84dbf22bfa2c7f2365c8078d4",
+  "created_utc": "2026-12-11T00:00:00Z",
+  "document_id": "shared-arm-v0-1",
+  "notes": "Six-axis arm with 600 mm reach to the nominal load center. Concept only. Output drives, parts tolerances, load retention, low-speed thermal capacity and lift tests are open.",
+  "revision": 1,
+  "schema_version": "1.0",
+  "specification": null
+}

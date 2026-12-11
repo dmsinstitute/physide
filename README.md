@@ -1,8 +1,8 @@
 # PhysIDE
 
 This repository contains the public PhysIDE website, its browser-based Drones
-configurator, the Hardware Repository catalog, and the published Small Drone
-v0.1 design. [Franklin Studio](https://github.com/dmsinstitute/franklin) is the
+configurator, the Hardware Repository catalog, and the published robot roadmap designs,
+including Small Drone v0.1. The other roadmap packages are concept drafts. [Franklin Studio](https://github.com/dmsinstitute/franklin) is the
 separate local editor and verification system.
 
 ## Run a local copy
