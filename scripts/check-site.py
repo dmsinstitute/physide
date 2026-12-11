@@ -84,7 +84,14 @@ def main():
     catalog = json.loads((DESIGNS / "index.json").read_text())
     assert catalog["schema"] == "physide.hwr.v0.1"
     assert catalog["designs"]
+    grid = (PUBLIC / "designs/index.html").read_text()
     for entry in catalog["designs"]:
+        preview_name = entry["preview"]["url"]
+        preview = (DESIGNS / preview_name).read_bytes()
+        assert preview.startswith(b"RIFF") and preview[8:12] == b"WEBP"
+        assert f'src="/static/designs/{preview_name}"' in grid
+        if entry["id"] != "wren-4":
+            assert preview_name in (DESIGNS / entry["page_url"]).read_text()
         data = verify_archive(DESIGNS, entry)
         assert (DESIGNS / entry["preview"]["url"]).is_file()
         assert (DESIGNS / entry["assembly_guide_url"]).is_file()

@@ -52,3 +52,20 @@ physical validation.
 The site code and the included project-authored hardware release use
 [Apache-2.0](LICENSE). Third-party fonts and model-viewer keep their own licenses
 alongside the corresponding assets.
+
+## Refresh the hardware catalog renders
+
+The catalog uses lit renders of the published Franklin assemblies. Cosmetic
+presentation details and posed joints are illustrative. The archived
+assemblies, performance claims and validation statuses are independent.
+
+Use a Python environment with Franklin and Pillow installed, and Blender on
+the PATH. Run from this checkout:
+
+```sh
+render_work=$(mktemp -d)
+python scripts/export-hwr-scenes.py "$render_work/scenes"
+blender -b --python-exit-code 1 -P scripts/render-hwr.py -- "$render_work/scenes" "$render_work/renders"
+python scripts/update-hwr-renders.py "$render_work/renders"
+python scripts/check-site.py
+```

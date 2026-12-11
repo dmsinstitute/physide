@@ -203,6 +203,14 @@
 .design-copy p { margin: .2rem 0; color: var(--muted); }
 .design-copy .design-status { font-size: .82rem; margin: .75rem 0 0; }
 .design-author { margin: 0; padding: .15rem 1.2rem 1rem; color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; }
+.hwr-product { max-width: 76rem; }
+.hwr-product-head { padding-bottom: clamp(1.4rem, 3vw, 2.3rem); }
+.hwr-product-head h1 { margin-bottom: .7rem; }
+.hwr-product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.35rem; margin-top: 1.45rem; }
+.hwr-product-shot { margin: 0 0 clamp(2rem, 5vw, 4rem); }
+.hwr-product-shot img { display: block; width: 100%; height: auto; border-radius: 8px; background: #394555; }
+.hwr-product-shot figcaption { margin-top: .7rem; color: var(--muted); font-size: .88rem; }
+.design-tile img { aspect-ratio: 8 / 5; object-fit: cover; }
 .breadcrumb { margin: 0 0 1rem; font-size: .92rem; }
 .submission-main { max-width: 44rem; }
 .submission-main h1, .spec-main h1 { margin-bottom: 1.3rem; font-size: clamp(2.5rem, 4.5vw, 3.65rem); }
