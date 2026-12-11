@@ -1,0 +1,434 @@
+{
+  "artifact_sha256": "d12a2a034b24d0e57963f462206ac543c385ed348f9d36872f58fe352f662100",
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "causes": [],
+  "connectors": [
+    {
+      "gender": "plug",
+      "instance_id": "fc_aio",
+      "mating_cycles": 50,
+      "mating_cycles_status": "declared",
+      "part_id": "jhemcu_ghf405aio_40a",
+      "pin_count": 10,
+      "series": "Solder Pads + JST-SH HD"
+    },
+    {
+      "gender": "plug",
+      "instance_id": "camera",
+      "mating_cycles": 0,
+      "mating_cycles_status": "declared",
+      "part_id": "betafpv_h02_aio_camera_25mw",
+      "pin_count": 3,
+      "series": "3-wire pigtail (5V, GND, video)"
+    },
+    {
+      "gender": "plug",
+      "instance_id": "xt30_host",
+      "mating_cycles": 1000,
+      "mating_cycles_status": "declared",
+      "part_id": "amass_xt30u_m",
+      "pin_count": 2,
+      "series": "AMASS XT30U"
+    },
+    {
+      "gender": "receptacle",
+      "instance_id": "xt30_pack",
+      "mating_cycles": 1000,
+      "mating_cycles_status": "declared",
+      "part_id": "amass_xt30u_f",
+      "pin_count": 2,
+      "series": "AMASS XT30U"
+    },
+    {
+      "gender": "plug",
+      "instance_id": "radio_receiver",
+      "mating_cycles": 30,
+      "mating_cycles_status": "declared",
+      "part_id": "betafpv_elrs_nano_24g",
+      "pin_count": 4,
+      "series": "Solder Pads + IPEX1"
+    }
+  ],
+  "cut_list": [
+    {
+      "awg": 16,
+      "branch_current_a": 14.1914,
+      "cut_length_m": 0.1201,
+      "from_endpoint": "battery.power",
+      "kind": "power",
+      "label": "W001",
+      "loom": "loom_power",
+      "net": "main_battery",
+      "to_endpoint": "fc_aio.battery",
+      "voltage_drop_v": 0.02186
+    },
+    {
+      "awg": 18,
+      "branch_current_a": 0.02,
+      "cut_length_m": 0.1171,
+      "from_endpoint": "battery.power",
+      "kind": "power",
+      "label": "W002",
+      "loom": "loom_power",
+      "net": "bus_capacitor",
+      "to_endpoint": "bus_capacitor.power",
+      "voltage_drop_v": 5e-05
+    },
+    {
+      "awg": 20,
+      "branch_current_a": 3.5466,
+      "cut_length_m": 0.1593,
+      "from_endpoint": "fc_aio.esc_1",
+      "kind": "power",
+      "label": "W003",
+      "loom": "loom_power",
+      "net": "motor_phases_1",
+      "to_endpoint": "motor_1.phases",
+      "voltage_drop_v": 0.01832
+    },
+    {
+      "awg": 20,
+      "branch_current_a": 3.5466,
+      "cut_length_m": 0.1293,
+      "from_endpoint": "fc_aio.esc_2",
+      "kind": "power",
+      "label": "W004",
+      "loom": "loom_power",
+      "net": "motor_phases_2",
+      "to_endpoint": "motor_2.phases",
+      "voltage_drop_v": 0.01487
+    },
+    {
+      "awg": 20,
+      "branch_current_a": 3.5466,
+      "cut_length_m": 0.1593,
+      "from_endpoint": "fc_aio.esc_3",
+      "kind": "power",
+      "label": "W005",
+      "loom": "loom_power",
+      "net": "motor_phases_3",
+      "to_endpoint": "motor_3.phases",
+      "voltage_drop_v": 0.01832
+    },
+    {
+      "awg": 20,
+      "branch_current_a": 3.5466,
+      "cut_length_m": 0.1293,
+      "from_endpoint": "fc_aio.esc_4",
+      "kind": "power",
+      "label": "W006",
+      "loom": "loom_power",
+      "net": "motor_phases_4",
+      "to_endpoint": "motor_4.phases",
+      "voltage_drop_v": 0.01487
+    },
+    {
+      "awg": 24,
+      "branch_current_a": 0.485,
+      "cut_length_m": 0.0768,
+      "from_endpoint": "fc_aio.bec_5v",
+      "kind": "power",
+      "label": "W007",
+      "loom": "loom_power",
+      "net": "avionics_5v",
+      "to_endpoint": "buzzer.power",
+      "voltage_drop_v": 0.00305
+    },
+    {
+      "awg": 24,
+      "branch_current_a": 0.485,
+      "cut_length_m": 0.0737,
+      "from_endpoint": "buzzer.power",
+      "kind": "power",
+      "label": "W008",
+      "loom": "loom_power",
+      "net": "avionics_5v",
+      "to_endpoint": "radio_receiver.power",
+      "voltage_drop_v": 0.00293
+    },
+    {
+      "awg": 24,
+      "branch_current_a": 0.485,
+      "cut_length_m": 0.0911,
+      "from_endpoint": "fc_aio.bec_5v",
+      "kind": "power",
+      "label": "W009",
+      "loom": "loom_power",
+      "net": "avionics_5v",
+      "to_endpoint": "fc_aio.cam_5v",
+      "voltage_drop_v": 0.00362
+    },
+    {
+      "awg": 24,
+      "branch_current_a": 0.485,
+      "cut_length_m": 0.1497,
+      "from_endpoint": "fc_aio.cam_5v",
+      "kind": "power",
+      "label": "W010",
+      "loom": "loom_power",
+      "net": "avionics_5v",
+      "to_endpoint": "camera.power",
+      "voltage_drop_v": 0.00595
+    },
+    {
+      "awg": null,
+      "branch_current_a": null,
+      "cut_length_m": 0.0852,
+      "from_endpoint": "radio_receiver.crsf",
+      "kind": "signal",
+      "label": "W011",
+      "loom": "loom_signal",
+      "net": "rc_crsf",
+      "to_endpoint": "fc_aio.crsf",
+      "voltage_drop_v": null
+    },
+    {
+      "awg": null,
+      "branch_current_a": null,
+      "cut_length_m": 0.0831,
+      "from_endpoint": "radio_receiver.antenna",
+      "kind": "signal",
+      "label": "W012",
+      "loom": "loom_signal",
+      "net": "rc_antenna_rf",
+      "to_endpoint": "rc_antenna.feed",
+      "voltage_drop_v": null
+    },
+    {
+      "awg": null,
+      "branch_current_a": null,
+      "cut_length_m": 0.0779,
+      "from_endpoint": "fc_aio.buzzer_out",
+      "kind": "signal",
+      "label": "W013",
+      "loom": "loom_signal",
+      "net": "buzzer_ctrl",
+      "to_endpoint": "buzzer.ctrl",
+      "voltage_drop_v": null
+    }
+  ],
+  "electrical": {
+    "demand_a": 14.2114,
+    "harness_length_m": 1.4519,
+    "passed": true,
+    "supply_capacity_a": 30.0,
+    "unconnected": []
+  },
+  "fidelity": "estimated",
+  "findings": [
+    {
+      "code": "pin_map_declared",
+      "detail": "5 pin(s) declared",
+      "passed": true,
+      "recovery_options": [],
+      "subject": "fc_aio"
+    },
+    {
+      "code": "pin_map_declared",
+      "detail": "2 pin(s) declared",
+      "passed": true,
+      "recovery_options": [],
+      "subject": "camera"
+    },
+    {
+      "code": "pin_map_declared",
+      "detail": "2 pin(s) declared",
+      "passed": true,
+      "recovery_options": [],
+      "subject": "xt30_host"
+    },
+    {
+      "code": "pin_map_declared",
+      "detail": "2 pin(s) declared",
+      "passed": true,
+      "recovery_options": [],
+      "subject": "xt30_pack"
+    },
+    {
+      "code": "pin_map_declared",
+      "detail": "4 pin(s) declared",
+      "passed": true,
+      "recovery_options": [],
+      "subject": "radio_receiver"
+    }
+  ],
+  "looms": [
+    {
+      "id": "loom_power",
+      "kinds": [
+        "power"
+      ],
+      "label": "power loom",
+      "nets": [
+        "avionics_5v",
+        "bus_capacitor",
+        "main_battery",
+        "motor_phases_1",
+        "motor_phases_2",
+        "motor_phases_3",
+        "motor_phases_4"
+      ],
+      "run_count": 10,
+      "service_loop_m": 0.06,
+      "total_cut_length_m": 1.2057
+    },
+    {
+      "id": "loom_signal",
+      "kinds": [
+        "signal"
+      ],
+      "label": "signal loom",
+      "nets": [
+        "buzzer_ctrl",
+        "rc_antenna_rf",
+        "rc_crsf"
+      ],
+      "run_count": 3,
+      "service_loop_m": 0.06,
+      "total_cut_length_m": 0.2462
+    }
+  ],
+  "not_included": [
+    "EMC, shielding, and grounding topology",
+    "signal integrity and timing",
+    "temperature-derated UL ampacity tables (chassis estimate only)",
+    "skin effect and AC impedance"
+  ],
+  "note": "Harness package is cuttable/mateable wiring evidence. It is not EMC certification or physical validation.",
+  "passed": true,
+  "physical_validation": false,
+  "pin_maps": [
+    {
+      "connector_instance": "xt30_host",
+      "note": "Host power input",
+      "pins": [
+        {
+          "net": "main_battery",
+          "pin": "1",
+          "signal": "VBAT+",
+          "status": "declared"
+        },
+        {
+          "net": "main_battery",
+          "pin": "2",
+          "signal": "GND",
+          "status": "declared"
+        }
+      ],
+      "series": "AMASS XT30U",
+      "status": "declared"
+    },
+    {
+      "connector_instance": "xt30_pack",
+      "note": "4S1P P30B pack",
+      "pins": [
+        {
+          "net": "main_battery",
+          "pin": "1",
+          "signal": "VBAT+",
+          "status": "declared"
+        },
+        {
+          "net": "main_battery",
+          "pin": "2",
+          "signal": "GND",
+          "status": "declared"
+        }
+      ],
+      "series": "AMASS XT30U",
+      "status": "declared"
+    },
+    {
+      "connector_instance": "fc_aio",
+      "note": "JHEMCUF405PRO ArduPilot target; camera 5V/GND on the 5V + GND pads",
+      "pins": [
+        {
+          "net": "main_battery",
+          "pin": "BAT+",
+          "signal": "VBAT",
+          "status": "declared"
+        },
+        {
+          "net": "main_battery",
+          "pin": "GND",
+          "signal": "GND",
+          "status": "declared"
+        },
+        {
+          "net": "rc_crsf",
+          "pin": "R1/T1",
+          "signal": "CRSF",
+          "status": "declared"
+        },
+        {
+          "net": "avionics_5v",
+          "pin": "5V",
+          "signal": "5V_OUT",
+          "status": "declared"
+        },
+        {
+          "net": "buzzer_ctrl",
+          "pin": "BZ-",
+          "signal": "BUZZER",
+          "status": "declared"
+        }
+      ],
+      "series": "JHEMCU GHF405AIO",
+      "status": "declared"
+    },
+    {
+      "connector_instance": "camera",
+      "note": "Video wire unused (VTX is on the camera board); check red/black order for the H02 version received",
+      "pins": [
+        {
+          "net": "avionics_5v",
+          "pin": "RED",
+          "signal": "5V",
+          "status": "declared"
+        },
+        {
+          "net": "avionics_5v",
+          "pin": "BLACK",
+          "signal": "GND",
+          "status": "declared"
+        }
+      ],
+      "series": "BetaFPV H02 3-wire pigtail",
+      "status": "declared"
+    },
+    {
+      "connector_instance": "radio_receiver",
+      "note": "UART1 CRSF @ 420kbaud",
+      "pins": [
+        {
+          "net": "avionics_5v",
+          "pin": "1",
+          "signal": "5V",
+          "status": "declared"
+        },
+        {
+          "net": "avionics_5v",
+          "pin": "2",
+          "signal": "GND",
+          "status": "declared"
+        },
+        {
+          "net": "rc_crsf",
+          "pin": "3",
+          "signal": "RX_CRSF",
+          "status": "declared"
+        },
+        {
+          "net": "rc_crsf",
+          "pin": "4",
+          "signal": "TX_CRSF",
+          "status": "declared"
+        }
+      ],
+      "series": "BetaFPV ELRS Nano",
+      "status": "declared"
+    }
+  ],
+  "recovery_options": [],
+  "schema": "franklin.harness_package.v1"
+}

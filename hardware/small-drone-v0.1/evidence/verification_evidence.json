@@ -1,0 +1,141 @@
+{
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "build_ready": false,
+  "claims": [
+    {
+      "claim": "static fit interference across 141 pairs",
+      "evidence_class": "measured",
+      "id": "static_interference",
+      "note": "Geometry point-containment sampling reported in cad-report.json.",
+      "source_file": "evidence/reports/cad-report.json",
+      "source_sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a",
+      "status": "pass",
+      "subject": "assembly",
+      "unit": "pairs",
+      "value": 141
+    },
+    {
+      "claim": "wire bend-radius screen across 11 routed cables",
+      "evidence_class": "measured",
+      "id": "cable_route_bends",
+      "note": "Arc-corner polyline check at declared bend radii.",
+      "source_file": "evidence/reports/cad-report.json",
+      "source_sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a",
+      "status": "pass",
+      "subject": "harness",
+      "unit": "routes",
+      "value": 11
+    },
+    {
+      "claim": "swept rotor disk tip clearance",
+      "evidence_class": "computed",
+      "id": "rotor_clearance",
+      "note": "2D/3D swept disk margin calculation without blade aeroelastic flex.",
+      "source_file": "evidence/reports/cad-report.json",
+      "source_sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a",
+      "status": "pass",
+      "subject": "propulsion",
+      "unit": "bool",
+      "value": true
+    },
+    {
+      "claim": "BOM resolution: 24 ORDER, 11 FABRICATE/PRINT, 0 MISSING",
+      "evidence_class": "computed",
+      "id": "bom_completeness",
+      "note": "Standard designations and fabricatable geometry only; unsourced.",
+      "source_file": "shop-package/bill_of_materials.json",
+      "source_sha256": "7d9450722c610bbaf5da64896d53a83a6ad45c2b1ff3d6608d800616cd6cacd0",
+      "status": "pass",
+      "subject": "bom",
+      "unit": "lines",
+      "value": {
+        "fabricate": 11,
+        "missing": 0,
+        "order": 24
+      }
+    },
+    {
+      "claim": "Part-0 fabrication readiness gates",
+      "evidence_class": "computed",
+      "id": "fabrication_readiness",
+      "note": "vacuous_gate:evidence_status; vacuous_gate:packaging_closed",
+      "source_file": "shop-package/fabrication_readiness.json",
+      "source_sha256": "fa0a4a37ad7b6560537e1c13dc6931fe8c583f4530242acf1da413695a28b57d",
+      "status": "fail",
+      "subject": "assembly",
+      "unit": "bool",
+      "value": false
+    },
+    {
+      "claim": "design requirements verification",
+      "evidence_class": "declared",
+      "id": "requirements_report",
+      "note": "Physical fit, bench power, video link & flight validation remain open.",
+      "source_file": "shop-package/requirements_report.json",
+      "source_sha256": "a53230458369a14006dc84d45978df1dd16aab7af040d3932d72325b8d8ccd50",
+      "status": "fail",
+      "subject": "requirements",
+      "unit": "bool",
+      "value": false
+    },
+    {
+      "claim": "analytical sizing, wind sweep, and rigid-body 6-DoF flight screen",
+      "evidence_class": "estimated",
+      "id": "analytical_flight_screen",
+      "note": "Analysis only. Bench thrust-stand sweep and flight testing remain open.",
+      "source_file": "evidence/reports/flight-screen.json",
+      "source_sha256": "faf6e5cfa5372d6e1248c29f7ea5e2cd23553317231db35b82cc770ff8f2bc7d",
+      "status": "unevaluated",
+      "subject": "flight_mechanics",
+      "unit": "bool",
+      "value": false
+    },
+    {
+      "claim": "starter parameter/artifact declaration for JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)",
+      "evidence_class": "declared",
+      "id": "firmware_configuration",
+      "note": "Unflown starter config/hashes; not flashed or HIL-tested.",
+      "source_file": "firmware/firmware_manifest.json",
+      "source_sha256": "d91253d666ed9296af9f48c883f2a325b30ca2ba00b2f3916f50356edde37a03",
+      "status": "unevaluated",
+      "subject": "firmware",
+      "unit": "target_board",
+      "value": "JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)"
+    },
+    {
+      "claim": "physical build, bench bring-up, HIL, and operational field validation",
+      "evidence_class": "missing",
+      "id": "physical_validation",
+      "note": "Physical hardware test and HIL telemetry have not been executed.",
+      "source_file": null,
+      "source_sha256": null,
+      "status": "missing",
+      "subject": "hardware",
+      "unit": "bool",
+      "value": false
+    }
+  ],
+  "fab_ready": false,
+  "missing_evidence": [
+    "geometry:3mf",
+    "electronics:kicad_sources",
+    "electronics:gerber_or_ipc2581",
+    "electronics:schematic_pdf",
+    "firmware:compiled_binary",
+    "firmware:source",
+    "fastener_schedule:modeled_hole_bolt_patterns",
+    "assembly_traveler:bench_bringup_execution",
+    "requirements:requirements_pass_closure",
+    "verification_evidence:physical_validation"
+  ],
+  "not_included": [
+    "physical_validation / real hardware flight or bench test",
+    "vendor purchasing, prices, stock, or checkout SKUs",
+    "certified structural FEA / fatigue / thermal chamber testing",
+    "EMC/SI compliance and regulatory airworthiness/UL listing"
+  ],
+  "physical_validation": false,
+  "readiness_sha256": "d764e3505621eb3c4e4a077d7dcc03e5a8bf9fec461d62e7b557cff1177b9f0b",
+  "schema": "franklin.device_package.evidence.v0.1",
+  "shop_manifest_sha256": "3cdc737b2a7e711d7e8a693571f836dea447c75dc006b6f04ca16fd0e0b4d230"
+}

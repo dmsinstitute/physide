@@ -1,0 +1,152 @@
+{
+  "document_id": "wren4_budget_camera_quadcopter",
+  "document_path": "[local path removed]",
+  "document_sha256": "30eb3a99714054b75aa906dbb660115b1c89994018b636a729b76f3ff5395f7c",
+  "document_bytes": 17320277,
+  "studio_reopened": true,
+  "studio_instances": 95,
+  "studio_scene_cables": 11,
+  "bom_total_parts_usd": 166.91,
+  "assembly_metrics": {
+    "modeled_mass_kg": 0.421569041162351,
+    "peak_static_thrust_to_weight_16v": 3.0647,
+    "center_of_mass_frame_m": [
+      -0.01181908398436338,
+      -0.00018979725951746715,
+      0.027437307991173096
+    ],
+    "center_of_mass_relative_to_motor_center_m": [
+      -0.005819083984363378,
+      -0.00018979725951746715,
+      0.027437307991173096
+    ],
+    "airframe_bounds_frame_m": [
+      [
+        -0.11850000000000001,
+        -0.13807334945311056,
+        -0.0475
+      ],
+      [
+        0.10607334945311056,
+        0.12724442635585337,
+        0.07450000000000002
+      ]
+    ]
+  },
+  "checks": {
+    "static_fit_passed": true,
+    "static_fit_checked_pairs": 141,
+    "bends_passed": true,
+    "route_count": 11,
+    "route_lengths_mm": {
+      "main_battery_pack_lead": 99.36,
+      "main_battery_airframe_lead": 81.63,
+      "bus_cap_lead": 59.48,
+      "motor_phases_1": 82.33,
+      "motor_phases_2": 58.04,
+      "motor_phases_3": 82.33,
+      "motor_phases_4": 58.04,
+      "camera_power_lead": 93.93,
+      "fc_rx_harness": 21.57,
+      "rx_rc_antenna_coax": 18.51,
+      "fc_buzzer_lead": 24.63
+    },
+    "part_conflicts": [],
+    "approach_check": {
+      "trim_mm": 8,
+      "conflicts": []
+    },
+    "sampled_cable_overlaps": [],
+    "minimum_sampled_cable_gap_m": 0.0012080462701410627,
+    "rotor_clearance_passed": true,
+    "bom_complete": true,
+    "electrical_passed": true,
+    "electrical_demand_a": 14.2114,
+    "electrical_supply_capacity_a": 30.0,
+    "traveler_passed": true,
+    "traveler_steps": 8,
+    "harness_cut_count": 13,
+    "pin_maps_declared": 5,
+    "fabrication_readiness_summary": {
+      "fab_ready": false,
+      "build_ready": true,
+      "causes": [
+        "vacuous_gate:evidence_status",
+        "vacuous_gate:packaging_closed"
+      ],
+      "gates": {
+        "kit_complete": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "complete: 24 by designation, 11 to fabricate, 0 missing of 35 lines"
+        },
+        "interfaces_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "interfaces closed"
+        },
+        "exports_present": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "all fabricate instances have export hashes and no geometry gaps"
+        },
+        "evidence_status": {
+          "passed": true,
+          "vacuous": true,
+          "detail": "no drives or drive stacks declared"
+        },
+        "process_complete": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "fab_process with 5 step(s) (declared)"
+        },
+        "packaging_closed": {
+          "passed": true,
+          "vacuous": true,
+          "detail": "no movable joints; packaging vacuous"
+        },
+        "harness_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "harness package with 13 cut(s)"
+        },
+        "structural_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "structural honesty estimated"
+        },
+        "power_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "power architecture with 2 rail(s)"
+        },
+        "traveler_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "traveler with 8 step(s), 4 bring-up test(s)"
+        },
+        "supply_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "0 part(s) obsolete or on last-time-buy with no second source; 0 never checked"
+        },
+        "dfm_closed": {
+          "passed": true,
+          "vacuous": false,
+          "detail": "0 fabricated part(s) fail their process screen; 0 of 11 never screened"
+        }
+      }
+    }
+  },
+  "shop_package": {
+    "directory": "[local path removed]",
+    "zip_path": "[local path removed]",
+    "zip_sha256": "4bcd4f8e5fd4967a387f948b3ad502ba039a6452923364b9ef433e297b3fd949",
+    "zip_bytes": 2918649,
+    "stl_count": 20,
+    "step_count": 14,
+    "dxf_count": 2,
+    "manifest_sha256": "3cdc737b2a7e711d7e8a693571f836dea447c75dc006b6f04ca16fd0e0b4d230"
+  },
+  "physical_validation": false
+}

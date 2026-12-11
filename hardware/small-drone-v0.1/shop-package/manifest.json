@@ -1,0 +1,18 @@
+{
+  "artifact_sha256": "3cdc737b2a7e711d7e8a693571f836dea447c75dc006b6f04ca16fd0e0b4d230",
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "build_ready": false,
+  "fab_ready": false,
+  "fabrication_readiness_sha256": "d764e3505621eb3c4e4a077d7dcc03e5a8bf9fec461d62e7b557cff1177b9f0b",
+  "files": {
+    "README.md": "403389baef13aa94a623c30c167dab74a3a8ed2d71eb312da56234718ecebf65",
+    "assembly.json": "a643714e8811e580d416bf9b7b1e009d2e4a4d0007ad1617754536082acb8b7c",
+    "bill_of_materials.json": "7d9450722c610bbaf5da64896d53a83a6ad45c2b1ff3d6608d800616cd6cacd0",
+    "fabrication_readiness.json": "fa0a4a37ad7b6560537e1c13dc6931fe8c583f4530242acf1da413695a28b57d",
+    "requirements_report.json": "a53230458369a14006dc84d45978df1dd16aab7af040d3932d72325b8d8ccd50",
+    "shopping_list.md": "b11b89ab3cec4a588693433dc91bf728b8ee9d999df28595bd50d5df2213c391"
+  },
+  "note": "fab_ready is not locomotion. build_ready is kit completeness only.",
+  "physical_validation": false,
+  "schema": "franklin.assembly.build_package.v1"
+}

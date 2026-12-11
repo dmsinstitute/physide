@@ -1,0 +1,113 @@
+# Open Know-How (OKH v1.0) projection of device-manifest.json.
+# Epistemic fields (package_sha256, evidence_class, fab_ready, physical_validation,
+# missing-section declarations, non-upgrade invariant) have no native OKH equivalent
+# and remain authoritative in device-manifest.json.
+okh-manifest-version: 1.0.0
+manifest-language: en
+title: Small Drone v0.1
+description: Budget camera quadcopter
+version: 0.1.0
+development-stage: prototype
+license:
+  hardware: Apache-2.0
+  software: Apache-2.0
+  documentation: Apache-2.0
+licensor:
+  name: david@dmsinstitute.org
+manifest-author:
+  name: david@dmsinstitute.org
+keywords:
+- camera
+bom: shop-package/bill_of_materials.json
+design-files:
+- title: Franklin Assembly IR
+  path: shop-package/assembly.json
+- title: Franklin Device Manifest
+  path: device-manifest.json
+- title: aft_carrier
+  path: geometry/step/aft_carrier.step
+- title: antenna_mount
+  path: geometry/step/antenna_mount.step
+- title: cable_clip_port
+  path: geometry/step/cable_clip_port.step
+- title: cable_clip_stbd
+  path: geometry/step/cable_clip_stbd.step
+- title: camera_cradle
+  path: geometry/step/camera_cradle.step
+- title: canopy
+  path: geometry/step/canopy.step
+- title: gimbal_damper_mount
+  path: geometry/step/gimbal_damper_mount.step
+- title: landing_skid_left
+  path: geometry/step/landing_skid_left.step
+- title: landing_skid_right
+  path: geometry/step/landing_skid_right.step
+- title: stack_spacer_1
+  path: geometry/step/stack_spacer_1.step
+- title: standoff_1
+  path: geometry/step/standoff_1.step
+- title: top_plate
+  path: geometry/step/top_plate.step
+- title: unibody_frame
+  path: geometry/step/unibody_frame.step
+- title: wren4_structural_compound
+  path: geometry/step/wren4_structural_compound.step
+manufacturing-files:
+- title: top_plate_1p5mm
+  path: geometry/dxf/top_plate_1p5mm.dxf
+- title: unibody_frame_2p5mm
+  path: geometry/dxf/unibody_frame_2p5mm.dxf
+- title: aft_carrier
+  path: geometry/print/aft_carrier.stl
+- title: antenna_mount
+  path: geometry/print/antenna_mount.stl
+- title: cable_clip_port
+  path: geometry/print/cable_clip_port.stl
+- title: cable_clip_stbd
+  path: geometry/print/cable_clip_stbd.stl
+- title: camera_cradle
+  path: geometry/print/camera_cradle.stl
+- title: canopy
+  path: geometry/print/canopy.stl
+- title: gimbal_damper_mount
+  path: geometry/print/gimbal_damper_mount.stl
+- title: landing_skid_left
+  path: geometry/print/landing_skid_left.stl
+- title: landing_skid_right
+  path: geometry/print/landing_skid_right.stl
+- title: stack_spacer_1
+  path: geometry/print/stack_spacer_1.stl
+- title: stack_spacer_2
+  path: geometry/print/stack_spacer_2.stl
+- title: stack_spacer_3
+  path: geometry/print/stack_spacer_3.stl
+- title: stack_spacer_4
+  path: geometry/print/stack_spacer_4.stl
+- title: standoff_1
+  path: geometry/print/standoff_1.stl
+- title: standoff_2
+  path: geometry/print/standoff_2.stl
+- title: standoff_3
+  path: geometry/print/standoff_3.stl
+- title: standoff_4
+  path: geometry/print/standoff_4.stl
+- title: standoff_5
+  path: geometry/print/standoff_5.stl
+- title: top_plate
+  path: geometry/print/top_plate.stl
+- title: unibody_frame
+  path: geometry/print/unibody_frame.stl
+making-instructions:
+- title: harness.md
+  path: harness/harness.md
+- title: traveler.md
+  path: manufacturing/traveler.md
+- title: README.md
+  path: shop-package/README.md
+standards-used: []
+schematics:
+- title: Wiring Harness (WireViz YAML)
+  path: harness/harness.wireviz.yaml
+software:
+- title: wren4_arducopter_starter.param
+  path: firmware/config/wren4_arducopter_starter.param

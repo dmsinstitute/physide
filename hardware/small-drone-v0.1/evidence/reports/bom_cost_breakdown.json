@@ -1,0 +1,119 @@
+{
+  "aircraft": "Wren-4 Budget 4-inch Camera Quadcopter",
+  "currency": "USD",
+  "total_parts_usd": 166.91,
+  "budget_limit_usd": null,
+  "goal": "as cheap as possible with >10 min flight and a camera (owner, 2026-12-09)",
+  "sensitivity_notes": {
+    "regular_price_h02_elrs_and_pack_usd": 185.91,
+    "excludes": [
+      "shipping and sales tax",
+      "ELRS 2.4 GHz radio handset (e.g., RadioMaster Pocket / Boxer)",
+      "5.8 GHz analog video receiver (goggles, or a USB-OTG receiver for an Android phone)",
+      "4S Li-ion balance charger (e.g. any 4S-capable hobby charger)",
+      "soldering iron, hex drivers, Loctite 243, FDM 3D printer capital cost"
+    ]
+  },
+  "items": [
+    {
+      "line": 1,
+      "item": "BetaFPV H02 AIO Camera 5.8G 25mW VTX (analog, 3.6 g)",
+      "qty": 1,
+      "unit_usd": 16.99,
+      "ext_usd": 16.99,
+      "source": "https://betafpv.com/products/h02-aio-camera-5-8g-25mw-vtx",
+      "price_basis": "betafpv_sale_search_snapshot_2026-12-09_regular_24p99"
+    },
+    {
+      "line": 3,
+      "item": "JHEMCU GHF405AIO 40A FC/ESC AIO (ArduPilot JHEMCUF405PRO)",
+      "qty": 1,
+      "unit_usd": 42.99,
+      "ext_usd": 42.99,
+      "source": "https://www.jhemcu.com",
+      "price_basis": "street_retail"
+    },
+    {
+      "line": 4,
+      "item": "DarwinFPV 1504 2300KV Brushless Motors",
+      "qty": 4,
+      "unit_usd": 6.99,
+      "ext_usd": 27.96,
+      "source": "https://darwinfpv.com",
+      "price_basis": "direct_retail"
+    },
+    {
+      "line": 5,
+      "item": "Gemfan Hurricane 4023-3 4-inch 3-Blade Propellers (set of 4)",
+      "qty": 1,
+      "unit_usd": 3.49,
+      "ext_usd": 3.49,
+      "source": "https://www.gemfanhobby.com",
+      "price_basis": "street_retail"
+    },
+    {
+      "line": 8,
+      "item": "BetaFPV ELRS Nano 2.4 GHz Receiver + T-Antenna",
+      "qty": 1,
+      "unit_usd": 9.99,
+      "ext_usd": 9.99,
+      "source": "https://betafpv.com",
+      "price_basis": "direct_sale_regular_16p99"
+    },
+    {
+      "line": 9,
+      "item": "Flywoo Explorer 4S1P Molicel P30B 3000mAh Li-ion Pack (ready-made, XT30)",
+      "qty": 1,
+      "unit_usd": 35.99,
+      "ext_usd": 35.99,
+      "source": "https://flywoo.net/products/flywoo-explorer-molicell-p30b-18650-4s1p-3000mah-lionpack-battery",
+      "price_basis": "flywoo_direct_sale_regular_39p99"
+    },
+    {
+      "line": 10,
+      "item": "AMASS XT30U male (airframe side; pack ships with its XT30 plug)",
+      "qty": 1,
+      "unit_usd": 1.0,
+      "ext_usd": 1.0,
+      "source": "generic hobby stock",
+      "price_basis": "estimate"
+    },
+    {
+      "line": 11,
+      "item": "Custom 2.5mm T300 3K CF Deadcat Unibody Plate (CNC DXF)",
+      "qty": 1,
+      "unit_usd": 14.0,
+      "ext_usd": 14.0,
+      "source": "verified-shop-package/dxf/unibody_frame_2p5mm.dxf",
+      "price_basis": "small_batch_cnc_quote_est"
+    },
+    {
+      "line": 12,
+      "item": "Custom 1.5mm T300 3K CF Top Plate (CNC DXF)",
+      "qty": 1,
+      "unit_usd": 4.5,
+      "ext_usd": 4.5,
+      "source": "verified-shop-package/dxf/top_plate_1p5mm.dxf",
+      "price_basis": "small_batch_cnc_quote_est"
+    },
+    {
+      "line": 13,
+      "item": "Home-FDM PETG / PETG-CF / 95A TPU Printed Parts incl. body shell (~76 g parts, ~100 g filament with supports)",
+      "qty": 1,
+      "unit_usd": 3.5,
+      "ext_usd": 3.5,
+      "source": "verified-shop-package/parts",
+      "price_basis": "filament_spools_prorated"
+    },
+    {
+      "line": 14,
+      "item": "M2x26 Al Standoffs, POM Spacers, M2 SS Screws/Nuts, 470uF Cap, Straps, Buzzer, Silicone Wire",
+      "qty": 1,
+      "unit_usd": 6.5,
+      "ext_usd": 6.5,
+      "source": "commodity hardware",
+      "price_basis": "estimate"
+    }
+  ],
+  "physical_validation": false
+}

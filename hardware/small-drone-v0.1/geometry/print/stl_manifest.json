@@ -1,0 +1,326 @@
+{
+  "schema": "wren4.stl_manifest.v1",
+  "count": 20,
+  "parts": [
+    {
+      "instance_id": "unibody_frame",
+      "part_id": "wren4_unibody_cf_2p5mm",
+      "material": "T300 3K carbon fibre composite",
+      "process_kind": "cnc_carbon_fiber",
+      "file": "parts/unibody_frame.stl",
+      "sha256": "cf5ee8b99ca4bab331c4c3728d76a5afb9d19198dc39f32a51b0a76a72b88d22",
+      "bytes": 570284,
+      "triangle_count": 11404,
+      "volume_mm3": 22226.225,
+      "extents_mm": [
+        142.0,
+        194.0,
+        2.5
+      ]
+    },
+    {
+      "instance_id": "standoff_1",
+      "part_id": "wren4_standoff_m2x26",
+      "material": "7075-T6 aluminium",
+      "process_kind": "cnc_machining",
+      "file": "parts/standoff_1.stl",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8",
+      "bytes": 42484,
+      "triangle_count": 848,
+      "volume_mm3": 281.331,
+      "extents_mm": [
+        3.998,
+        3.999,
+        26.0
+      ]
+    },
+    {
+      "instance_id": "standoff_2",
+      "part_id": "wren4_standoff_m2x26",
+      "material": "7075-T6 aluminium",
+      "process_kind": "cnc_machining",
+      "file": "parts/standoff_2.stl",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8",
+      "bytes": 42484,
+      "triangle_count": 848,
+      "volume_mm3": 281.331,
+      "extents_mm": [
+        3.998,
+        3.999,
+        26.0
+      ]
+    },
+    {
+      "instance_id": "standoff_3",
+      "part_id": "wren4_standoff_m2x26",
+      "material": "7075-T6 aluminium",
+      "process_kind": "cnc_machining",
+      "file": "parts/standoff_3.stl",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8",
+      "bytes": 42484,
+      "triangle_count": 848,
+      "volume_mm3": 281.331,
+      "extents_mm": [
+        3.998,
+        3.999,
+        26.0
+      ]
+    },
+    {
+      "instance_id": "standoff_4",
+      "part_id": "wren4_standoff_m2x26",
+      "material": "7075-T6 aluminium",
+      "process_kind": "cnc_machining",
+      "file": "parts/standoff_4.stl",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8",
+      "bytes": 42484,
+      "triangle_count": 848,
+      "volume_mm3": 281.331,
+      "extents_mm": [
+        3.998,
+        3.999,
+        26.0
+      ]
+    },
+    {
+      "instance_id": "standoff_5",
+      "part_id": "wren4_standoff_m2x26",
+      "material": "7075-T6 aluminium",
+      "process_kind": "cnc_machining",
+      "file": "parts/standoff_5.stl",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8",
+      "bytes": 42484,
+      "triangle_count": 848,
+      "volume_mm3": 281.331,
+      "extents_mm": [
+        3.998,
+        3.999,
+        26.0
+      ]
+    },
+    {
+      "instance_id": "top_plate",
+      "part_id": "wren4_top_plate_cf_1p5mm",
+      "material": "T300 3K carbon fibre composite",
+      "process_kind": "cnc_carbon_fiber",
+      "file": "parts/top_plate.stl",
+      "sha256": "a177b55e1b274c1b476c90b7397a74e8036e5e15da22fbc2e12c165826fcffd3",
+      "bytes": 90284,
+      "triangle_count": 1804,
+      "volume_mm3": 6273.333,
+      "extents_mm": [
+        121.0,
+        46.0,
+        1.5
+      ]
+    },
+    {
+      "instance_id": "landing_skid_left",
+      "part_id": "wren4_landing_skid_left",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/landing_skid_left.stl",
+      "sha256": "c5a78cae4745f496fe98d59a74c3f9f12f13dfb05b0b3a2efaa4fd75e3989231",
+      "bytes": 31084,
+      "triangle_count": 620,
+      "volume_mm3": 4253.077,
+      "extents_mm": [
+        60.0,
+        5.6,
+        45.0
+      ]
+    },
+    {
+      "instance_id": "landing_skid_right",
+      "part_id": "wren4_landing_skid_right",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/landing_skid_right.stl",
+      "sha256": "c5a78cae4745f496fe98d59a74c3f9f12f13dfb05b0b3a2efaa4fd75e3989231",
+      "bytes": 31084,
+      "triangle_count": 620,
+      "volume_mm3": 4253.077,
+      "extents_mm": [
+        60.0,
+        5.6,
+        45.0
+      ]
+    },
+    {
+      "instance_id": "canopy",
+      "part_id": "wren4_body_shell_petg",
+      "material": "PETG",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/canopy.stl",
+      "sha256": "1fd7d22dff258fd767ae8c7563f25a7c54e0d562ccbd4e899feb1a710bbb1092",
+      "bytes": 1242584,
+      "triangle_count": 24850,
+      "volume_mm3": 33672.47,
+      "extents_mm": [
+        127.593,
+        53.14,
+        46.8
+      ]
+    },
+    {
+      "instance_id": "stack_spacer_1",
+      "part_id": "wren4_stack_spacer_4mm",
+      "material": "silicone/POM",
+      "process_kind": "cnc_machining",
+      "file": "parts/stack_spacer_1.stl",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a",
+      "bytes": 54484,
+      "triangle_count": 1088,
+      "volume_mm3": 40.205,
+      "extents_mm": [
+        4.2,
+        4.199,
+        4.0
+      ]
+    },
+    {
+      "instance_id": "stack_spacer_2",
+      "part_id": "wren4_stack_spacer_4mm",
+      "material": "silicone/POM",
+      "process_kind": "cnc_machining",
+      "file": "parts/stack_spacer_2.stl",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a",
+      "bytes": 54484,
+      "triangle_count": 1088,
+      "volume_mm3": 40.205,
+      "extents_mm": [
+        4.2,
+        4.199,
+        4.0
+      ]
+    },
+    {
+      "instance_id": "stack_spacer_3",
+      "part_id": "wren4_stack_spacer_4mm",
+      "material": "silicone/POM",
+      "process_kind": "cnc_machining",
+      "file": "parts/stack_spacer_3.stl",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a",
+      "bytes": 54484,
+      "triangle_count": 1088,
+      "volume_mm3": 40.205,
+      "extents_mm": [
+        4.2,
+        4.199,
+        4.0
+      ]
+    },
+    {
+      "instance_id": "stack_spacer_4",
+      "part_id": "wren4_stack_spacer_4mm",
+      "material": "silicone/POM",
+      "process_kind": "cnc_machining",
+      "file": "parts/stack_spacer_4.stl",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a",
+      "bytes": 54484,
+      "triangle_count": 1088,
+      "volume_mm3": 40.205,
+      "extents_mm": [
+        4.2,
+        4.199,
+        4.0
+      ]
+    },
+    {
+      "instance_id": "gimbal_damper_mount",
+      "part_id": "wren4_gimbal_damper_mount",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/gimbal_damper_mount.stl",
+      "sha256": "6e84b163af1dab63644d1e50ffa488fd8ef401b981181256969a61febd1be2b3",
+      "bytes": 78684,
+      "triangle_count": 1572,
+      "volume_mm3": 4618.444,
+      "extents_mm": [
+        26.0,
+        30.0,
+        6.0
+      ]
+    },
+    {
+      "instance_id": "camera_cradle",
+      "part_id": "wren4_h02_camera_cradle",
+      "material": "TPU 95A",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/camera_cradle.stl",
+      "sha256": "96d622beed6492987e6c7b679463ab83ce6d1672745ba92c99de2be4510b4dc7",
+      "bytes": 56284,
+      "triangle_count": 1124,
+      "volume_mm3": 9238.217,
+      "extents_mm": [
+        34.0,
+        32.0,
+        26.0
+      ]
+    },
+    {
+      "instance_id": "aft_carrier",
+      "part_id": "wren4_aft_carrier",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/aft_carrier.stl",
+      "sha256": "96c61ab27362ad6fb37dab5be4e50c7fd4decfc10fe63a7cc0023bba42b396ca",
+      "bytes": 28684,
+      "triangle_count": 572,
+      "volume_mm3": 2550.709,
+      "extents_mm": [
+        20.0,
+        22.0,
+        14.5
+      ]
+    },
+    {
+      "instance_id": "antenna_mount",
+      "part_id": "wren4_antenna_mount",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/antenna_mount.stl",
+      "sha256": "16035394104ae971942c78fb98811d6962c74af508ebeee80878d2980afcbf52",
+      "bytes": 40084,
+      "triangle_count": 800,
+      "volume_mm3": 1369.97,
+      "extents_mm": [
+        7.0,
+        19.0,
+        12.0
+      ]
+    },
+    {
+      "instance_id": "cable_clip_port",
+      "part_id": "wren4_cable_clip_port",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/cable_clip_port.stl",
+      "sha256": "1746b998837b7c9cc8782cf48a2fcccaa49015d715a70b4895f0995dda01c78e",
+      "bytes": 37684,
+      "triangle_count": 752,
+      "volume_mm3": 364.968,
+      "extents_mm": [
+        8.0,
+        14.998,
+        9.5
+      ]
+    },
+    {
+      "instance_id": "cable_clip_stbd",
+      "part_id": "wren4_cable_clip_stbd",
+      "material": "PETG-CF",
+      "process_kind": "fdm_petg_cf",
+      "file": "parts/cable_clip_stbd.stl",
+      "sha256": "a3d645930bba2e347dd2cc610dd9b6c85829ed1899596100cef0c4891d43f09f",
+      "bytes": 37684,
+      "triangle_count": 752,
+      "volume_mm3": 364.968,
+      "extents_mm": [
+        8.0,
+        14.998,
+        9.5
+      ]
+    }
+  ]
+}

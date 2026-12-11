@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install Franklin Studio · PhysIDE</title><link rel="stylesheet" href="/static/site/physide.css"></head>
+<body class="public-site"><header class="site-head"><a class="wordmark" href="/">PhysIDE</a>
+<nav class="site-nav"><a href="/designs/">Hardware Repository</a><a href="/drones/">Drones</a></nav></header>
+<main class="site-main"><h1>Install Franklin Studio</h1>
+<p>Clone the <a href="https://github.com/dmsinstitute/franklin">Franklin repository</a> and install its Python package. Requires Python 3.12 or newer.</p>
+<pre><code>git clone https://github.com/dmsinstitute/franklin.git
+cd franklin
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -e '.[cad]'
+python -m physical_agent design-studio</code></pre>
+<p>Open <a href="http://127.0.0.1:8788/studio">your local Studio</a>. Download a device package from the <a href="/designs/">catalog</a> and import it from Studio’s File menu.</p>
+</main></body></html>

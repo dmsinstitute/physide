@@ -1,0 +1,1522 @@
+{
+  "artifact_sha256": "750205630ebf0aad83c6ecd4b8539007ec3b9644fc6c24c5df98ea2489c5ba28",
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "balance_held": null,
+  "build_ready": false,
+  "critical_missing_actuation_lines": 0,
+  "disclaimer": "build_ready is shop kit completeness only. fab_ready requires Part-0 fabrication gates (interfaces, exports, evidence, process). Neither is locomotion qualification or physical validation. Fastener lines are ISO designations from the schedule, not invented vendor SKUs. Missing evidence stays missing.",
+  "fab_ready": false,
+  "fabrication_readiness_sha256": "d764e3505621eb3c4e4a077d7dcc03e5a8bf9fec461d62e7b557cff1177b9f0b",
+  "fastener_schedule_sha256": "c346742381462108a475ec31576b7c370aa6af2567f553bb99ee75554f363327",
+  "fasteners_note": null,
+  "fidelity": "estimated",
+  "kit_complete": true,
+  "lines": [
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Active 5 V Lost-Model Buzzer (9x5.5 mm)",
+      "order_as": "9x5.5 mm 5V Active Lost-Model Buzzer",
+      "part_id": "active_5v_buzzer_9mm",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "AMASS XT30U-F Pack Connector",
+      "order_as": "XT30 plug already fitted to the Flywoo pack (do not order separately)",
+      "part_id": "amass_xt30u_f",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "AMASS XT30U-M Host Connector",
+      "order_as": "AMASS XT30U-M Male Connector",
+      "part_id": "amass_xt30u_m",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "BetaFPV 2.4 GHz ELRS Antenna",
+      "order_as": "BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)",
+      "part_id": "betafpv_elrs_24g_t_antenna",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "BetaFPV ELRS Nano 2.4 GHz Receiver",
+      "order_as": "BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna",
+      "part_id": "betafpv_elrs_nano_24g",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "BetaFPV H02 AIO Camera 5.8G 25mW VTX",
+      "order_as": "BetaFPV H02 AIO Camera 5.8G 25mW VTX",
+      "part_id": "betafpv_h02_aio_camera_25mw",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "DarwinFPV 1504 2300KV Brushless Motor",
+      "order_as": "DarwinFPV 1504 2300KV Motor (4 pcs)",
+      "part_id": "darwinfpv_1504_2300kv",
+      "quantity": 4,
+      "resolution": "designation",
+      "role": "actuator"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion Pack",
+      "order_as": "Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)",
+      "part_id": "flywoo_explorer_p30b_4s1p_3000mah",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+      "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+      "part_id": "gemfan_hurricane_4023_3_1",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "transmission"
+    },
+    {
+      "alternates": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+      "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+      "part_id": "gemfan_hurricane_4023_3_2",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "transmission"
+    },
+    {
+      "alternates": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+      "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+      "part_id": "gemfan_hurricane_4023_3_3",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "transmission"
+    },
+    {
+      "alternates": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "HQProp HQ5X4.3X3V2S-PC",
+        "T-MOTOR AUZ17*12",
+        "T-MOTOR AUZ21*16",
+        "T-MOTOR AUZ24*16",
+        "T-MOTOR HEP-L 26*8.8",
+        "T-MOTOR HEP-L 34*11.5",
+        "T-MOTOR HEP-L 36*12",
+        "T-MOTOR HEP-S 18*6.7",
+        "T-MOTOR HEP-S 22*7.2",
+        "T-MOTOR MF1604VP",
+        "T-MOTOR MF1907P",
+        "T-MOTOR MF2112P",
+        "T-MOTOR MF2211VP",
+        "T-MOTOR MF3016",
+        "T-MOTOR MF3016VP"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+      "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+      "part_id": "gemfan_hurricane_4023_3_4",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "transmission"
+    },
+    {
+      "alternates": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Stainless M2x12 SHCS",
+      "order_as": "ISO 4762 M2x12 304 SS SHCS",
+      "part_id": "iso4762_m2x12_ss",
+      "quantity": 4,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Stainless M2x4 SHCS",
+      "order_as": "ISO 4762 M2x4 304 SS SHCS",
+      "part_id": "iso4762_m2x4_ss",
+      "quantity": 16,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Stainless M2x5 SHCS",
+      "order_as": "ISO 4762 M2x5 304 SS SHCS",
+      "part_id": "iso4762_m2x5_ss",
+      "quantity": 7,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Stainless M2x6 SHCS",
+      "order_as": "ISO 4762 M2x6 304 SS SHCS",
+      "part_id": "iso4762_m2x6_ss",
+      "quantity": 22,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "exact"
+      },
+      "examples": [
+        "McMaster-Carr 91292A124 (quantity 4)",
+        "McMaster-Carr 91292A112 (quantity 4)"
+      ],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Stainless M2x8 SHCS",
+      "order_as": "ISO 4762 M2x8 304 SS SHCS",
+      "part_id": "iso4762_m2x8_ss",
+      "quantity": 2,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "M2 Stainless Steel Hex Nut",
+      "order_as": "ISO 4032 M2 304 SS Hex Nut",
+      "part_id": "iso_4032_m2_ss_nut",
+      "quantity": 4,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "JHEMCU GHF405AIO 40A FC/ESC AIO",
+      "order_as": "JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO",
+      "part_id": "jhemcu_ghf405aio_40a",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "470 uF 25 V Low-ESR Bus Capacitor",
+      "order_as": "470uF 25V Low-ESR Electrolytic Capacitor",
+      "part_id": "panasonic_470uf_25v",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 PETG-CF Aft Avionics Carrier",
+      "order_as": "Custom FDM PETG-CF",
+      "part_id": "wren4_aft_carrier",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 PETG-CF Aft Antenna Carrier",
+      "order_as": "Custom FDM PETG-CF",
+      "part_id": "wren4_antenna_mount",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "16x180 mm Non-Slip Battery Strap",
+      "order_as": "16x180 mm micro Li-Ion battery strap (2 pcs)",
+      "part_id": "wren4_battery_strap_16x180",
+      "quantity": 2,
+      "resolution": "designation",
+      "role": "fastener"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 one-piece body shell (DJI-style)",
+      "order_as": "Custom FDM PETG body shell, 1.6 mm wall",
+      "part_id": "wren4_body_shell_petg",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 Port VTX Harness Clip",
+      "order_as": "Custom FDM PETG-CF",
+      "part_id": "wren4_cable_clip_port",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 Starboard Camera/Antenna Clip",
+      "order_as": "Custom FDM PETG-CF",
+      "part_id": "wren4_cable_clip_stbd",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 PETG-CF nose camera bracket",
+      "order_as": "Custom FDM PETG-CF + 95A TPU Gimbal Damper Bracket",
+      "part_id": "wren4_gimbal_damper_mount",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 printed TPU nose camera cradle (BetaFPV H02, 20 deg uptilt)",
+      "order_as": "Custom FDM 95A TPU camera cradle",
+      "part_id": "wren4_h02_camera_cradle",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 PETG-CF Landing Skid (left)",
+      "order_as": "Custom FDM PETG-CF Landing Skid",
+      "part_id": "wren4_landing_skid_left",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (custom); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 PETG-CF Landing Skid (right)",
+      "order_as": "Custom FDM PETG-CF Landing Skid",
+      "part_id": "wren4_landing_skid_right",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 stack_spacer_4mm",
+      "order_as": "M2 4mm POM/silicone spacer",
+      "part_id": "wren4_stack_spacer_4mm",
+      "quantity": 4,
+      "resolution": "designation",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "M2x26 mm 7075-T6 Aluminium Standoff",
+      "order_as": "M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)",
+      "part_id": "wren4_standoff_m2x26",
+      "quantity": 5,
+      "resolution": "designation",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (structure); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 1.5 mm T300 3K CF Top Plate",
+      "order_as": "Custom 1.5 mm T300 3K CF Top Plate",
+      "part_id": "wren4_top_plate_cf_1p5mm",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "made rather than bought (structure); the geometry is in the design",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "Wren-4 2.5 mm T300 3K CF Deadcat Unibody Frame",
+      "order_as": "Custom 2.5 mm T300 3K CF CNC Deadcat Unibody",
+      "part_id": "wren4_unibody_cf_2p5mm",
+      "quantity": 1,
+      "resolution": "fabricate",
+      "role": "structure"
+    },
+    {
+      "alternates": [],
+      "detail": "the published designation fully specifies this; order it from any supplier by that name",
+      "evidence": {
+        "continuous_torque_status": "missing",
+        "sku_match": "missing"
+      },
+      "examples": [],
+      "lead_time_days": null,
+      "lead_time_status": "missing",
+      "name": "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g)",
+      "order_as": "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit",
+      "part_id": "wren4_wiring_harness_allowance",
+      "quantity": 1,
+      "resolution": "designation",
+      "role": "structure"
+    }
+  ],
+  "physical_validation": false,
+  "requirements_passed": false,
+  "schema": "franklin.assembly.bom.v1",
+  "shopping_list": {
+    "complete": true,
+    "fabricate": [
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF",
+        "lead_time_status": "missing",
+        "part_id": "wren4_aft_carrier",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF",
+        "lead_time_status": "missing",
+        "part_id": "wren4_antenna_mount",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG, 0.4 mm nozzle, 4 perimeters (1.6 mm wall), print upside-down on its rim with tree supports; light grey, nose visor printed in dark PETG or painted",
+        "lead_time_status": "missing",
+        "part_id": "wren4_body_shell_petg",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF",
+        "lead_time_status": "missing",
+        "part_id": "wren4_cable_clip_port",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF",
+        "lead_time_status": "missing",
+        "part_id": "wren4_cable_clip_stbd",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF plate with 95A TPU grommets",
+        "lead_time_status": "missing",
+        "part_id": "wren4_gimbal_damper_mount",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM 95A TPU; camera is a friction fit between the cheeks plus one 2.5 mm zip tie",
+        "lead_time_status": "missing",
+        "part_id": "wren4_h02_camera_cradle",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF flat on print bed",
+        "lead_time_status": "missing",
+        "part_id": "wren4_landing_skid_left",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "Home FDM PETG-CF flat on print bed",
+        "lead_time_status": "missing",
+        "part_id": "wren4_landing_skid_right",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "CNC route from 1.5 mm T300 3K CF sheet using top_plate_1p5mm.dxf",
+        "lead_time_status": "missing",
+        "part_id": "wren4_top_plate_cf_1p5mm",
+        "quantity": 1
+      },
+      {
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "how": "CNC route from 2.5 mm T300 3K CF sheet using unibody_frame_2p5mm.dxf",
+        "lead_time_status": "missing",
+        "part_id": "wren4_unibody_cf_2p5mm",
+        "quantity": 1
+      }
+    ],
+    "note": "designations and standards to type into distributor search; no prices, availability, lead times, or vendor links are asserted",
+    "order": [
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "9x5.5 mm 5V Active Lost-Model Buzzer",
+        "order_as_source": "stamped",
+        "part_id": "active_5v_buzzer_9mm",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "9x5.5 mm 5V Active Lost-Model Buzzer"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "XT30 plug already fitted to the Flywoo pack (do not order separately)",
+        "order_as_source": "stamped",
+        "part_id": "amass_xt30u_f",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "XT30 plug already fitted to the Flywoo pack (do not order separately)"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "AMASS XT30U-M Male Connector",
+        "order_as_source": "stamped",
+        "part_id": "amass_xt30u_m",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "AMASS XT30U-M Male Connector"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)",
+        "order_as_source": "standard",
+        "part_id": "betafpv_elrs_24g_t_antenna",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna",
+        "order_as_source": "stamped",
+        "part_id": "betafpv_elrs_nano_24g",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "BetaFPV H02 AIO Camera 5.8G 25mW VTX",
+        "order_as_source": "stamped",
+        "part_id": "betafpv_h02_aio_camera_25mw",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "BetaFPV H02 AIO Camera 5.8G 25mW VTX"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "DarwinFPV 1504 2300KV Motor (4 pcs)",
+        "order_as_source": "stamped",
+        "part_id": "darwinfpv_1504_2300kv",
+        "quantity": 4,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "DarwinFPV 1504 2300KV Motor (4 pcs)"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)",
+        "order_as_source": "stamped",
+        "part_id": "flywoo_explorer_p30b_4s1p_3000mah",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "designation": "4 x 2.3 in 3-blade propeller",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "order_as_source": "stamped",
+        "part_id": "gemfan_hurricane_4023_3_1",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "manufacturer",
+        "supply_status": "unknown",
+        "type_this": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "designation": "4 x 2.3 in 3-blade propeller",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "order_as_source": "stamped",
+        "part_id": "gemfan_hurricane_4023_3_2",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "manufacturer",
+        "supply_status": "unknown",
+        "type_this": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "designation": "4 x 2.3 in 3-blade propeller",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "order_as_source": "stamped",
+        "part_id": "gemfan_hurricane_4023_3_3",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "manufacturer",
+        "supply_status": "unknown",
+        "type_this": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "designation": "4 x 2.3 in 3-blade propeller",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "order_as_source": "stamped",
+        "part_id": "gemfan_hurricane_4023_3_4",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "manufacturer",
+        "supply_status": "unknown",
+        "type_this": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "ISO 4762 M2x12 304 SS SHCS",
+        "order_as_source": "stamped",
+        "part_id": "iso4762_m2x12_ss",
+        "quantity": 4,
+        "second_sources": [
+          "McMaster-Carr / MISUMI / ISO 4762 M2 SS stock"
+        ],
+        "source": "manufacturer",
+        "supply_status": "active",
+        "type_this": "ISO 4762 M2x12 304 SS SHCS"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "ISO 4762 M2x4 304 SS SHCS",
+        "order_as_source": "stamped",
+        "part_id": "iso4762_m2x4_ss",
+        "quantity": 16,
+        "second_sources": [
+          "McMaster-Carr / MISUMI / ISO 4762 M2 SS stock"
+        ],
+        "source": "manufacturer",
+        "supply_status": "active",
+        "type_this": "ISO 4762 M2x4 304 SS SHCS"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "ISO 4762 M2x5 304 SS SHCS",
+        "order_as_source": "stamped",
+        "part_id": "iso4762_m2x5_ss",
+        "quantity": 7,
+        "second_sources": [
+          "McMaster-Carr / MISUMI / ISO 4762 M2 SS stock"
+        ],
+        "source": "manufacturer",
+        "supply_status": "active",
+        "type_this": "ISO 4762 M2x5 304 SS SHCS"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "ISO 4762 M2x6 304 SS SHCS",
+        "order_as_source": "stamped",
+        "part_id": "iso4762_m2x6_ss",
+        "quantity": 22,
+        "second_sources": [
+          "McMaster-Carr / MISUMI / ISO 4762 M2 SS stock"
+        ],
+        "source": "manufacturer",
+        "supply_status": "active",
+        "type_this": "ISO 4762 M2x6 304 SS SHCS"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "ISO 4762 M2x8 304 SS SHCS",
+        "order_as_source": "stamped",
+        "part_id": "iso4762_m2x8_ss",
+        "quantity": 2,
+        "second_sources": [
+          "McMaster-Carr / MISUMI / ISO 4762 M2 SS stock"
+        ],
+        "source": "manufacturer",
+        "supply_status": "active",
+        "type_this": "ISO 4762 M2x8 304 SS SHCS"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "ISO 4032 M2 304 SS Hex Nut",
+        "order_as_source": "stamped",
+        "part_id": "iso_4032_m2_ss_nut",
+        "quantity": 4,
+        "second_sources": [
+          "McMaster-Carr / MISUMI / ISO 4762 M2 SS stock"
+        ],
+        "source": "standard",
+        "supply_status": "active",
+        "type_this": "ISO 4032 M2 304 SS Hex Nut"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO",
+        "order_as_source": "stamped",
+        "part_id": "jhemcu_ghf405aio_40a",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "470uF 25V Low-ESR Electrolytic Capacitor",
+        "order_as_source": "stamped",
+        "part_id": "panasonic_470uf_25v",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "470uF 25V Low-ESR Electrolytic Capacitor"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "16x180 mm micro Li-Ion battery strap (2 pcs)",
+        "order_as_source": "stamped",
+        "part_id": "wren4_battery_strap_16x180",
+        "quantity": 2,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "16x180 mm micro Li-Ion battery strap (2 pcs)"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "M2 4mm POM/silicone spacer",
+        "order_as_source": "stamped",
+        "part_id": "wren4_stack_spacer_4mm",
+        "quantity": 4,
+        "second_sources": [
+          "Any CNC carbon + home FDM PETG-CF setup via exported STEP/DXF/STL"
+        ],
+        "source": "standard",
+        "supply_status": "active",
+        "type_this": "M2 4mm POM/silicone spacer"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)",
+        "order_as_source": "stamped",
+        "part_id": "wren4_standoff_m2x26",
+        "quantity": 5,
+        "second_sources": [
+          "Any CNC carbon + home FDM PETG-CF setup via exported STEP/DXF/STL"
+        ],
+        "source": "standard",
+        "supply_status": "active",
+        "type_this": "M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)"
+      },
+      {
+        "alternates": [],
+        "designation": "",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_days": null,
+        "lead_time_status": "missing",
+        "order_as": "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit",
+        "order_as_source": "stamped",
+        "part_id": "wren4_wiring_harness_allowance",
+        "quantity": 1,
+        "second_sources": [],
+        "source": "standard",
+        "supply_status": "unknown",
+        "type_this": "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit"
+      }
+    ],
+    "summary": "complete: 24 by designation, 11 to fabricate, 0 missing of 35 lines",
+    "unresolved": []
+  }
+}

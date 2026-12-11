@@ -1,0 +1,25 @@
+{
+  "schema": "physide.hwr.v0.1",
+  "title": "PhysIDE Hardware Repository",
+  "designs": [
+    {
+      "id": "wren-4",
+      "title": "Small Drone v0.1",
+      "summary": "Budget camera quadcopter",
+      "version": "0.1.0",
+      "author": "david@dmsinstitute.org",
+      "physical_validation": false,
+      "page_url": "../../package/wren-4/",
+      "preview": {
+        "url": "wren-4-preview.webp",
+        "alt": "CAD render of Small Drone v0.1"
+      },
+      "assembly_guide_url": "wren-4-assembly-guide.md",
+      "package": {
+        "url": "fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6.fdev.zip",
+        "bytes": 2946756,
+        "sha256": "fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6"
+      }
+    }
+  ]
+}

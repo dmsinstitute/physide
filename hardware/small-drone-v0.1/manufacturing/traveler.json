@@ -1,0 +1,1155 @@
+{
+  "applicable": true,
+  "artifact_sha256": "ba0b68a96bc92bdb57eadbbc5f73ccc0ae6284dacdabe016043e45cf60ced743",
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "bring_up_tests": [
+    {
+      "detail": "electrical nets continuous / budgeted",
+      "evidence": {
+        "demand_a": 14.2114,
+        "unconnected": []
+      },
+      "id": "bringup_continuity",
+      "kind": "continuity",
+      "recovery_options": [],
+      "status": "pass",
+      "subject": ""
+    },
+    {
+      "detail": "no movable joints declared",
+      "evidence": {},
+      "id": "bringup_joint_rom",
+      "kind": "joint_rom",
+      "recovery_options": [],
+      "status": "not_applicable",
+      "subject": ""
+    },
+    {
+      "detail": "no free_base_hold evidence recorded; run hold_configuration before claiming bring-up pass",
+      "evidence": {},
+      "id": "bringup_free_base_hold",
+      "kind": "free_base_hold",
+      "recovery_options": [
+        "call hold_configuration then judge_free_base, or stamp parameter_records['free_base_hold']"
+      ],
+      "status": "unevaluated",
+      "subject": ""
+    },
+    {
+      "detail": "no limit_switch sensors declared",
+      "evidence": {},
+      "id": "bringup_limit_switch_trip",
+      "kind": "limit_switch_trip",
+      "recovery_options": [],
+      "status": "not_applicable",
+      "subject": ""
+    }
+  ],
+  "bringup_requirements": [
+    {
+      "enabled": true,
+      "id": "bringup_continuity",
+      "kind": "power_budget",
+      "note": "bring-up continuity / power budget",
+      "subject": "",
+      "target_m": null,
+      "value": null
+    },
+    {
+      "enabled": true,
+      "id": "bringup_floating_base_holds",
+      "kind": "floating_base_holds",
+      "note": "bring-up free-base hold",
+      "subject": "",
+      "target_m": null,
+      "value": null
+    },
+    {
+      "enabled": true,
+      "id": "bringup_fastener_access",
+      "kind": "fastener_access",
+      "note": "bring-up fastener access from traveler sequence",
+      "subject": "",
+      "target_m": null,
+      "value": null
+    }
+  ],
+  "causes": [],
+  "fidelity": "estimated",
+  "findings": [
+    {
+      "code": "sequence_complete",
+      "detail": "8 step(s), 95 instance(s), 93 mate(s) covered",
+      "passed": true,
+      "recovery_options": [],
+      "subject": ""
+    }
+  ],
+  "not_included": [
+    "invented torque tables / lubricant schedules",
+    "adhesive cure chemistry",
+    "calibrated sensor pass without evidence",
+    "human time estimates as verified claims"
+  ],
+  "note": "Traveler and bring-up tests are process artifacts from the verified mate/build sequence. Sensor checks stay unevaluated while calibration is missing.",
+  "passed": true,
+  "physical_validation": false,
+  "recovery_options": [],
+  "schema": "franklin.assembly_traveler.v1",
+  "work_instructions": [
+    {
+      "adhesives": [
+        {
+          "note": "no adhesive declared for this step",
+          "product": "",
+          "status": "missing",
+          "step": 1,
+          "subject": "unibody_frame"
+        }
+      ],
+      "fasteners": [],
+      "inspections": [
+        "Confirm fit of unibody_frame",
+        "Confirm fit of wiring_harness"
+      ],
+      "instances": [
+        "unibody_frame",
+        "wiring_harness"
+      ],
+      "notes": [],
+      "parts": [
+        "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g)",
+        "Wren-4 2.5 mm T300 3K CF Deadcat Unibody Frame"
+      ],
+      "step": 1,
+      "title": "Install 16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g) and 1 more",
+      "torque": []
+    },
+    {
+      "adhesives": [
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_4"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_5"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_6"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_7"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_8"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_9"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_10"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_11"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_12"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_13"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_14"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_15"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "motor_screw_16"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_bot_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_bot_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_bot_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_bot_screw_4"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_bot_screw_5"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "stack_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "gimbal_damper_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "skid_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "stack_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "gimbal_damper_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "skid_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "stack_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "gimbal_damper_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "skid_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "stack_screw_4"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "gimbal_damper_screw_4"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "skid_screw_4"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "aft_carrier_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "aft_carrier_screw_2"
+        }
+      ],
+      "fasteners": [
+        "Stainless M2x12 SHCS",
+        "Stainless M2x4 SHCS",
+        "Stainless M2x5 SHCS",
+        "Stainless M2x6 SHCS"
+      ],
+      "inspections": [
+        "Confirm fit of aft_carrier",
+        "Confirm fit of aft_carrier_screw_1",
+        "Confirm fit of aft_carrier_screw_2",
+        "Confirm fastener seating and declared torque"
+      ],
+      "instances": [
+        "aft_carrier",
+        "aft_carrier_screw_1",
+        "aft_carrier_screw_2",
+        "gimbal_damper_screw_1",
+        "gimbal_damper_screw_2",
+        "gimbal_damper_screw_3",
+        "gimbal_damper_screw_4",
+        "motor_1",
+        "motor_2",
+        "motor_3",
+        "motor_4",
+        "motor_screw_1",
+        "motor_screw_10",
+        "motor_screw_11",
+        "motor_screw_12",
+        "motor_screw_13",
+        "motor_screw_14",
+        "motor_screw_15",
+        "motor_screw_16",
+        "motor_screw_2",
+        "motor_screw_3",
+        "motor_screw_4",
+        "motor_screw_5",
+        "motor_screw_6",
+        "motor_screw_7",
+        "motor_screw_8",
+        "motor_screw_9",
+        "skid_screw_1",
+        "skid_screw_2",
+        "skid_screw_3",
+        "skid_screw_4",
+        "stack_screw_1",
+        "stack_screw_2",
+        "stack_screw_3",
+        "stack_screw_4",
+        "stack_spacer_1",
+        "stack_spacer_2",
+        "stack_spacer_3",
+        "stack_spacer_4",
+        "standoff_1",
+        "standoff_2",
+        "standoff_3",
+        "standoff_4",
+        "standoff_5",
+        "standoff_bot_screw_1",
+        "standoff_bot_screw_2",
+        "standoff_bot_screw_3",
+        "standoff_bot_screw_4",
+        "standoff_bot_screw_5"
+      ],
+      "notes": [],
+      "parts": [
+        "DarwinFPV 1504 2300KV Brushless Motor",
+        "M2x26 mm 7075-T6 Aluminium Standoff",
+        "Wren-4 PETG-CF Aft Avionics Carrier",
+        "Wren-4 stack_spacer_4mm"
+      ],
+      "step": 2,
+      "title": "Install DarwinFPV 1504 2300KV Brushless Motor and 3 more",
+      "torque": [
+        {
+          "instance_id": "aft_carrier_screw_1",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "aft_carrier_screw_2",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "gimbal_damper_screw_1",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "gimbal_damper_screw_2",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "gimbal_damper_screw_3",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "gimbal_damper_screw_4",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_1",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_10",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_11",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_12",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_13",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_14",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_15",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_16",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_2",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_3",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_4",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_5",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_6",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_7",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_8",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "motor_screw_9",
+          "note": "ISO 4762 M2x4 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "skid_screw_1",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "skid_screw_2",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "skid_screw_3",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "skid_screw_4",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_screw_1",
+          "note": "ISO 4762 M2x12 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_screw_2",
+          "note": "ISO 4762 M2x12 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_screw_3",
+          "note": "ISO 4762 M2x12 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_screw_4",
+          "note": "ISO 4762 M2x12 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_bot_screw_1",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_bot_screw_2",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_bot_screw_3",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_bot_screw_4",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_bot_screw_5",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        }
+      ]
+    },
+    {
+      "adhesives": [
+        {
+          "note": "no adhesive declared for this step",
+          "product": "",
+          "status": "missing",
+          "step": 3,
+          "subject": "bus_capacitor"
+        }
+      ],
+      "fasteners": [
+        "M2 Stainless Steel Hex Nut"
+      ],
+      "inspections": [
+        "Confirm fit of bus_capacitor",
+        "Confirm fit of buzzer",
+        "Confirm fit of cable_clip_port",
+        "Confirm fastener seating and declared torque"
+      ],
+      "instances": [
+        "bus_capacitor",
+        "buzzer",
+        "cable_clip_port",
+        "cable_clip_stbd",
+        "fc_aio",
+        "gimbal_damper_mount",
+        "landing_skid_left",
+        "landing_skid_right",
+        "propeller_1",
+        "propeller_2",
+        "propeller_3",
+        "propeller_4",
+        "radio_receiver",
+        "stack_nut_1",
+        "stack_nut_2",
+        "stack_nut_3",
+        "stack_nut_4",
+        "top_plate",
+        "xt30_host"
+      ],
+      "notes": [],
+      "parts": [
+        "470 uF 25 V Low-ESR Bus Capacitor",
+        "AMASS XT30U-M Host Connector",
+        "Active 5 V Lost-Model Buzzer (9x5.5 mm)",
+        "BetaFPV ELRS Nano 2.4 GHz Receiver",
+        "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+        "JHEMCU GHF405AIO 40A FC/ESC AIO",
+        "Wren-4 1.5 mm T300 3K CF Top Plate",
+        "Wren-4 PETG-CF Landing Skid (left)",
+        "Wren-4 PETG-CF Landing Skid (right)",
+        "Wren-4 PETG-CF nose camera bracket",
+        "Wren-4 Port VTX Harness Clip",
+        "Wren-4 Starboard Camera/Antenna Clip"
+      ],
+      "step": 3,
+      "title": "Install 470 uF 25 V Low-ESR Bus Capacitor and 11 more",
+      "torque": [
+        {
+          "instance_id": "stack_nut_1",
+          "note": "ISO 4032 M2 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_nut_2",
+          "note": "ISO 4032 M2 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_nut_3",
+          "note": "ISO 4032 M2 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "stack_nut_4",
+          "note": "ISO 4032 M2 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        }
+      ]
+    },
+    {
+      "adhesives": [
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_4"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_5"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_6"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_7"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "prop_screw_8"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_top_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_top_screw_2"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_top_screw_5"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "antenna_mount_screw_1"
+        }
+      ],
+      "fasteners": [
+        "Stainless M2x5 SHCS",
+        "Stainless M2x6 SHCS"
+      ],
+      "inspections": [
+        "Confirm fit of antenna_mount",
+        "Confirm fit of antenna_mount_screw_1",
+        "Confirm fit of battery_strap_2",
+        "Confirm fastener seating and declared torque"
+      ],
+      "instances": [
+        "antenna_mount",
+        "antenna_mount_screw_1",
+        "battery_strap_2",
+        "camera_cradle",
+        "prop_screw_1",
+        "prop_screw_2",
+        "prop_screw_3",
+        "prop_screw_4",
+        "prop_screw_5",
+        "prop_screw_6",
+        "prop_screw_7",
+        "prop_screw_8",
+        "standoff_top_screw_1",
+        "standoff_top_screw_2",
+        "standoff_top_screw_5",
+        "xt30_pack"
+      ],
+      "notes": [],
+      "parts": [
+        "16x180 mm Non-Slip Battery Strap",
+        "AMASS XT30U-F Pack Connector",
+        "Wren-4 PETG-CF Aft Antenna Carrier",
+        "Wren-4 printed TPU nose camera cradle (BetaFPV H02, 20 deg uptilt)"
+      ],
+      "step": 4,
+      "title": "Install 16x180 mm Non-Slip Battery Strap and 3 more",
+      "torque": [
+        {
+          "instance_id": "antenna_mount_screw_1",
+          "note": "ISO 4762 M2x5 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_1",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_2",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_3",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_4",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_5",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_6",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_7",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "prop_screw_8",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_top_screw_1",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_top_screw_2",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_top_screw_5",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        }
+      ]
+    },
+    {
+      "adhesives": [
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "gimbal_mount_screw_1"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "gimbal_mount_screw_2"
+        }
+      ],
+      "fasteners": [
+        "Stainless M2x6 SHCS"
+      ],
+      "inspections": [
+        "Confirm fit of battery_strap_1",
+        "Confirm fit of gimbal_mount_screw_1",
+        "Confirm fit of gimbal_mount_screw_2",
+        "Confirm fastener seating and declared torque"
+      ],
+      "instances": [
+        "battery_strap_1",
+        "gimbal_mount_screw_1",
+        "gimbal_mount_screw_2",
+        "rc_antenna"
+      ],
+      "notes": [],
+      "parts": [
+        "16x180 mm Non-Slip Battery Strap",
+        "BetaFPV 2.4 GHz ELRS Antenna"
+      ],
+      "step": 5,
+      "title": "Install 16x180 mm Non-Slip Battery Strap and 1 more",
+      "torque": [
+        {
+          "instance_id": "gimbal_mount_screw_1",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "gimbal_mount_screw_2",
+          "note": "ISO 4762 M2x6 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        }
+      ]
+    },
+    {
+      "adhesives": [
+        {
+          "note": "no adhesive declared for this step",
+          "product": "",
+          "status": "missing",
+          "step": 6,
+          "subject": "battery"
+        }
+      ],
+      "fasteners": [],
+      "inspections": [
+        "Confirm fit of battery",
+        "Confirm fit of camera"
+      ],
+      "instances": [
+        "battery",
+        "camera"
+      ],
+      "notes": [],
+      "parts": [
+        "BetaFPV H02 AIO Camera 5.8G 25mW VTX",
+        "Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion Pack"
+      ],
+      "step": 6,
+      "title": "Install BetaFPV H02 AIO Camera 5.8G 25mW VTX and 1 more",
+      "torque": []
+    },
+    {
+      "adhesives": [
+        {
+          "note": "no adhesive declared for this step",
+          "product": "",
+          "status": "missing",
+          "step": 7,
+          "subject": "canopy"
+        }
+      ],
+      "fasteners": [],
+      "inspections": [
+        "Confirm fit of canopy"
+      ],
+      "instances": [
+        "canopy"
+      ],
+      "notes": [],
+      "parts": [
+        "Wren-4 one-piece body shell (DJI-style)"
+      ],
+      "step": 7,
+      "title": "Install Wren-4 one-piece body shell (DJI-style)",
+      "torque": []
+    },
+    {
+      "adhesives": [
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_top_screw_3"
+        },
+        {
+          "note": "Apply to M2 threads",
+          "product": "Loctite 243 (blue)",
+          "status": "declared",
+          "step": null,
+          "subject": "standoff_top_screw_4"
+        }
+      ],
+      "fasteners": [
+        "Stainless M2x8 SHCS"
+      ],
+      "inspections": [
+        "Confirm fit of standoff_top_screw_3",
+        "Confirm fit of standoff_top_screw_4",
+        "Confirm fastener seating and declared torque"
+      ],
+      "instances": [
+        "standoff_top_screw_3",
+        "standoff_top_screw_4"
+      ],
+      "notes": [],
+      "parts": [],
+      "step": 8,
+      "title": "Install Stainless M2x8 SHCS",
+      "torque": [
+        {
+          "instance_id": "standoff_top_screw_3",
+          "note": "ISO 4762 M2x8 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        },
+        {
+          "instance_id": "standoff_top_screw_4",
+          "note": "ISO 4762 M2x8 + Loctite 243",
+          "source": "declared",
+          "status": "declared",
+          "torque_nm": 0.25
+        }
+      ]
+    }
+  ]
+}

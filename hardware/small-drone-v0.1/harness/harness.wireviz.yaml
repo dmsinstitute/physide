@@ -1,0 +1,256 @@
+# WireViz-compatible harness derived deterministically from harness/harness.json.
+# EMC/SI and hardware crimp/continuity bench verification remain open (physical_validation: false).
+metadata:
+  title: wren4_budget_camera_quadcopter
+  source_schema: franklin.harness_package.v1
+  artifact_sha256: d12a2a034b24d0e57963f462206ac543c385ed348f9d36872f58fe352f662100
+  physical_validation: false
+connectors:
+  fc_aio:
+    type: Solder Pads + JST-SH HD
+    subtype: plug
+    pincount: 11
+    pinlabels:
+    - 5V_OUT
+    - VBAT
+    - BUZZER
+    - GND
+    - CRSF
+    mpn: jhemcu_ghf405aio_40a
+  camera:
+    type: 3-wire pigtail (5V, GND, video)
+    subtype: plug
+    pincount: 3
+    pinlabels:
+    - GND
+    - 5V
+    mpn: betafpv_h02_aio_camera_25mw
+  xt30_host:
+    type: AMASS XT30U
+    subtype: plug
+    pincount: 2
+    pinlabels:
+    - VBAT+
+    - GND
+    mpn: amass_xt30u_m
+  xt30_pack:
+    type: AMASS XT30U
+    subtype: receptacle
+    pincount: 2
+    pinlabels:
+    - VBAT+
+    - GND
+    mpn: amass_xt30u_f
+  radio_receiver:
+    type: Solder Pads + IPEX1
+    subtype: plug
+    pincount: 4
+    pinlabels:
+    - 5V
+    - GND
+    - RX_CRSF
+    - TX_CRSF
+    mpn: betafpv_elrs_nano_24g
+  battery:
+    style: simple
+    type: endpoint
+    pincount: 2
+    pinlabels:
+    - battery.power
+  bus_capacitor:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - bus_capacitor.power
+  motor_1:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_1.phases
+  motor_2:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_2.phases
+  motor_3:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_3.phases
+  motor_4:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_4.phases
+  buzzer:
+    style: simple
+    type: endpoint
+    pincount: 3
+    pinlabels:
+    - buzzer.power
+  rc_antenna:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - rc_antenna.feed
+cables:
+  W001:
+    wirecount: 1
+    length: 0.1201
+    category: bundle
+    gauge: 16 AWG
+    notes: net=main_battery kind=power loom=loom_power current_a=14.1914 vdrop_v=0.02186
+  W002:
+    wirecount: 1
+    length: 0.1171
+    category: bundle
+    gauge: 18 AWG
+    notes: net=bus_capacitor kind=power loom=loom_power current_a=0.02 vdrop_v=5e-05
+  W003:
+    wirecount: 1
+    length: 0.1593
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_1 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01832
+  W004:
+    wirecount: 1
+    length: 0.1293
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_2 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01487
+  W005:
+    wirecount: 1
+    length: 0.1593
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_3 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01832
+  W006:
+    wirecount: 1
+    length: 0.1293
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_4 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01487
+  W007:
+    wirecount: 1
+    length: 0.0768
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00305
+  W008:
+    wirecount: 1
+    length: 0.0737
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00293
+  W009:
+    wirecount: 1
+    length: 0.0911
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00362
+  W010:
+    wirecount: 1
+    length: 0.1497
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00595
+  W011:
+    wirecount: 1
+    length: 0.0852
+    category: bundle
+    notes: net=rc_crsf kind=signal loom=loom_signal gauge=missing
+  W012:
+    wirecount: 1
+    length: 0.0831
+    category: bundle
+    notes: net=rc_antenna_rf kind=signal loom=loom_signal gauge=missing
+  W013:
+    wirecount: 1
+    length: 0.0779
+    category: bundle
+    notes: net=buzzer_ctrl kind=signal loom=loom_signal gauge=missing
+connections:
+- - battery:
+    - 1
+  - W001:
+    - 1
+  - fc_aio:
+    - 1
+- - battery:
+    - 2
+  - W002:
+    - 1
+  - bus_capacitor:
+    - 1
+- - fc_aio:
+    - 2
+  - W003:
+    - 1
+  - motor_1:
+    - 1
+- - fc_aio:
+    - 3
+  - W004:
+    - 1
+  - motor_2:
+    - 1
+- - fc_aio:
+    - 4
+  - W005:
+    - 1
+  - motor_3:
+    - 1
+- - fc_aio:
+    - 5
+  - W006:
+    - 1
+  - motor_4:
+    - 1
+- - fc_aio:
+    - 6
+  - W007:
+    - 1
+  - buzzer:
+    - 1
+- - buzzer:
+    - 2
+  - W008:
+    - 1
+  - radio_receiver:
+    - 1
+- - fc_aio:
+    - 7
+  - W009:
+    - 1
+  - fc_aio:
+    - 8
+- - fc_aio:
+    - 9
+  - W010:
+    - 1
+  - camera:
+    - 1
+- - radio_receiver:
+    - 3
+  - W011:
+    - 1
+  - fc_aio:
+    - 10
+- - radio_receiver:
+    - 1
+  - W012:
+    - 1
+  - rc_antenna:
+    - 1
+- - fc_aio:
+    - 11
+  - W013:
+    - 1
+  - buzzer:
+    - 3

@@ -1,0 +1,26 @@
+{
+  "schema": "wren4.dxf_manifest.v1",
+  "count": 2,
+  "parts": [
+    {
+      "file": "unibody_frame_2p5mm.dxf",
+      "path": "[local path removed]",
+      "bytes": 5616,
+      "sha256": "65543bb4a506737daad76d815027cd702279385978520b97602b4fec7f195583",
+      "units": "mm",
+      "format": "dxf",
+      "polyline_loops": 2,
+      "circle_count": 39
+    },
+    {
+      "file": "top_plate_1p5mm.dxf",
+      "path": "[local path removed]",
+      "bytes": 2044,
+      "sha256": "df7c5850532ca47cacbbc146dca817f89b65b43ea5f2b9d7d171380f82e74ffe",
+      "units": "mm",
+      "format": "dxf",
+      "polyline_loops": 1,
+      "circle_count": 6
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "artifact_sha256": "c346742381462108a475ec31576b7c370aa6af2567f553bb99ee75554f363327",
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "condition": "dry",
+  "fidelity": "estimated",
+  "order_lines": [],
+  "pattern_count": 0,
+  "patterns": [],
+  "physical_validation": false,
+  "property_class": "12.9",
+  "schema": "franklin.fastener_schedule.v1",
+  "scope": "patterns are derived from hole features in the geometry; a hole that is not modelled produces no fastener. Torques are computed from thread geometry and grade, not measured on this joint.",
+  "selections": [],
+  "specified_count": 0,
+  "torque_status": "computed",
+  "unspecified": []
+}

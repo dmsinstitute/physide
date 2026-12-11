@@ -1,0 +1,65 @@
+# Wren-4 Budget 4-inch Camera Quadcopter Starter ArduCopter Parameter File
+# Target Board: JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)
+# Firmware: ArduCopter >= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)
+# Status: UNFLOWN STARTER PARAMETERS -- BENCH VERIFICATION REQUIRED (physical_validation: false)
+#
+# FIRST-BUILD SAFETY (read before the first power-up):
+# 0. Props OFF for every bench step. Use a smoke stopper (or a 1 A fuse) on the first battery plug-in.
+#    Charge the Flywoo 4S Li-ion pack only on a balance charger set to Li-ion, 4S, max 4.20 V/cell.
+# 1. Flashing: JHEMCUF405PRO docs warn that devices on USART1/3/4 can block DFU flashing; if the board
+#    will not enter DFU, unplug the ELRS receiver RX wire while flashing.
+# 2. Motor order and direction (props off, Mission Planner > Motor Test): 1=front-right CW,
+#    2=rear-left CW, 3=front-left CCW, 4=rear-right CCW. Swap any two motor wires to reverse one.
+# 3. Calibrate BATT_VOLT_MULT against a multimeter so the low-battery land action triggers correctly.
+# 4. Camera: BetaFPV H02 runs on 5 V only. Check which wire is red (5 V) on YOUR H02 version before
+#    soldering; BetaFPV changed the wire order between versions. Set the VTX channel with its button
+#    and match it on your goggles/receiver.
+# 5. No GPS: there is no return-to-home. Fly in AltHold within sight, in calm air, over grass.
+#    Radio loss or low battery makes the drone LAND where it is.
+
+# --- Airframe & ESC (4-inch Deadcat quad, DarwinFPV 1504 2300KV, GHF405AIO 40A, DShot600) ---
+FRAME_CLASS,1
+FRAME_TYPE,1
+MOT_PWM_TYPE,6
+SERVO1_FUNCTION,33
+SERVO2_FUNCTION,34
+SERVO3_FUNCTION,35
+SERVO4_FUNCTION,36
+
+# --- Battery monitor: Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion ---
+BATT_MONITOR,4
+BATT_CAPACITY,3000
+BATT_ARM_VOLT,14.0
+BATT_LOW_VOLT,12.8
+BATT_CRT_VOLT,12.0
+BATT_FS_LOW_ACT,1
+BATT_FS_CRT_ACT,1
+
+# --- Radio: BetaFPV ELRS Nano on SERIAL1 (CRSF) ---
+SERIAL1_PROTOCOL,23
+SERIAL1_BAUD,416
+RC_PROTOCOLS,512
+# Radio-loss failsafe: land
+FS_THR_ENABLE,3
+
+# --- Unused UARTs (no GPS / optical flow / gimbal / digital OSD on Wren-4) ---
+SERIAL2_PROTOCOL,-1
+SERIAL3_PROTOCOL,-1
+SERIAL4_PROTOCOL,-1
+SERIAL6_PROTOCOL,-1
+GPS1_TYPE,0
+COMPASS_ENABLE,0
+OSD_TYPE,0
+
+# --- Beginner flight modes on the radio's mode switch ---
+# AltHold holds height by barometer (still drifts sideways: no GPS). Stabilize = manual throttle.
+FLTMODE1,2
+FLTMODE2,2
+FLTMODE3,0
+FLTMODE4,0
+FLTMODE5,9
+FLTMODE6,9
+
+# --- Buzzer & pre-arm checks ---
+NTF_BUZZ_TYPES,1
+ARMING_CHECK,1

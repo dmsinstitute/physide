@@ -1,0 +1,2010 @@
+{
+  "document_id": "wren4_budget_camera_quadcopter",
+  "document_sha256": "30eb3a99714054b75aa906dbb660115b1c89994018b636a729b76f3ff5395f7c",
+  "physical_validation": false,
+  "simulation_qualification": "Analysis only. Bench thrust-stand sweep and flight testing remain open.",
+  "requirement": {
+    "payload_kg": 0.01,
+    "endurance_s": 600.0,
+    "max_wind_speed_m_s": 4.0,
+    "rotor_count": 4,
+    "attitude_actuation": "none",
+    "vane_area_m2": null,
+    "vane_arm_m": null,
+    "vane_max_deflection_rad": null,
+    "dynamic_pressure_ref_pa": null,
+    "max_yaw_torque_nm": null,
+    "max_tilt_torque_nm": null,
+    "minimum_thrust_to_weight": 2.5,
+    "target_altitude_m": 1.0,
+    "frame_mass_kg": null,
+    "max_rotor_span_m": 0.35,
+    "battery_part_number": "Flywoo Explorer 4S1P Molicel P30B 3000mAh",
+    "motor_part_number": "DarwinFPV 1504 2300KV",
+    "esc_part_number": "JHEMCU GHF405AIO 40A",
+    "propeller_part_number": "Gemfan Hurricane 4023-3"
+  },
+  "input_sizing": {
+    "adapter": "franklin.aerial.preliminary_sizing.v1",
+    "passed": true,
+    "qualification": "provisional",
+    "requirement": {
+      "payload_kg": 0.01,
+      "endurance_s": 600.0,
+      "max_wind_speed_m_s": 4.0,
+      "rotor_count": 4,
+      "attitude_actuation": "none",
+      "vane_area_m2": null,
+      "vane_arm_m": null,
+      "vane_max_deflection_rad": null,
+      "dynamic_pressure_ref_pa": null,
+      "max_yaw_torque_nm": null,
+      "max_tilt_torque_nm": null,
+      "minimum_thrust_to_weight": 2.5,
+      "target_altitude_m": 1.0,
+      "frame_mass_kg": null,
+      "max_rotor_span_m": 0.35,
+      "battery_part_number": "Flywoo Explorer 4S1P Molicel P30B 3000mAh",
+      "motor_part_number": "DarwinFPV 1504 2300KV",
+      "esc_part_number": "JHEMCU GHF405AIO 40A",
+      "propeller_part_number": "Gemfan Hurricane 4023-3"
+    },
+    "assumptions": {
+      "air_density_kg_m3": 1.225,
+      "battery_reserve_fraction": 0.2,
+      "battery_energy_derate": 0.9,
+      "hover_propulsive_efficiency": 0.3846181430525579,
+      "maximum_power_to_air_efficiency": 0.72,
+      "rotor_clearance_fraction": 0.1,
+      "avionics_mass_kg": 0.12,
+      "avionics_power_w": 3.5,
+      "wiring_mass_kg": 0.04,
+      "frame_fixed_mass_kg": 0.4,
+      "frame_arm_linear_mass_kg_m": 0.135,
+      "drag_coefficient": 1.0,
+      "centre_plate_diameter_m": 0.115,
+      "arm_width_m": 0.011,
+      "arm_height_m": 0.006
+    },
+    "selection": {
+      "battery": {
+        "component_id": "flywoo_explorer_p30b_4s1p_3000mah",
+        "kind": "battery_pack",
+        "manufacturer": "Molicel",
+        "part_number": "Flywoo Explorer 4S1P Molicel P30B 3000mAh",
+        "record_path": "[local path removed]",
+        "mass_kg": 0.1965,
+        "bounding_box_m": [
+          0.067,
+          0.038,
+          0.038
+        ],
+        "performance": {
+          "series_cells": 4,
+          "capacity_ah": 3.0,
+          "nominal_energy_wh": 43.2,
+          "nominal_voltage_v": 14.4
+        },
+        "interfaces": [],
+        "source_urls": [
+          "https://flywoo.net/products/flywoo-explorer-molicell-p30b-18650-4s1p-3000mah-lionpack-battery"
+        ],
+        "models": {},
+        "uncertainty": {},
+        "provenance": {
+          "geometry_source": "Saved Franklin envelope",
+          "physical_validation": false
+        }
+      },
+      "motor": {
+        "component_id": "darwinfpv_1504_2300kv",
+        "kind": "brushless_motor",
+        "manufacturer": "DarwinFPV",
+        "part_number": "DarwinFPV 1504 2300KV",
+        "record_path": "[local path removed]",
+        "mass_kg": 0.01,
+        "bounding_box_m": [
+          0.018597242269559798,
+          0.01859862108366672,
+          0.0165
+        ],
+        "performance": {
+          "bench_voltage_v": 16.0,
+          "bench_peak_current_a": 6.5,
+          "bench_peak_power_w": 104.0,
+          "bench_peak_thrust_gf": 323.0,
+          "kv_rpm_per_v": 2300
+        },
+        "interfaces": [],
+        "source_urls": [
+          "https://darwinfpv.com/products/darwinfpv-1504-motor"
+        ],
+        "models": {},
+        "uncertainty": {},
+        "provenance": {
+          "geometry_source": "Saved Franklin envelope",
+          "physical_validation": false
+        }
+      },
+      "esc": {
+        "component_id": "jhemcu_ghf405aio_40a",
+        "kind": "electronic_speed_controller",
+        "manufacturer": "JHEMCU",
+        "part_number": "JHEMCU GHF405AIO 40A",
+        "record_path": "[local path removed]",
+        "mass_kg": 0.0071,
+        "bounding_box_m": [
+          0.033,
+          0.033,
+          0.004
+        ],
+        "performance": {
+          "physical_boards": 1,
+          "channels": 4,
+          "rated_current_a_per_channel": 40,
+          "target": "JHEMCUF405PRO"
+        },
+        "interfaces": [],
+        "source_urls": [
+          "https://www.jhemcu.com"
+        ],
+        "models": {},
+        "uncertainty": {},
+        "provenance": {
+          "geometry_source": "Saved Franklin envelope",
+          "physical_validation": false
+        }
+      },
+      "propeller": {
+        "component_id": "gemfan_hurricane_4023_3_1",
+        "kind": "propeller",
+        "manufacturer": "Gemfan",
+        "part_number": "Gemfan Hurricane 4023-3",
+        "record_path": "[local path removed]",
+        "mass_kg": 0.002,
+        "bounding_box_m": [
+          0.1016,
+          0.1016,
+          0.005
+        ],
+        "performance": {
+          "diameter_m": 0.1016,
+          "pitch_m": 0.05842
+        },
+        "interfaces": [],
+        "source_urls": [
+          "https://www.gemfanhobby.com"
+        ],
+        "models": {},
+        "uncertainty": {},
+        "provenance": {
+          "geometry_source": "Saved Franklin envelope",
+          "physical_validation": false
+        }
+      },
+      "rotor_count": 4,
+      "flight_controller": null,
+      "radio_receiver": null,
+      "gnss_module": null,
+      "power_module": null
+    },
+    "mass": {
+      "payload_kg": 0.01,
+      "battery_kg": 0.1965,
+      "motors_kg": 0.04,
+      "escs_kg": 0.0071,
+      "propellers_kg": 0.008,
+      "frame_kg": 0.04792314041915244,
+      "avionics_and_wiring_kg": 0.11204590074319848,
+      "takeoff_mass_kg": 0.421569041162351,
+      "frame_mass_status": "provided"
+    },
+    "motor_radius_m": 0.09808159868191382,
+    "motor_span_m": 0.19616319736382765,
+    "adjacent_rotor_clearance_m": 0.0744,
+    "disk_area_each_m2": 0.008107319665559963,
+    "projected_frontal_area_m2": 0.0109585,
+    "drag_at_requirement_n": 0.1073933,
+    "required_thrust_at_wind_n": 4.135574676326194,
+    "available_thrust_n": 12.6701918,
+    "thrust_to_weight": 3.0647411784264214,
+    "hover_power_at_wind_w": 81.2923159276121,
+    "hover_current_at_wind_a": 5.080769745475756,
+    "usable_battery_energy_wh": 31.104000000000003,
+    "estimated_endurance_s": 1377.4290807474254,
+    "findings": [
+      {
+        "code": "published_peak_thrust_to_weight",
+        "status": "pass",
+        "passed": true,
+        "blocking": true,
+        "evidence": "derived",
+        "detail": "Published DarwinFPV 1504 2300KV 4S (16 V) 4023-3 peak (323 gf x 4) divided by saved closed CAD mass.",
+        "measured": {
+          "value": 3.0647411784264214
+        },
+        "limit": {
+          "minimum": 2.5
+        },
+        "recovery": []
+      },
+      {
+        "code": "nominal_rotor_span",
+        "status": "pass",
+        "passed": true,
+        "blocking": true,
+        "evidence": "derived",
+        "detail": "Computed from saved Deadcat motor centres plus Gemfan 4023-3 diameter.",
+        "measured": {
+          "span_m": 0.2977631973638276
+        },
+        "limit": {
+          "maximum_m": 0.35
+        },
+        "recovery": []
+      }
+    ],
+    "formulae": {
+      "power": "Momentum scaling T^(3/2)/sqrt(2*rho*A)/eta_peak anchored to published 323 gf @ 104 W peak plus 11 W avionics"
+    },
+    "not_included": [
+      "measured partial-throttle dyno curve",
+      "installed rotor losses",
+      "battery sag and temperature",
+      "actual controller and link validation"
+    ],
+    "artifact_sha256": "d5926b8acd42d7aaab0fedf7b01d56464b769a52c13e0c4c15a7b9e92a29b6e3"
+  },
+  "propulsion_model": {
+    "source": "https://darwinfpv.com/products/darwinfpv-1504-motor",
+    "anchor_type": "published_single_point_peak_with_conservative_momentum_scaling",
+    "published_peak_voltage_v": 16.0,
+    "published_peak_thrust_gf": 323.0,
+    "published_peak_current_a": 6.5,
+    "published_peak_power_w": 104.0,
+    "derived_peak_actuator_efficiency_eta_peak": 0.3846,
+    "motor": "DarwinFPV 1504 2300KV",
+    "propeller": "Gemfan Hurricane 4023-3",
+    "avionics_power_assumption_w": 3.5,
+    "model_scope": "No fabricated partial-throttle dyno curve. Anchored strictly to DarwinFPV published 1504 2300KV + Gemfan 4023-3 4S (16 V) peak (323 gf @ 6.5 A, 104 W -> eta_peak ~ 0.3846) and scaled to partial thrust via momentum theory T^(3/2)/sqrt(2*rho*A)/eta_peak, paired with an explicit eta=0.35..0.50 & avionics 3.5..5 W grid."
+  },
+  "static_trim": {
+    "hover": {
+      "thrust_per_motor_gf": [
+        95.76374343916828,
+        115.02077714200723,
+        95.23734443449706,
+        115.54717614667845
+      ],
+      "min_motor_thrust_gf": 95.23734443449706,
+      "max_motor_thrust_gf": 115.54717614667845,
+      "motor_to_motor_thrust_ratio": 1.213254914159752,
+      "propulsion_electrical_power_w": 77.7923159276121,
+      "bus_power_w_at_16v_momentum_scaled": 81.2923159276121,
+      "current_a_at_16v": 5.080769745475756,
+      "motor_thrust_margin_to_published_peak_gf": 207.45282385332155
+    },
+    "two_to_one": {
+      "thrust_per_motor_gf": [
+        191.52748687833656,
+        230.04155428401447,
+        190.47468886899412,
+        231.0943522933569
+      ],
+      "min_motor_thrust_gf": 190.47468886899412,
+      "max_motor_thrust_gf": 231.0943522933569,
+      "motor_to_motor_thrust_ratio": 1.213254914159752,
+      "propulsion_electrical_power_w": 220.0298964664831,
+      "bus_power_w_at_16v_momentum_scaled": 223.5298964664831,
+      "current_a_at_16v": 13.970618529155194,
+      "motor_thrust_margin_to_published_peak_gf": 91.9056477066431
+    }
+  },
+  "voltage_current_sensitivity": {
+    "rating_a": 30.0,
+    "minimum_loaded_voltage_v_at_two_to_one_for_nominal_rating": 7.451,
+    "samples": [
+      {
+        "loaded_voltage_v": 16.8,
+        "equivalent_current_a": 13.305,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 16.0,
+        "equivalent_current_a": 13.971,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 15.2,
+        "equivalent_current_a": 14.706,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 14.8,
+        "equivalent_current_a": 15.103,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 14.4,
+        "equivalent_current_a": 15.523,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 14.0,
+        "equivalent_current_a": 15.966,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 13.6,
+        "equivalent_current_a": 16.436,
+        "within_connector_rating": true
+      },
+      {
+        "loaded_voltage_v": 13.2,
+        "equivalent_current_a": 16.934,
+        "within_connector_rating": true
+      }
+    ],
+    "method": "Hold momentum-scaled 2:1 electrical power constant and divide by loaded battery voltage."
+  },
+  "short_flight_simulation": {
+    "scenarios": [
+      {
+        "case": "still_air",
+        "scenario": {
+          "duration_s": 20.0,
+          "time_step_s": 0.01,
+          "target_altitude_m": 1.0,
+          "mean_wind_m_s": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gust_standard_deviation_m_s": 0.0,
+          "gust_time_constant_s": 1.4,
+          "seed": 42,
+          "trace_interval_s": 0.05
+        },
+        "passed": true,
+        "termination": "completed",
+        "flight_metrics": {
+          "final_position_m": [
+            1.993504118077665e-14,
+            4.927267105197752e-14,
+            0.9999999999993443
+          ],
+          "final_velocity_m_s": [
+            -3.5996544254225884e-14,
+            -6.361893477549447e-14,
+            1.0305992322648925e-12
+          ],
+          "final_altitude_error_m": 6.556977183436175e-13,
+          "final_horizontal_error_m": 5.315262909278942e-14,
+          "steady_position_rmse_m": 1.4530779815180116e-05,
+          "maximum_tilt_deg": 5.422271166321229e-13,
+          "maximum_speed_m_s": 0.46785069210114005,
+          "maximum_rotor_thrust_n": 1.0733199552907176,
+          "actuator_saturation_fraction": 0.0,
+          "energy_used_wh": 0.4482147484658694,
+          "mean_electrical_power_w": 80.6786547238565,
+          "maximum_electrical_power_w": 85.5544879367953,
+          "ground_contacts_after_takeoff": 0,
+          "simulated_steps": 2000
+        },
+        "steady_min_motor_thrust_gf": 95.23499632031574,
+        "steady_max_motor_thrust_gf": 115.54717614666103,
+        "momentum_scaled_mean_steady_power_w": 81.2921728959362,
+        "endurance_projection_s": 1377.4315043016597,
+        "firmware_status": "Franklin 6-DOF controller and static Deadcat trim offset. ArduCopter PID/notch filter tuning & RF link remain unflown.",
+        "findings": [
+          {
+            "code": "sizing_preconditions_passed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "sizing report qualification is provisional",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair blocking sizing findings before flight simulation"
+            ]
+          },
+          {
+            "code": "simulation_completed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "termination reason: completed",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "reduce time step or repair controller/actuator divergence"
+            ]
+          },
+          {
+            "code": "final_altitude_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final altitude error 0.000 m",
+            "measured": {
+              "error_m": 6.556977183436175e-13
+            },
+            "limit": {
+              "maximum_m": 0.25
+            },
+            "recovery": [
+              "retune vertical controller",
+              "increase thrust headroom"
+            ]
+          },
+          {
+            "code": "final_horizontal_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final horizontal error 0.000 m",
+            "measured": {
+              "error_m": 5.315262909278942e-14
+            },
+            "limit": {
+              "maximum_m": 0.5
+            },
+            "recovery": [
+              "retune position/attitude control",
+              "reduce wind requirement"
+            ]
+          },
+          {
+            "code": "steady_position_rmse",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "steady position RMSE 0.000 m",
+            "measured": {
+              "rmse_m": 1.4530779815180116e-05
+            },
+            "limit": {
+              "maximum_m": 0.65
+            },
+            "recovery": [
+              "retune controller or increase simulation duration"
+            ]
+          },
+          {
+            "code": "attitude_envelope",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "maximum tilt 0.0 deg",
+            "measured": {
+              "maximum_tilt_deg": 5.422271166321229e-13
+            },
+            "limit": {
+              "maximum_deg": 50.0
+            },
+            "recovery": [
+              "reduce wind/gusts",
+              "increase thrust and torque authority"
+            ]
+          },
+          {
+            "code": "actuator_saturation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "rotor commands saturated in 0.0% of steps",
+            "measured": {
+              "fraction": 0.0
+            },
+            "limit": {
+              "maximum_fraction": 0.25
+            },
+            "recovery": [
+              "increase actuator authority",
+              "reduce controller demand"
+            ]
+          },
+          {
+            "code": "no_ground_contact_after_takeoff",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "0 ground contacts after takeoff",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair altitude control or thrust sizing"
+            ]
+          },
+          {
+            "code": "battery_energy_for_simulation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "used 0.448 Wh of 31.1 Wh usable",
+            "measured": {
+              "energy_used_wh": 0.4482147484658694
+            },
+            "limit": {
+              "usable_energy_wh": 31.104000000000003
+            },
+            "recovery": [
+              "increase usable energy or shorten mission"
+            ]
+          }
+        ],
+        "trace_sha256": "38cd3fcb5d1adc1ab8601911b2c22249cb64d4e595841b25173e445315b305ef",
+        "artifact_sha256": "153510dbb4f7594c5d57e8c3d6a65c839cad2aa2021dbfc47782e322841aac08"
+      },
+      {
+        "case": "saved_wind_target",
+        "scenario": {
+          "duration_s": 20.0,
+          "time_step_s": 0.01,
+          "target_altitude_m": 1.0,
+          "mean_wind_m_s": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "gust_standard_deviation_m_s": 0.0,
+          "gust_time_constant_s": 1.4,
+          "seed": 42,
+          "trace_interval_s": 0.05
+        },
+        "passed": true,
+        "termination": "completed",
+        "flight_metrics": {
+          "final_position_m": [
+            -0.04708252552673574,
+            3.26292925592076e-14,
+            1.0027820318346017
+          ],
+          "final_velocity_m_s": [
+            -0.2751952363696337,
+            -4.148306271726116e-14,
+            0.006236146888798695
+          ],
+          "final_altitude_error_m": 0.0027820318346016837,
+          "final_horizontal_error_m": 0.04708252552673574,
+          "steady_position_rmse_m": 0.21586061487585675,
+          "maximum_tilt_deg": 3.5873282764362155,
+          "maximum_speed_m_s": 0.4798421849768152,
+          "maximum_rotor_thrust_n": 1.0770911112902057,
+          "actuator_saturation_fraction": 0.0,
+          "energy_used_wh": 0.44856842963768795,
+          "mean_electrical_power_w": 80.74231733478383,
+          "maximum_electrical_power_w": 85.6260772957164,
+          "ground_contacts_after_takeoff": 0,
+          "simulated_steps": 2000
+        },
+        "steady_min_motor_thrust_gf": 94.73278968440476,
+        "steady_max_motor_thrust_gf": 116.31315497107985,
+        "momentum_scaled_mean_steady_power_w": 81.37102406974404,
+        "endurance_projection_s": 1376.096728290226,
+        "firmware_status": "Franklin 6-DOF controller and static Deadcat trim offset. ArduCopter PID/notch filter tuning & RF link remain unflown.",
+        "findings": [
+          {
+            "code": "sizing_preconditions_passed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "sizing report qualification is provisional",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair blocking sizing findings before flight simulation"
+            ]
+          },
+          {
+            "code": "simulation_completed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "termination reason: completed",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "reduce time step or repair controller/actuator divergence"
+            ]
+          },
+          {
+            "code": "final_altitude_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final altitude error 0.003 m",
+            "measured": {
+              "error_m": 0.0027820318346016837
+            },
+            "limit": {
+              "maximum_m": 0.25
+            },
+            "recovery": [
+              "retune vertical controller",
+              "increase thrust headroom"
+            ]
+          },
+          {
+            "code": "final_horizontal_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final horizontal error 0.047 m",
+            "measured": {
+              "error_m": 0.04708252552673574
+            },
+            "limit": {
+              "maximum_m": 0.5
+            },
+            "recovery": [
+              "retune position/attitude control",
+              "reduce wind requirement"
+            ]
+          },
+          {
+            "code": "steady_position_rmse",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "steady position RMSE 0.216 m",
+            "measured": {
+              "rmse_m": 0.21586061487585675
+            },
+            "limit": {
+              "maximum_m": 0.65
+            },
+            "recovery": [
+              "retune controller or increase simulation duration"
+            ]
+          },
+          {
+            "code": "attitude_envelope",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "maximum tilt 3.6 deg",
+            "measured": {
+              "maximum_tilt_deg": 3.5873282764362155
+            },
+            "limit": {
+              "maximum_deg": 50.0
+            },
+            "recovery": [
+              "reduce wind/gusts",
+              "increase thrust and torque authority"
+            ]
+          },
+          {
+            "code": "actuator_saturation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "rotor commands saturated in 0.0% of steps",
+            "measured": {
+              "fraction": 0.0
+            },
+            "limit": {
+              "maximum_fraction": 0.25
+            },
+            "recovery": [
+              "increase actuator authority",
+              "reduce controller demand"
+            ]
+          },
+          {
+            "code": "no_ground_contact_after_takeoff",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "0 ground contacts after takeoff",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair altitude control or thrust sizing"
+            ]
+          },
+          {
+            "code": "battery_energy_for_simulation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "used 0.449 Wh of 31.1 Wh usable",
+            "measured": {
+              "energy_used_wh": 0.44856842963768795
+            },
+            "limit": {
+              "usable_energy_wh": 31.104000000000003
+            },
+            "recovery": [
+              "increase usable energy or shorten mission"
+            ]
+          }
+        ],
+        "trace_sha256": "371308da70df9058d40be887ec5082af515558951c5453e4fcc601de98199fb1",
+        "artifact_sha256": "12ef06255bc28cbb63ccaaf85a0c51aa7aa71b9e5c24db6858d1b04679429967"
+      },
+      {
+        "case": "crosswind_with_gusts",
+        "scenario": {
+          "duration_s": 20.0,
+          "time_step_s": 0.01,
+          "target_altitude_m": 1.0,
+          "mean_wind_m_s": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "gust_standard_deviation_m_s": 0.8,
+          "gust_time_constant_s": 1.4,
+          "seed": 37,
+          "trace_interval_s": 0.05
+        },
+        "passed": true,
+        "termination": "completed",
+        "flight_metrics": {
+          "final_position_m": [
+            0.06170300480056834,
+            -0.2448392011595183,
+            1.043007311067466
+          ],
+          "final_velocity_m_s": [
+            0.47309469833359297,
+            -0.9506664899891116,
+            0.08119361301247822
+          ],
+          "final_altitude_error_m": 0.043007311067466025,
+          "final_horizontal_error_m": 0.2524945449427572,
+          "steady_position_rmse_m": 0.48634678628912137,
+          "maximum_tilt_deg": 9.564540816283289,
+          "maximum_speed_m_s": 1.1645646703423385,
+          "maximum_rotor_thrust_n": 1.0877137006633253,
+          "actuator_saturation_fraction": 0.0,
+          "energy_used_wh": 0.4498512213075703,
+          "mean_electrical_power_w": 80.97321983536266,
+          "maximum_electrical_power_w": 85.66752201829742,
+          "ground_contacts_after_takeoff": 0,
+          "simulated_steps": 2000
+        },
+        "steady_min_motor_thrust_gf": 93.24498996533517,
+        "steady_max_motor_thrust_gf": 121.07084542055209,
+        "momentum_scaled_mean_steady_power_w": 81.72667538888203,
+        "endurance_projection_s": 1370.1083454966142,
+        "firmware_status": "Franklin 6-DOF controller and static Deadcat trim offset. ArduCopter PID/notch filter tuning & RF link remain unflown.",
+        "findings": [
+          {
+            "code": "sizing_preconditions_passed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "sizing report qualification is provisional",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair blocking sizing findings before flight simulation"
+            ]
+          },
+          {
+            "code": "simulation_completed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "termination reason: completed",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "reduce time step or repair controller/actuator divergence"
+            ]
+          },
+          {
+            "code": "final_altitude_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final altitude error 0.043 m",
+            "measured": {
+              "error_m": 0.043007311067466025
+            },
+            "limit": {
+              "maximum_m": 0.25
+            },
+            "recovery": [
+              "retune vertical controller",
+              "increase thrust headroom"
+            ]
+          },
+          {
+            "code": "final_horizontal_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final horizontal error 0.252 m",
+            "measured": {
+              "error_m": 0.2524945449427572
+            },
+            "limit": {
+              "maximum_m": 0.5
+            },
+            "recovery": [
+              "retune position/attitude control",
+              "reduce wind requirement"
+            ]
+          },
+          {
+            "code": "steady_position_rmse",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "steady position RMSE 0.486 m",
+            "measured": {
+              "rmse_m": 0.48634678628912137
+            },
+            "limit": {
+              "maximum_m": 0.65
+            },
+            "recovery": [
+              "retune controller or increase simulation duration"
+            ]
+          },
+          {
+            "code": "attitude_envelope",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "maximum tilt 9.6 deg",
+            "measured": {
+              "maximum_tilt_deg": 9.564540816283289
+            },
+            "limit": {
+              "maximum_deg": 50.0
+            },
+            "recovery": [
+              "reduce wind/gusts",
+              "increase thrust and torque authority"
+            ]
+          },
+          {
+            "code": "actuator_saturation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "rotor commands saturated in 0.0% of steps",
+            "measured": {
+              "fraction": 0.0
+            },
+            "limit": {
+              "maximum_fraction": 0.25
+            },
+            "recovery": [
+              "increase actuator authority",
+              "reduce controller demand"
+            ]
+          },
+          {
+            "code": "no_ground_contact_after_takeoff",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "0 ground contacts after takeoff",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair altitude control or thrust sizing"
+            ]
+          },
+          {
+            "code": "battery_energy_for_simulation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "used 0.450 Wh of 31.1 Wh usable",
+            "measured": {
+              "energy_used_wh": 0.4498512213075703
+            },
+            "limit": {
+              "usable_energy_wh": 31.104000000000003
+            },
+            "recovery": [
+              "increase usable energy or shorten mission"
+            ]
+          }
+        ],
+        "trace_sha256": "51a1d1c8a364ac5483d2222209334010a30bc4329cfc8dc284017cf925abe9d9",
+        "artifact_sha256": "18a27f28b03ef8d8c681ad7b1cd0624596467525069016f2296a242481eaed76"
+      },
+      {
+        "case": "crosswind_with_gusts_alternate_seed",
+        "scenario": {
+          "duration_s": 20.0,
+          "time_step_s": 0.01,
+          "target_altitude_m": 1.0,
+          "mean_wind_m_s": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "gust_standard_deviation_m_s": 0.8,
+          "gust_time_constant_s": 1.4,
+          "seed": 57,
+          "trace_interval_s": 0.05
+        },
+        "passed": true,
+        "termination": "completed",
+        "flight_metrics": {
+          "final_position_m": [
+            -0.14467337624496257,
+            0.40783505626450817,
+            1.0179801304925453
+          ],
+          "final_velocity_m_s": [
+            0.22868032203416178,
+            0.3809924868288803,
+            0.01574904662268958
+          ],
+          "final_altitude_error_m": 0.01798013049254532,
+          "final_horizontal_error_m": 0.43273527578924165,
+          "steady_position_rmse_m": 0.2516127006163094,
+          "maximum_tilt_deg": 4.087307501361118,
+          "maximum_speed_m_s": 0.4759295696891514,
+          "maximum_rotor_thrust_n": 1.077305098722266,
+          "actuator_saturation_fraction": 0.0,
+          "energy_used_wh": 0.44871872064717,
+          "mean_electrical_power_w": 80.7693697164906,
+          "maximum_electrical_power_w": 85.63293654031706,
+          "ground_contacts_after_takeoff": 0,
+          "simulated_steps": 2000
+        },
+        "steady_min_motor_thrust_gf": 94.41005963323408,
+        "steady_max_motor_thrust_gf": 116.36941335505713,
+        "momentum_scaled_mean_steady_power_w": 81.39977055074041,
+        "endurance_projection_s": 1375.6107571605617,
+        "firmware_status": "Franklin 6-DOF controller and static Deadcat trim offset. ArduCopter PID/notch filter tuning & RF link remain unflown.",
+        "findings": [
+          {
+            "code": "sizing_preconditions_passed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "sizing report qualification is provisional",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair blocking sizing findings before flight simulation"
+            ]
+          },
+          {
+            "code": "simulation_completed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "termination reason: completed",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "reduce time step or repair controller/actuator divergence"
+            ]
+          },
+          {
+            "code": "final_altitude_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final altitude error 0.018 m",
+            "measured": {
+              "error_m": 0.01798013049254532
+            },
+            "limit": {
+              "maximum_m": 0.25
+            },
+            "recovery": [
+              "retune vertical controller",
+              "increase thrust headroom"
+            ]
+          },
+          {
+            "code": "final_horizontal_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final horizontal error 0.433 m",
+            "measured": {
+              "error_m": 0.43273527578924165
+            },
+            "limit": {
+              "maximum_m": 0.5
+            },
+            "recovery": [
+              "retune position/attitude control",
+              "reduce wind requirement"
+            ]
+          },
+          {
+            "code": "steady_position_rmse",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "steady position RMSE 0.252 m",
+            "measured": {
+              "rmse_m": 0.2516127006163094
+            },
+            "limit": {
+              "maximum_m": 0.65
+            },
+            "recovery": [
+              "retune controller or increase simulation duration"
+            ]
+          },
+          {
+            "code": "attitude_envelope",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "maximum tilt 4.1 deg",
+            "measured": {
+              "maximum_tilt_deg": 4.087307501361118
+            },
+            "limit": {
+              "maximum_deg": 50.0
+            },
+            "recovery": [
+              "reduce wind/gusts",
+              "increase thrust and torque authority"
+            ]
+          },
+          {
+            "code": "actuator_saturation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "rotor commands saturated in 0.0% of steps",
+            "measured": {
+              "fraction": 0.0
+            },
+            "limit": {
+              "maximum_fraction": 0.25
+            },
+            "recovery": [
+              "increase actuator authority",
+              "reduce controller demand"
+            ]
+          },
+          {
+            "code": "no_ground_contact_after_takeoff",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "0 ground contacts after takeoff",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair altitude control or thrust sizing"
+            ]
+          },
+          {
+            "code": "battery_energy_for_simulation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "used 0.449 Wh of 31.1 Wh usable",
+            "measured": {
+              "energy_used_wh": 0.44871872064717
+            },
+            "limit": {
+              "usable_energy_wh": 31.104000000000003
+            },
+            "recovery": [
+              "increase usable energy or shorten mission"
+            ]
+          }
+        ],
+        "trace_sha256": "4203fa7899420eac005ffc2244308eb40f72fcb5c1219542829ee93a1ccdcba2",
+        "artifact_sha256": "cf5f73869e3ff859f29c2f486c7181855bf654797da732031c7c1850dffdbe61"
+      },
+      {
+        "case": "steady_wind_finer_step",
+        "scenario": {
+          "duration_s": 20.0,
+          "time_step_s": 0.005,
+          "target_altitude_m": 1.0,
+          "mean_wind_m_s": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "gust_standard_deviation_m_s": 0.0,
+          "gust_time_constant_s": 1.4,
+          "seed": 42,
+          "trace_interval_s": 0.05
+        },
+        "passed": true,
+        "termination": "completed",
+        "flight_metrics": {
+          "final_position_m": [
+            -0.04618530081012607,
+            3.116837133867382e-14,
+            1.0027448426064467
+          ],
+          "final_velocity_m_s": [
+            -0.27632246410900074,
+            -4.1700947431284704e-14,
+            0.006228751327496701
+          ],
+          "final_altitude_error_m": 0.0027448426064466958,
+          "final_horizontal_error_m": 0.04618530081012607,
+          "steady_position_rmse_m": 0.21617918824111967,
+          "maximum_tilt_deg": 3.5921340582277836,
+          "maximum_speed_m_s": 0.47998097749644786,
+          "maximum_rotor_thrust_n": 1.0770077284075152,
+          "actuator_saturation_fraction": 0.0,
+          "energy_used_wh": 0.4485787160375244,
+          "mean_electrical_power_w": 80.7441688867544,
+          "maximum_electrical_power_w": 85.61541684279014,
+          "ground_contacts_after_takeoff": 0,
+          "simulated_steps": 4000
+        },
+        "steady_min_motor_thrust_gf": 94.73258558180093,
+        "steady_max_motor_thrust_gf": 116.31445265548871,
+        "momentum_scaled_mean_steady_power_w": 81.37115320790613,
+        "endurance_projection_s": 1376.094544388495,
+        "firmware_status": "Franklin 6-DOF controller and static Deadcat trim offset. ArduCopter PID/notch filter tuning & RF link remain unflown.",
+        "findings": [
+          {
+            "code": "sizing_preconditions_passed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "sizing report qualification is provisional",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair blocking sizing findings before flight simulation"
+            ]
+          },
+          {
+            "code": "simulation_completed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "termination reason: completed",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "reduce time step or repair controller/actuator divergence"
+            ]
+          },
+          {
+            "code": "final_altitude_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final altitude error 0.003 m",
+            "measured": {
+              "error_m": 0.0027448426064466958
+            },
+            "limit": {
+              "maximum_m": 0.25
+            },
+            "recovery": [
+              "retune vertical controller",
+              "increase thrust headroom"
+            ]
+          },
+          {
+            "code": "final_horizontal_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final horizontal error 0.046 m",
+            "measured": {
+              "error_m": 0.04618530081012607
+            },
+            "limit": {
+              "maximum_m": 0.5
+            },
+            "recovery": [
+              "retune position/attitude control",
+              "reduce wind requirement"
+            ]
+          },
+          {
+            "code": "steady_position_rmse",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "steady position RMSE 0.216 m",
+            "measured": {
+              "rmse_m": 0.21617918824111967
+            },
+            "limit": {
+              "maximum_m": 0.65
+            },
+            "recovery": [
+              "retune controller or increase simulation duration"
+            ]
+          },
+          {
+            "code": "attitude_envelope",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "maximum tilt 3.6 deg",
+            "measured": {
+              "maximum_tilt_deg": 3.5921340582277836
+            },
+            "limit": {
+              "maximum_deg": 50.0
+            },
+            "recovery": [
+              "reduce wind/gusts",
+              "increase thrust and torque authority"
+            ]
+          },
+          {
+            "code": "actuator_saturation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "rotor commands saturated in 0.0% of steps",
+            "measured": {
+              "fraction": 0.0
+            },
+            "limit": {
+              "maximum_fraction": 0.25
+            },
+            "recovery": [
+              "increase actuator authority",
+              "reduce controller demand"
+            ]
+          },
+          {
+            "code": "no_ground_contact_after_takeoff",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "0 ground contacts after takeoff",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair altitude control or thrust sizing"
+            ]
+          },
+          {
+            "code": "battery_energy_for_simulation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "used 0.449 Wh of 31.1 Wh usable",
+            "measured": {
+              "energy_used_wh": 0.4485787160375244
+            },
+            "limit": {
+              "usable_energy_wh": 31.104000000000003
+            },
+            "recovery": [
+              "increase usable energy or shorten mission"
+            ]
+          }
+        ],
+        "trace_sha256": "332b63da3c98911484edb1943e7295ec81a1765c864ca81633a1b358bbf99d3b",
+        "artifact_sha256": "daa4ebee481705c62e8678f8218ba91d07585635bdba5043576e71bd366b5800"
+      },
+      {
+        "case": "maximum_duration_crosswind_hold",
+        "scenario": {
+          "duration_s": 120.0,
+          "time_step_s": 0.01,
+          "target_altitude_m": 1.0,
+          "mean_wind_m_s": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "gust_standard_deviation_m_s": 0.8,
+          "gust_time_constant_s": 1.4,
+          "seed": 37,
+          "trace_interval_s": 0.05
+        },
+        "passed": false,
+        "termination": "completed",
+        "flight_metrics": {
+          "final_position_m": [
+            0.9437409561434823,
+            -0.6331379086044379,
+            1.0767265867698699
+          ],
+          "final_velocity_m_s": [
+            -4.827469850808334,
+            1.6813507581907787,
+            0.14481492871980323
+          ],
+          "final_altitude_error_m": 0.07672658676986988,
+          "final_horizontal_error_m": 1.1364464807524444,
+          "steady_position_rmse_m": 4.371868749340558,
+          "maximum_tilt_deg": 19.85100355482878,
+          "maximum_speed_m_s": 5.160560394871242,
+          "maximum_rotor_thrust_n": 1.19006038539588,
+          "actuator_saturation_fraction": 0.0,
+          "energy_used_wh": 2.782942619551394,
+          "mean_electrical_power_w": 83.48827858654182,
+          "maximum_electrical_power_w": 92.9026297647401,
+          "ground_contacts_after_takeoff": 0,
+          "simulated_steps": 12000
+        },
+        "steady_min_motor_thrust_gf": 90.63247783456033,
+        "steady_max_motor_thrust_gf": 129.57680378355144,
+        "momentum_scaled_mean_steady_power_w": 84.65265412693446,
+        "endurance_projection_s": 1322.7512020130791,
+        "firmware_status": "Franklin 6-DOF controller and static Deadcat trim offset. ArduCopter PID/notch filter tuning & RF link remain unflown.",
+        "findings": [
+          {
+            "code": "sizing_preconditions_passed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "sizing report qualification is provisional",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair blocking sizing findings before flight simulation"
+            ]
+          },
+          {
+            "code": "simulation_completed",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "termination reason: completed",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "reduce time step or repair controller/actuator divergence"
+            ]
+          },
+          {
+            "code": "final_altitude_error",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final altitude error 0.077 m",
+            "measured": {
+              "error_m": 0.07672658676986988
+            },
+            "limit": {
+              "maximum_m": 0.25
+            },
+            "recovery": [
+              "retune vertical controller",
+              "increase thrust headroom"
+            ]
+          },
+          {
+            "code": "final_horizontal_error",
+            "status": "fail",
+            "passed": false,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "final horizontal error 1.136 m",
+            "measured": {
+              "error_m": 1.1364464807524444
+            },
+            "limit": {
+              "maximum_m": 0.5
+            },
+            "recovery": [
+              "retune position/attitude control",
+              "reduce wind requirement"
+            ]
+          },
+          {
+            "code": "steady_position_rmse",
+            "status": "fail",
+            "passed": false,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "steady position RMSE 4.372 m",
+            "measured": {
+              "rmse_m": 4.371868749340558
+            },
+            "limit": {
+              "maximum_m": 0.65
+            },
+            "recovery": [
+              "retune controller or increase simulation duration"
+            ]
+          },
+          {
+            "code": "attitude_envelope",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "maximum tilt 19.9 deg",
+            "measured": {
+              "maximum_tilt_deg": 19.85100355482878
+            },
+            "limit": {
+              "maximum_deg": 50.0
+            },
+            "recovery": [
+              "reduce wind/gusts",
+              "increase thrust and torque authority"
+            ]
+          },
+          {
+            "code": "actuator_saturation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "rotor commands saturated in 0.0% of steps",
+            "measured": {
+              "fraction": 0.0
+            },
+            "limit": {
+              "maximum_fraction": 0.25
+            },
+            "recovery": [
+              "increase actuator authority",
+              "reduce controller demand"
+            ]
+          },
+          {
+            "code": "no_ground_contact_after_takeoff",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "0 ground contacts after takeoff",
+            "measured": {},
+            "limit": {},
+            "recovery": [
+              "repair altitude control or thrust sizing"
+            ]
+          },
+          {
+            "code": "battery_energy_for_simulation",
+            "status": "pass",
+            "passed": true,
+            "blocking": true,
+            "evidence": "derived",
+            "detail": "used 2.783 Wh of 31.1 Wh usable",
+            "measured": {
+              "energy_used_wh": 2.782942619551394
+            },
+            "limit": {
+              "usable_energy_wh": 31.104000000000003
+            },
+            "recovery": [
+              "increase usable energy or shorten mission"
+            ]
+          }
+        ],
+        "trace_sha256": "cc8dd6848af1eccb3ddb61090adc661820824fcfce0d53eb1373ea63598e9454",
+        "artifact_sha256": "4f0547c0cfe14dfd1202df96c21a73fbf515a83d8a2560c39fe911eba6d473dc"
+      }
+    ],
+    "short_20s_cases_passed": 5,
+    "short_20s_cases_total": 5,
+    "repeat_seed_still_air_reproduced": true,
+    "repeat_seed_gust_reproduced": true,
+    "steady_wind_time_step_crosscheck_passed": true,
+    "simulator_scaling_diagnostic": {
+      "note": "Franklin sim/aerial.py applies unscaled rotational_damping=0.035 N*m*s/rad regardless of aircraft inertia I_xx, producing lightly unstable RHP poles in the linearized pitch/position PD loop (~18s doubling) that grow past RMSE limits by t=120s even with zero wind gust.",
+      "inertia_xx_kg_m2": 0.001379,
+      "c_over_i_rad_s": 25.383,
+      "characteristic_poles_without_motor_lag": [
+        {
+          "real": -31.86163,
+          "imag": 0.0
+        },
+        {
+          "real": 0.05135,
+          "imag": 1.20227
+        },
+        {
+          "real": 0.05135,
+          "imag": -1.20227
+        },
+        {
+          "real": -0.62421,
+          "imag": 0.0
+        }
+      ],
+      "maximum_duration_120s_passed": false,
+      "maximum_duration_120s_rmse_m": 4.3719,
+      "maximum_duration_120s_final_horizontal_error_m": 1.1364,
+      "maximum_duration_120s_max_tilt_deg": 19.85,
+      "maximum_duration_120s_mean_scaled_power_w": 84.653
+    },
+    "model_limits": [
+      "validated flight-controller firmware and estimator dynamics",
+      "motor RPM, torque, back-EMF, ESC switching, or battery voltage sag",
+      "blade-element, rotor inflow, wake interaction, ground effect, and acoustics",
+      "flexible-body, vibration, structural modes, and sensor noise",
+      "GPS, IMU, barometer, radio, latency, and packet loss",
+      "fault injection, motor-out control, geofencing, and regulatory compliance",
+      "cyclic, swashplate, vane, or reaction-torque actuation models"
+    ]
+  },
+  "frontal_area_projection": {
+    "cad_silhouette_yz_m2": 0.007325,
+    "cad_silhouette_xz_m2": 0.010958,
+    "projected_frontal_area_used_m2": 0.010958,
+    "aabb_bounding_box_frontal_area_m2": 0.032369
+  },
+  "analytical_wind_sweep": {
+    "adapter": "franklin.aerial.analytic_wind_tunnel.v1",
+    "fidelity": "quasi_steady_incompressible_bluff_body_drag",
+    "passed": true,
+    "sizing_artifact_sha256": "d5926b8acd42d7aaab0fedf7b01d56464b769a52c13e0c4c15a7b9e92a29b6e3",
+    "speeds_m_s": [
+      0.0,
+      2.0,
+      4.0,
+      6.0
+    ],
+    "yaw_angles_deg": [
+      0.0,
+      45.0,
+      90.0
+    ],
+    "points": [
+      {
+        "speed_m_s": 0.0,
+        "yaw_deg": 0.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 0.0,
+        "drag_n": 0.0,
+        "required_tilt_deg": 0.0,
+        "required_thrust_n": 4.134180037514769,
+        "estimated_power_w": 81.03586301281392,
+        "estimated_current_a": 5.6274904870009665,
+        "thrust_margin_fraction": 0.6737081724749605,
+        "passed": true
+      },
+      {
+        "speed_m_s": 2.0,
+        "yaw_deg": 0.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 13752.486187845305,
+        "drag_n": 0.022664248509525548,
+        "required_tilt_deg": 0.3141016513075948,
+        "required_thrust_n": 4.1342421615994045,
+        "estimated_power_w": 81.0376107097821,
+        "estimated_current_a": 5.627611854845979,
+        "thrust_margin_fraction": 0.6737032693065148,
+        "passed": true
+      },
+      {
+        "speed_m_s": 4.0,
+        "yaw_deg": 0.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 27504.97237569061,
+        "drag_n": 0.09065699403810219,
+        "required_tilt_deg": 1.256217860283484,
+        "required_thrust_n": 4.1351739108716625,
+        "estimated_power_w": 81.06382458887006,
+        "estimated_current_a": 5.6294322631159766,
+        "thrust_margin_fraction": 0.6736297306192585,
+        "passed": true
+      },
+      {
+        "speed_m_s": 6.0,
+        "yaw_deg": 0.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 41257.45856353591,
+        "drag_n": 0.20397823658572994,
+        "required_tilt_deg": 2.82465257240232,
+        "required_thrust_n": 4.139209067392735,
+        "estimated_power_w": 81.17738396506905,
+        "estimated_current_a": 5.637318330907573,
+        "thrust_margin_fraction": 0.6733112542627226,
+        "passed": true
+      },
+      {
+        "speed_m_s": 0.0,
+        "yaw_deg": 45.0,
+        "projected_area_m2": 0.008544488175704969,
+        "reynolds_number": 0.0,
+        "drag_n": 0.0,
+        "required_tilt_deg": 0.0,
+        "required_thrust_n": 4.134180037514769,
+        "estimated_power_w": 81.03586301281392,
+        "estimated_current_a": 5.6274904870009665,
+        "thrust_margin_fraction": 0.6737081724749605,
+        "passed": true
+      },
+      {
+        "speed_m_s": 2.0,
+        "yaw_deg": 45.0,
+        "projected_area_m2": 0.008544488175704969,
+        "reynolds_number": 13752.486187845305,
+        "drag_n": 0.020933996030477176,
+        "required_tilt_deg": 0.29012267459616964,
+        "required_thrust_n": 4.134233038276316,
+        "estimated_power_w": 81.03735404837134,
+        "estimated_current_a": 5.627594031136899,
+        "thrust_margin_fraction": 0.6737039893684706,
+        "passed": true
+      },
+      {
+        "speed_m_s": 4.0,
+        "yaw_deg": 45.0,
+        "projected_area_m2": 0.008544488175704969,
+        "reynolds_number": 27504.97237569061,
+        "drag_n": 0.0837359841219087,
+        "required_tilt_deg": 1.1603419585411938,
+        "required_thrust_n": 4.135027968178991,
+        "estimated_power_w": 81.05971843501304,
+        "estimated_current_a": 5.629147113542572,
+        "thrust_margin_fraction": 0.6736412492051628,
+        "passed": true
+      },
+      {
+        "speed_m_s": 6.0,
+        "yaw_deg": 45.0,
+        "projected_area_m2": 0.008544488175704969,
+        "reynolds_number": 41257.45856353591,
+        "drag_n": 0.1884059642742946,
+        "required_tilt_deg": 2.6093209753489925,
+        "required_thrust_n": 4.138470899977399,
+        "estimated_power_w": 81.15660595300703,
+        "estimated_current_a": 5.635875413403266,
+        "thrust_margin_fraction": 0.6733695144238149,
+        "passed": true
+      },
+      {
+        "speed_m_s": 0.0,
+        "yaw_deg": 90.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 0.0,
+        "drag_n": 0.0,
+        "required_tilt_deg": 0.0,
+        "required_thrust_n": 4.134180037514769,
+        "estimated_power_w": 81.03586301281392,
+        "estimated_current_a": 5.6274904870009665,
+        "thrust_margin_fraction": 0.6737081724749605,
+        "passed": true
+      },
+      {
+        "speed_m_s": 2.0,
+        "yaw_deg": 90.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 13752.486187845305,
+        "drag_n": 0.022664248509525548,
+        "required_tilt_deg": 0.3141016513075948,
+        "required_thrust_n": 4.1342421615994045,
+        "estimated_power_w": 81.0376107097821,
+        "estimated_current_a": 5.627611854845979,
+        "thrust_margin_fraction": 0.6737032693065148,
+        "passed": true
+      },
+      {
+        "speed_m_s": 4.0,
+        "yaw_deg": 90.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 27504.97237569061,
+        "drag_n": 0.09065699403810219,
+        "required_tilt_deg": 1.256217860283484,
+        "required_thrust_n": 4.1351739108716625,
+        "estimated_power_w": 81.06382458887006,
+        "estimated_current_a": 5.6294322631159766,
+        "thrust_margin_fraction": 0.6736297306192585,
+        "passed": true
+      },
+      {
+        "speed_m_s": 6.0,
+        "yaw_deg": 90.0,
+        "projected_area_m2": 0.009250713677357365,
+        "reynolds_number": 41257.45856353591,
+        "drag_n": 0.20397823658572994,
+        "required_tilt_deg": 2.82465257240232,
+        "required_thrust_n": 4.139209067392735,
+        "estimated_power_w": 81.17738396506905,
+        "estimated_current_a": 5.637318330907573,
+        "thrust_margin_fraction": 0.6733112542627226,
+        "passed": true
+      }
+    ],
+    "findings": [
+      {
+        "code": "wind_sweep_thrust_capacity",
+        "status": "pass",
+        "passed": true,
+        "blocking": true,
+        "evidence": "derived",
+        "detail": "worst point requires 4.1 N; 12.7 N estimated available",
+        "measured": {
+          "worst_required_thrust_n": 4.139209067392735
+        },
+        "limit": {
+          "available_thrust_n": 12.6701918
+        },
+        "recovery": [
+          "reduce area or mass",
+          "select higher-thrust propulsion"
+        ]
+      },
+      {
+        "code": "wind_sweep_drag_computed",
+        "status": "pass",
+        "passed": true,
+        "blocking": true,
+        "evidence": "derived",
+        "detail": "maximum analytical drag 0.20 N at 6.0 m/s and 0 deg yaw",
+        "measured": {
+          "maximum_drag_n": 0.20397823658572994
+        },
+        "limit": {},
+        "recovery": []
+      }
+    ],
+    "assumptions": {
+      "air_density_kg_m3": 1.225,
+      "dynamic_viscosity_pa_s": 1.81e-05,
+      "drag_coefficient": 1.0,
+      "flow": "uniform, incompressible, quasi-steady",
+      "ground_effect": false
+    },
+    "not_included": [
+      "CFD mesh, turbulence closure, convergence, or residuals",
+      "blade-resolved rotating flow and rotor/airframe interference",
+      "compressibility, acoustic, rain, icing, and ground effects",
+      "validated aerodynamic coefficients or physical wind-tunnel data"
+    ],
+    "artifact_sha256": "9a5cf09a3dacd0575aff75ef58ab876c0d163862051e82c8874aedba3d992955"
+  },
+  "frame_mass_check": {
+    "saved_frame_mass_kg": 0.04792,
+    "frame_uniform_density_geometry_estimate_kg": 0.04714
+  },
+  "endurance_projection": {
+    "nameplate_wh": 43.2,
+    "reserve_fraction": 0.2,
+    "energy_derate": 0.9,
+    "nominal_usable_energy_wh": 31.104,
+    "static_hover_power_w": 81.292,
+    "static_hover_endurance_s": 1377.43,
+    "static_hover_endurance_min": 22.96,
+    "maximum_steady_power_across_cases_w": 81.727,
+    "target_s": 600.0,
+    "nominal_worst_case_endurance_s": 1370.11,
+    "nominal_worst_case_endurance_min": 22.84,
+    "endurance_sensitivity_energy_vs_power": [
+      {
+        "nameplate_energy_fraction_before_reserve": 0.8,
+        "power_factor": 1.0,
+        "endurance_min": 20.3,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.8,
+        "power_factor": 1.1,
+        "endurance_min": 18.45,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.8,
+        "power_factor": 1.2,
+        "endurance_min": 16.91,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.85,
+        "power_factor": 1.0,
+        "endurance_min": 21.57,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.85,
+        "power_factor": 1.1,
+        "endurance_min": 19.61,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.85,
+        "power_factor": 1.2,
+        "endurance_min": 17.97,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.9,
+        "power_factor": 1.0,
+        "endurance_min": 22.84,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.9,
+        "power_factor": 1.1,
+        "endurance_min": 20.76,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 0.9,
+        "power_factor": 1.2,
+        "endurance_min": 19.03,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 1.0,
+        "power_factor": 1.0,
+        "endurance_min": 25.37,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 1.0,
+        "power_factor": 1.1,
+        "endurance_min": 23.07,
+        "meets_saved_target": true
+      },
+      {
+        "nameplate_energy_fraction_before_reserve": 1.0,
+        "power_factor": 1.2,
+        "endurance_min": 21.14,
+        "meets_saved_target": true
+      }
+    ],
+    "propulsion_eta_and_avionics_sensitivity": [
+      {
+        "eta": 0.35,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "nominal_3p5w",
+        "avionics_w": 3.5,
+        "hover_bus_power_w": 88.99,
+        "hover_current_at_14p4v_a": 6.18,
+        "endurance_s": 1258.3,
+        "endurance_min": 20.97,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.35,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "peak_5w",
+        "avionics_w": 5.0,
+        "hover_bus_power_w": 90.49,
+        "hover_current_at_14p4v_a": 6.28,
+        "endurance_s": 1237.5,
+        "endurance_min": 20.62,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.3846,
+        "is_published_peak_eta": true,
+        "avionics_load_label": "nominal_3p5w",
+        "avionics_w": 3.5,
+        "hover_bus_power_w": 81.3,
+        "hover_current_at_14p4v_a": 5.65,
+        "endurance_s": 1377.4,
+        "endurance_min": 22.96,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.3846,
+        "is_published_peak_eta": true,
+        "avionics_load_label": "peak_5w",
+        "avionics_w": 5.0,
+        "hover_bus_power_w": 82.8,
+        "hover_current_at_14p4v_a": 5.75,
+        "endurance_s": 1352.4,
+        "endurance_min": 22.54,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.42,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "nominal_3p5w",
+        "avionics_w": 3.5,
+        "hover_bus_power_w": 74.74,
+        "hover_current_at_14p4v_a": 5.19,
+        "endurance_s": 1498.2,
+        "endurance_min": 24.97,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.42,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "peak_5w",
+        "avionics_w": 5.0,
+        "hover_bus_power_w": 76.24,
+        "hover_current_at_14p4v_a": 5.29,
+        "endurance_s": 1468.7,
+        "endurance_min": 24.48,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.46,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "nominal_3p5w",
+        "avionics_w": 3.5,
+        "hover_bus_power_w": 68.54,
+        "hover_current_at_14p4v_a": 4.76,
+        "endurance_s": 1633.6,
+        "endurance_min": 27.23,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.46,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "peak_5w",
+        "avionics_w": 5.0,
+        "hover_bus_power_w": 70.04,
+        "hover_current_at_14p4v_a": 4.86,
+        "endurance_s": 1598.6,
+        "endurance_min": 26.64,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.5,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "nominal_3p5w",
+        "avionics_w": 3.5,
+        "hover_bus_power_w": 63.34,
+        "hover_current_at_14p4v_a": 4.4,
+        "endurance_s": 1767.8,
+        "endurance_min": 29.46,
+        "meets_saved_target": true
+      },
+      {
+        "eta": 0.5,
+        "is_published_peak_eta": false,
+        "avionics_load_label": "peak_5w",
+        "avionics_w": 5.0,
+        "hover_bus_power_w": 64.84,
+        "hover_current_at_14p4v_a": 4.5,
+        "endurance_s": 1726.9,
+        "endurance_min": 28.78,
+        "meets_saved_target": true
+      }
+    ],
+    "scope": "Projection from single-point peak momentum scaling and 6-DOF hover cases. Bench dyno sweep and flight test remain open."
+  }
+}

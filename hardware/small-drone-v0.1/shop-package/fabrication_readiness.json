@@ -1,0 +1,322 @@
+{
+  "artifact_sha256": "d764e3505621eb3c4e4a077d7dcc03e5a8bf9fec461d62e7b557cff1177b9f0b",
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "build_ready": true,
+  "causes": [
+    "vacuous_gate:evidence_status",
+    "vacuous_gate:packaging_closed"
+  ],
+  "contract": {
+    "accepted_vacuous_gates": [],
+    "allowed_open_holes": [],
+    "allowed_unpackaged_joints": [],
+    "auto_free_standing_bringup": true,
+    "gates": [
+      "kit_complete",
+      "interfaces_closed",
+      "exports_present",
+      "evidence_status",
+      "process_complete",
+      "packaging_closed",
+      "harness_closed",
+      "structural_closed",
+      "power_closed",
+      "traveler_closed",
+      "supply_closed",
+      "dfm_closed"
+    ],
+    "require_bringup_pass": false,
+    "require_continuous_duty": false,
+    "require_continuous_evidence": true,
+    "require_dfm_reviews": true,
+    "require_electrical_interfaces": true,
+    "require_inrush": false,
+    "require_mate_contact": true,
+    "require_pin_maps": false,
+    "require_power_awg": false,
+    "require_structural": true,
+    "require_supply_checks": true
+  },
+  "fab_ready": false,
+  "fidelity": "estimated",
+  "gates": [
+    {
+      "causes": [],
+      "detail": "complete: 24 by designation, 11 to fabricate, 0 missing of 35 lines",
+      "evaluated": true,
+      "evidence": {
+        "counts": {
+          "designation": 24,
+          "fabricate": 11,
+          "missing": 0
+        },
+        "line_count": 35,
+        "missing": []
+      },
+      "examined": 35,
+      "id": "kit_complete",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "interfaces closed",
+      "evaluated": true,
+      "evidence": {
+        "bridged_mates": [],
+        "electrical_passed": true,
+        "electrical_required": true,
+        "electrical_role_count": 10,
+        "electrical_unconnected": [],
+        "harness_bag_unattached": [
+          "wiring_harness"
+        ],
+        "open_clearance_holes": [],
+        "separated_mates": [],
+        "unattached_instances": []
+      },
+      "examined": 93,
+      "id": "interfaces_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "all fabricate instances have export hashes and no geometry gaps",
+      "evaluated": true,
+      "evidence": {
+        "export_keys": [
+          "aft_carrier",
+          "antenna_mount",
+          "cable_clip_port",
+          "cable_clip_stbd",
+          "camera_cradle",
+          "canopy",
+          "gimbal_damper_mount",
+          "landing_skid_left",
+          "landing_skid_right",
+          "stack_spacer_1",
+          "stack_spacer_2",
+          "stack_spacer_3",
+          "stack_spacer_4",
+          "standoff_1",
+          "standoff_2",
+          "standoff_3",
+          "standoff_4",
+          "standoff_5",
+          "top_plate",
+          "unibody_frame"
+        ],
+        "fabricate_instances": [
+          "unibody_frame",
+          "standoff_1",
+          "standoff_2",
+          "standoff_3",
+          "standoff_4",
+          "standoff_5",
+          "top_plate",
+          "landing_skid_left",
+          "landing_skid_right",
+          "canopy",
+          "stack_spacer_1",
+          "stack_spacer_2",
+          "stack_spacer_3",
+          "stack_spacer_4",
+          "gimbal_damper_mount",
+          "camera_cradle",
+          "aft_carrier",
+          "antenna_mount",
+          "cable_clip_port",
+          "cable_clip_stbd"
+        ],
+        "geometry_process_gaps": [],
+        "missing_exports": []
+      },
+      "examined": 20,
+      "id": "exports_present",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "no drives or drive stacks declared",
+      "evaluated": true,
+      "evidence": {
+        "drive_count": 0,
+        "effective_hard_continuous": true,
+        "free_standing_multi_drive": false,
+        "ledger_covered_joints": [],
+        "missing_continuous_joints": [],
+        "qualification_profile": null,
+        "require_continuous_evidence": true,
+        "stack_count": 0
+      },
+      "examined": 0,
+      "id": "evidence_status",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": true
+    },
+    {
+      "causes": [],
+      "detail": "fab_process with 5 step(s) (declared)",
+      "evaluated": true,
+      "evidence": {
+        "ops": [
+          "cnc_carbon_routing",
+          "fdm_petgcf_parts",
+          "hardware_spacers",
+          "harness_and_pack",
+          "inspect_and_flash"
+        ],
+        "printability_failures": [],
+        "process_sha256": "99b35f8f9e9b65f193496d2054ab0cce632b7c7c85b60bc08965d7a20abae399",
+        "status": "declared",
+        "step_count": 5
+      },
+      "examined": 5,
+      "id": "process_complete",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "no movable joints; packaging vacuous",
+      "evaluated": true,
+      "evidence": {
+        "movable_joint_count": 0,
+        "stack_count": 0,
+        "vacuous": true
+      },
+      "examined": null,
+      "id": "packaging_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": true
+    },
+    {
+      "causes": [],
+      "detail": "harness package with 13 cut(s)",
+      "evaluated": true,
+      "evidence": {
+        "actuator_scope": true,
+        "artifact_sha256": "d12a2a034b24d0e57963f462206ac543c385ed348f9d36872f58fe352f662100",
+        "causes": [],
+        "connector_count": 5,
+        "cut_count": 13,
+        "require_pin_maps": true,
+        "require_power_awg": true,
+        "stack_count": 0,
+        "vacuous": false
+      },
+      "examined": 18,
+      "id": "harness_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "structural honesty estimated",
+      "evaluated": true,
+      "evidence": {
+        "applied_load_kg": 1.292,
+        "artifact_sha256": "bf10487b5731c779658514e8b303042b80435d2573860777fdbd0875c09b8c07",
+        "capability_status": "estimated",
+        "causes": [],
+        "load_status": "declared",
+        "require_structural": true
+      },
+      "examined": 57,
+      "id": "structural_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "power architecture with 2 rail(s)",
+      "evaluated": true,
+      "evidence": {
+        "artifact_sha256": "66bcc87fc158e1ac06f1e6bde2660441445b29bf07c5119f82c4fd38043b2b9c",
+        "causes": [],
+        "free_standing_multi_drive": false,
+        "rail_count": 2,
+        "require_continuous_duty": false,
+        "require_inrush": false
+      },
+      "examined": 2,
+      "id": "power_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "traveler with 8 step(s), 4 bring-up test(s)",
+      "evaluated": true,
+      "evidence": {
+        "artifact_sha256": "ba0b68a96bc92bdb57eadbbc5f73ccc0ae6284dacdabe016043e45cf60ced743",
+        "bringup_count": 4,
+        "causes": [],
+        "free_standing": true,
+        "machine_scope": false,
+        "require_bringup_pass": false,
+        "step_count": 8
+      },
+      "examined": 12,
+      "id": "traveler_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "0 part(s) obsolete or on last-time-buy with no second source; 0 never checked",
+      "evaluated": true,
+      "evidence": {
+        "blocking": [],
+        "checked_count": 95,
+        "require_supply_checks": true,
+        "unchecked": [],
+        "unchecked_count": 0
+      },
+      "examined": 95,
+      "id": "supply_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    },
+    {
+      "causes": [],
+      "detail": "0 fabricated part(s) fail their process screen; 0 of 11 never screened",
+      "evaluated": true,
+      "evidence": {
+        "fabricated_count": 11,
+        "failed": [],
+        "require_dfm_reviews": true,
+        "unreviewed": []
+      },
+      "examined": 11,
+      "id": "dfm_closed",
+      "passed": true,
+      "recovery_options": [],
+      "vacuous": false
+    }
+  ],
+  "note": "fab_ready is fabrication/process completeness for a subsystem. It is not locomotion qualification, walking, WBC, or physical validation of the plant.",
+  "physical_validation": false,
+  "recovery_options": [
+    "a gate that passed with nothing to check has proven nothing: give it something to check, or list it in fab_ready_contract.accepted_vacuous_gates to state on the record that it is genuinely inapplicable"
+  ],
+  "schema": "franklin.fabrication_readiness.v1",
+  "subsystem": "",
+  "vacuous_gates": [
+    "evidence_status",
+    "packaging_closed"
+  ]
+}

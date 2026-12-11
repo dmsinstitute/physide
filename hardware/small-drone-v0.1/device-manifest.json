@@ -1,0 +1,1599 @@
+{
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "bom": {
+    "complete": true,
+    "fabricate_print_count": 11,
+    "fabricate_print_lines": [
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 PETG-CF Aft Avionics Carrier",
+        "order_as": "Custom FDM PETG-CF",
+        "part_id": "wren4_aft_carrier",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 PETG-CF Aft Antenna Carrier",
+        "order_as": "Custom FDM PETG-CF",
+        "part_id": "wren4_antenna_mount",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 one-piece body shell (DJI-style)",
+        "order_as": "Custom FDM PETG body shell, 1.6 mm wall",
+        "part_id": "wren4_body_shell_petg",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 Port VTX Harness Clip",
+        "order_as": "Custom FDM PETG-CF",
+        "part_id": "wren4_cable_clip_port",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 Starboard Camera/Antenna Clip",
+        "order_as": "Custom FDM PETG-CF",
+        "part_id": "wren4_cable_clip_stbd",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 PETG-CF nose camera bracket",
+        "order_as": "Custom FDM PETG-CF + 95A TPU Gimbal Damper Bracket",
+        "part_id": "wren4_gimbal_damper_mount",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 printed TPU nose camera cradle (BetaFPV H02, 20 deg uptilt)",
+        "order_as": "Custom FDM 95A TPU camera cradle",
+        "part_id": "wren4_h02_camera_cradle",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 PETG-CF Landing Skid (left)",
+        "order_as": "Custom FDM PETG-CF Landing Skid",
+        "part_id": "wren4_landing_skid_left",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (custom); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 PETG-CF Landing Skid (right)",
+        "order_as": "Custom FDM PETG-CF Landing Skid",
+        "part_id": "wren4_landing_skid_right",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (structure); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 1.5 mm T300 3K CF Top Plate",
+        "order_as": "Custom 1.5 mm T300 3K CF Top Plate",
+        "part_id": "wren4_top_plate_cf_1p5mm",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "made rather than bought (structure); the geometry is in the design",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 2.5 mm T300 3K CF Deadcat Unibody Frame",
+        "order_as": "Custom 2.5 mm T300 3K CF CNC Deadcat Unibody",
+        "part_id": "wren4_unibody_cf_2p5mm",
+        "quantity": 1,
+        "resolution": "fabricate",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      }
+    ],
+    "lead_time_status": "missing",
+    "missing_count": 0,
+    "missing_lines": [],
+    "note": "Catalogue designations and ISO standards only; zero invented SKUs, prices, or vendor stock claims.",
+    "order_count": 24,
+    "order_lines": [
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Active 5 V Lost-Model Buzzer (9x5.5 mm)",
+        "order_as": "9x5.5 mm 5V Active Lost-Model Buzzer",
+        "part_id": "active_5v_buzzer_9mm",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "AMASS XT30U-F Pack Connector",
+        "order_as": "XT30 plug already fitted to the Flywoo pack (do not order separately)",
+        "part_id": "amass_xt30u_f",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "AMASS XT30U-M Host Connector",
+        "order_as": "AMASS XT30U-M Male Connector",
+        "part_id": "amass_xt30u_m",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "BetaFPV 2.4 GHz ELRS Antenna",
+        "order_as": "BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)",
+        "part_id": "betafpv_elrs_24g_t_antenna",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "BetaFPV ELRS Nano 2.4 GHz Receiver",
+        "order_as": "BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna",
+        "part_id": "betafpv_elrs_nano_24g",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "BetaFPV H02 AIO Camera 5.8G 25mW VTX",
+        "order_as": "BetaFPV H02 AIO Camera 5.8G 25mW VTX",
+        "part_id": "betafpv_h02_aio_camera_25mw",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "DarwinFPV 1504 2300KV Brushless Motor",
+        "order_as": "DarwinFPV 1504 2300KV Motor (4 pcs)",
+        "part_id": "darwinfpv_1504_2300kv",
+        "quantity": 4,
+        "resolution": "designation",
+        "role": "actuator",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion Pack",
+        "order_as": "Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)",
+        "part_id": "flywoo_explorer_p30b_4s1p_3000mah",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_status": "missing",
+        "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "part_id": "gemfan_hurricane_4023_3_1",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "transmission",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_status": "missing",
+        "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "part_id": "gemfan_hurricane_4023_3_2",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "transmission",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_status": "missing",
+        "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "part_id": "gemfan_hurricane_4023_3_3",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "transmission",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "detail": "15 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "HQProp HQ5X4.3X3V2S-PC",
+          "T-MOTOR AUZ17*12",
+          "T-MOTOR AUZ21*16",
+          "T-MOTOR AUZ24*16",
+          "T-MOTOR HEP-L 26*8.8",
+          "T-MOTOR HEP-L 34*11.5",
+          "T-MOTOR HEP-L 36*12",
+          "T-MOTOR HEP-S 18*6.7",
+          "T-MOTOR HEP-S 22*7.2",
+          "T-MOTOR MF1604VP",
+          "T-MOTOR MF1907P",
+          "T-MOTOR MF2112P",
+          "T-MOTOR MF2211VP",
+          "T-MOTOR MF3016",
+          "T-MOTOR MF3016VP"
+        ],
+        "lead_time_status": "missing",
+        "name": "Gemfan Hurricane 4023-3 1.5 mm T-Mount",
+        "order_as": "Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)",
+        "part_id": "gemfan_hurricane_4023_3_4",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "transmission",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_status": "missing",
+        "name": "Stainless M2x12 SHCS",
+        "order_as": "ISO 4762 M2x12 304 SS SHCS",
+        "part_id": "iso4762_m2x12_ss",
+        "quantity": 4,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_status": "missing",
+        "name": "Stainless M2x4 SHCS",
+        "order_as": "ISO 4762 M2x4 304 SS SHCS",
+        "part_id": "iso4762_m2x4_ss",
+        "quantity": 16,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_status": "missing",
+        "name": "Stainless M2x5 SHCS",
+        "order_as": "ISO 4762 M2x5 304 SS SHCS",
+        "part_id": "iso4762_m2x5_ss",
+        "quantity": 7,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_status": "missing",
+        "name": "Stainless M2x6 SHCS",
+        "order_as": "ISO 4762 M2x6 304 SS SHCS",
+        "part_id": "iso4762_m2x6_ss",
+        "quantity": 22,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "detail": "2 verified designation(s) to order against or substitute an equivalent for",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "exact"
+        },
+        "examples": [
+          "McMaster-Carr 91292A124 (quantity 4)",
+          "McMaster-Carr 91292A112 (quantity 4)"
+        ],
+        "lead_time_status": "missing",
+        "name": "Stainless M2x8 SHCS",
+        "order_as": "ISO 4762 M2x8 304 SS SHCS",
+        "part_id": "iso4762_m2x8_ss",
+        "quantity": 2,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "M2 Stainless Steel Hex Nut",
+        "order_as": "ISO 4032 M2 304 SS Hex Nut",
+        "part_id": "iso_4032_m2_ss_nut",
+        "quantity": 4,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "JHEMCU GHF405AIO 40A FC/ESC AIO",
+        "order_as": "JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO",
+        "part_id": "jhemcu_ghf405aio_40a",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "470 uF 25 V Low-ESR Bus Capacitor",
+        "order_as": "470uF 25V Low-ESR Electrolytic Capacitor",
+        "part_id": "panasonic_470uf_25v",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "16x180 mm Non-Slip Battery Strap",
+        "order_as": "16x180 mm micro Li-Ion battery strap (2 pcs)",
+        "part_id": "wren4_battery_strap_16x180",
+        "quantity": 2,
+        "resolution": "designation",
+        "role": "fastener",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "Wren-4 stack_spacer_4mm",
+        "order_as": "M2 4mm POM/silicone spacer",
+        "part_id": "wren4_stack_spacer_4mm",
+        "quantity": 4,
+        "resolution": "designation",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "M2x26 mm 7075-T6 Aluminium Standoff",
+        "order_as": "M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)",
+        "part_id": "wren4_standoff_m2x26",
+        "quantity": 5,
+        "resolution": "designation",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      },
+      {
+        "alternates": [],
+        "detail": "the published designation fully specifies this; order it from any supplier by that name",
+        "evidence": {
+          "continuous_torque_status": "missing",
+          "sku_match": "missing"
+        },
+        "examples": [],
+        "lead_time_status": "missing",
+        "name": "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g)",
+        "order_as": "16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit",
+        "part_id": "wren4_wiring_harness_allowance",
+        "quantity": 1,
+        "resolution": "designation",
+        "role": "structure",
+        "sourcing_status": "unsourced"
+      }
+    ],
+    "sourcing_status": "unsourced"
+  },
+  "description": "Budget camera quadcopter",
+  "distribution": {
+    "canonical_url": null,
+    "gallery_schema_version": "0.1-reserved",
+    "registry_uri": null,
+    "summary_image": null,
+    "tags": [
+      "camera"
+    ],
+    "visibility": "private"
+  },
+  "evidence": {
+    "build_ready": false,
+    "claims": [
+      {
+        "claim": "static fit interference across 141 pairs",
+        "evidence_class": "measured",
+        "id": "static_interference",
+        "note": "Geometry point-containment sampling reported in cad-report.json.",
+        "source_file": "evidence/reports/cad-report.json",
+        "source_sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a",
+        "status": "pass",
+        "subject": "assembly",
+        "unit": "pairs",
+        "value": 141
+      },
+      {
+        "claim": "wire bend-radius screen across 11 routed cables",
+        "evidence_class": "measured",
+        "id": "cable_route_bends",
+        "note": "Arc-corner polyline check at declared bend radii.",
+        "source_file": "evidence/reports/cad-report.json",
+        "source_sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a",
+        "status": "pass",
+        "subject": "harness",
+        "unit": "routes",
+        "value": 11
+      },
+      {
+        "claim": "swept rotor disk tip clearance",
+        "evidence_class": "computed",
+        "id": "rotor_clearance",
+        "note": "2D/3D swept disk margin calculation without blade aeroelastic flex.",
+        "source_file": "evidence/reports/cad-report.json",
+        "source_sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a",
+        "status": "pass",
+        "subject": "propulsion",
+        "unit": "bool",
+        "value": true
+      },
+      {
+        "claim": "BOM resolution: 24 ORDER, 11 FABRICATE/PRINT, 0 MISSING",
+        "evidence_class": "computed",
+        "id": "bom_completeness",
+        "note": "Standard designations and fabricatable geometry only; unsourced.",
+        "source_file": "shop-package/bill_of_materials.json",
+        "source_sha256": "7d9450722c610bbaf5da64896d53a83a6ad45c2b1ff3d6608d800616cd6cacd0",
+        "status": "pass",
+        "subject": "bom",
+        "unit": "lines",
+        "value": {
+          "fabricate": 11,
+          "missing": 0,
+          "order": 24
+        }
+      },
+      {
+        "claim": "Part-0 fabrication readiness gates",
+        "evidence_class": "computed",
+        "id": "fabrication_readiness",
+        "note": "vacuous_gate:evidence_status; vacuous_gate:packaging_closed",
+        "source_file": "shop-package/fabrication_readiness.json",
+        "source_sha256": "fa0a4a37ad7b6560537e1c13dc6931fe8c583f4530242acf1da413695a28b57d",
+        "status": "fail",
+        "subject": "assembly",
+        "unit": "bool",
+        "value": false
+      },
+      {
+        "claim": "design requirements verification",
+        "evidence_class": "declared",
+        "id": "requirements_report",
+        "note": "Physical fit, bench power, video link & flight validation remain open.",
+        "source_file": "shop-package/requirements_report.json",
+        "source_sha256": "a53230458369a14006dc84d45978df1dd16aab7af040d3932d72325b8d8ccd50",
+        "status": "fail",
+        "subject": "requirements",
+        "unit": "bool",
+        "value": false
+      },
+      {
+        "claim": "analytical sizing, wind sweep, and rigid-body 6-DoF flight screen",
+        "evidence_class": "estimated",
+        "id": "analytical_flight_screen",
+        "note": "Analysis only. Bench thrust-stand sweep and flight testing remain open.",
+        "source_file": "evidence/reports/flight-screen.json",
+        "source_sha256": "faf6e5cfa5372d6e1248c29f7ea5e2cd23553317231db35b82cc770ff8f2bc7d",
+        "status": "unevaluated",
+        "subject": "flight_mechanics",
+        "unit": "bool",
+        "value": false
+      },
+      {
+        "claim": "starter parameter/artifact declaration for JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)",
+        "evidence_class": "declared",
+        "id": "firmware_configuration",
+        "note": "Unflown starter config/hashes; not flashed or HIL-tested.",
+        "source_file": "firmware/firmware_manifest.json",
+        "source_sha256": "d91253d666ed9296af9f48c883f2a325b30ca2ba00b2f3916f50356edde37a03",
+        "status": "unevaluated",
+        "subject": "firmware",
+        "unit": "target_board",
+        "value": "JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)"
+      },
+      {
+        "claim": "physical build, bench bring-up, HIL, and operational field validation",
+        "evidence_class": "missing",
+        "id": "physical_validation",
+        "note": "Physical hardware test and HIL telemetry have not been executed.",
+        "source_file": null,
+        "source_sha256": null,
+        "status": "missing",
+        "subject": "hardware",
+        "unit": "bool",
+        "value": false
+      }
+    ],
+    "fab_ready": false,
+    "missing_evidence": [
+      "geometry:3mf",
+      "electronics:kicad_sources",
+      "electronics:gerber_or_ipc2581",
+      "electronics:schematic_pdf",
+      "firmware:compiled_binary",
+      "firmware:source",
+      "fastener_schedule:modeled_hole_bolt_patterns",
+      "assembly_traveler:bench_bringup_execution",
+      "requirements:requirements_pass_closure",
+      "verification_evidence:physical_validation"
+    ],
+    "not_included": [
+      "physical_validation / real hardware flight or bench test",
+      "vendor purchasing, prices, stock, or checkout SKUs",
+      "certified structural FEA / fatigue / thermal chamber testing",
+      "EMC/SI compliance and regulatory airworthiness/UL listing"
+    ],
+    "physical_validation": false,
+    "readiness_sha256": "d764e3505621eb3c4e4a077d7dcc03e5a8bf9fec461d62e7b557cff1177b9f0b",
+    "shop_manifest_sha256": "3cdc737b2a7e711d7e8a693571f836dea447c75dc006b6f04ca16fd0e0b4d230"
+  },
+  "files": {
+    "evidence/reports/bom_cost_breakdown.json": {
+      "bytes": 3755,
+      "media_type": "application/json",
+      "role": "verification_report",
+      "section": "verification_evidence",
+      "sha256": "c57baf484b9df0d6175abbab3c54fd288975dbc8c83f87f253093bed0c0be046"
+    },
+    "evidence/reports/cad-report.json": {
+      "bytes": 4521,
+      "media_type": "application/json",
+      "role": "verification_report",
+      "section": "verification_evidence",
+      "sha256": "5d50b6e1c18b9f1df1df3d2d1f97f3350208ec5b09a9c0c331aa85bebd101f9a"
+    },
+    "evidence/reports/flight-screen.json": {
+      "bytes": 65926,
+      "media_type": "application/json",
+      "role": "verification_report",
+      "section": "verification_evidence",
+      "sha256": "faf6e5cfa5372d6e1248c29f7ea5e2cd23553317231db35b82cc770ff8f2bc7d"
+    },
+    "evidence/verification_evidence.json": {
+      "bytes": 5466,
+      "media_type": "application/json",
+      "role": "verification_report",
+      "section": "verification_evidence",
+      "sha256": "20fbe77820272b04a9125dd0e72be9823cc4bde1be95d57e9d1c5a00f67f894c"
+    },
+    "firmware/config/wren4_arducopter_starter.param": {
+      "bytes": 2535,
+      "media_type": "text/plain",
+      "role": "firmware_config",
+      "section": "firmware",
+      "sha256": "4b5d478fc97d038c3e8edc62794726bf478945ff338944eb2ae9a434c9b3b84d"
+    },
+    "firmware/firmware_manifest.json": {
+      "bytes": 489,
+      "media_type": "application/json",
+      "role": "firmware_manifest",
+      "section": "firmware",
+      "sha256": "d91253d666ed9296af9f48c883f2a325b30ca2ba00b2f3916f50356edde37a03"
+    },
+    "geometry/dxf/dxf_manifest.json": {
+      "bytes": 652,
+      "media_type": "application/json",
+      "role": "geometry_manifest",
+      "section": "geometry",
+      "sha256": "16fabace04b15d2da8e43349608bff94696c8763457bf0d6bb053563e5ac5ee6"
+    },
+    "geometry/dxf/top_plate_1p5mm.dxf": {
+      "bytes": 2044,
+      "media_type": "image/vnd.dxf",
+      "role": "cut_dxf",
+      "section": "geometry",
+      "sha256": "df7c5850532ca47cacbbc146dca817f89b65b43ea5f2b9d7d171380f82e74ffe"
+    },
+    "geometry/dxf/unibody_frame_2p5mm.dxf": {
+      "bytes": 5616,
+      "media_type": "image/vnd.dxf",
+      "role": "cut_dxf",
+      "section": "geometry",
+      "sha256": "65543bb4a506737daad76d815027cd702279385978520b97602b4fec7f195583"
+    },
+    "geometry/print/aft_carrier.stl": {
+      "bytes": 28684,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "96c61ab27362ad6fb37dab5be4e50c7fd4decfc10fe63a7cc0023bba42b396ca"
+    },
+    "geometry/print/antenna_mount.stl": {
+      "bytes": 40084,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "16035394104ae971942c78fb98811d6962c74af508ebeee80878d2980afcbf52"
+    },
+    "geometry/print/cable_clip_port.stl": {
+      "bytes": 37684,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "1746b998837b7c9cc8782cf48a2fcccaa49015d715a70b4895f0995dda01c78e"
+    },
+    "geometry/print/cable_clip_stbd.stl": {
+      "bytes": 37684,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "a3d645930bba2e347dd2cc610dd9b6c85829ed1899596100cef0c4891d43f09f"
+    },
+    "geometry/print/camera_cradle.stl": {
+      "bytes": 56284,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "96d622beed6492987e6c7b679463ab83ce6d1672745ba92c99de2be4510b4dc7"
+    },
+    "geometry/print/canopy.stl": {
+      "bytes": 1242584,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "1fd7d22dff258fd767ae8c7563f25a7c54e0d562ccbd4e899feb1a710bbb1092"
+    },
+    "geometry/print/gimbal_damper_mount.stl": {
+      "bytes": 78684,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "6e84b163af1dab63644d1e50ffa488fd8ef401b981181256969a61febd1be2b3"
+    },
+    "geometry/print/landing_skid_left.stl": {
+      "bytes": 31084,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "c5a78cae4745f496fe98d59a74c3f9f12f13dfb05b0b3a2efaa4fd75e3989231"
+    },
+    "geometry/print/landing_skid_right.stl": {
+      "bytes": 31084,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "c5a78cae4745f496fe98d59a74c3f9f12f13dfb05b0b3a2efaa4fd75e3989231"
+    },
+    "geometry/print/stack_spacer_1.stl": {
+      "bytes": 54484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a"
+    },
+    "geometry/print/stack_spacer_2.stl": {
+      "bytes": 54484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a"
+    },
+    "geometry/print/stack_spacer_3.stl": {
+      "bytes": 54484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a"
+    },
+    "geometry/print/stack_spacer_4.stl": {
+      "bytes": 54484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "4115ae3ab4fabfa743b819094482f2e6d6eb86c47234b23a2f8975a77855488a"
+    },
+    "geometry/print/standoff_1.stl": {
+      "bytes": 42484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8"
+    },
+    "geometry/print/standoff_2.stl": {
+      "bytes": 42484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8"
+    },
+    "geometry/print/standoff_3.stl": {
+      "bytes": 42484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8"
+    },
+    "geometry/print/standoff_4.stl": {
+      "bytes": 42484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8"
+    },
+    "geometry/print/standoff_5.stl": {
+      "bytes": 42484,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "3870133f0a99fe3203f658b622e27b0bf3f25423540b58109f6a9e7f18a063d8"
+    },
+    "geometry/print/stl_manifest.json": {
+      "bytes": 8937,
+      "media_type": "application/json",
+      "role": "geometry_manifest",
+      "section": "geometry",
+      "sha256": "f1af591d1cf5845a2595c0fde06d9fbca958c96f9aced3ca3ec240d9b61ae34d"
+    },
+    "geometry/print/top_plate.stl": {
+      "bytes": 90284,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "a177b55e1b274c1b476c90b7397a74e8036e5e15da22fbc2e12c165826fcffd3"
+    },
+    "geometry/print/unibody_frame.stl": {
+      "bytes": 570284,
+      "media_type": "model/stl",
+      "role": "print_mesh",
+      "section": "geometry",
+      "sha256": "cf5ee8b99ca4bab331c4c3728d76a5afb9d19198dc39f32a51b0a76a72b88d22"
+    },
+    "geometry/step/aft_carrier.step": {
+      "bytes": 53150,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "98f06073c6aef77d6db887b4196c4f7bd2f136d72e7891554ac3b259c5002b90"
+    },
+    "geometry/step/antenna_mount.step": {
+      "bytes": 27649,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "41c5f17a2040b740d05c74118e6641ab7e0efb95031d1a497c34be110008b5da"
+    },
+    "geometry/step/cable_clip_port.step": {
+      "bytes": 44798,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "beded11bd43da3e8756a19ca0c4a2290094c7851130a8a6a10b42c73a872f4be"
+    },
+    "geometry/step/cable_clip_stbd.step": {
+      "bytes": 44855,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "d7ae4f1b28c770eaccce094b7348027e95879000b793e218aafe7f7bc1a34865"
+    },
+    "geometry/step/camera_cradle.step": {
+      "bytes": 78525,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "1d46fc71d2e87dbd451ad604d65ea217aebcd2dfcff4c0bcd70d31a47c1623e4"
+    },
+    "geometry/step/canopy.step": {
+      "bytes": 1568089,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "a29beffb65b71f14707a613ab2c75267df1b08b76d2b02a540ea8496a7ab4dd2"
+    },
+    "geometry/step/gimbal_damper_mount.step": {
+      "bytes": 40619,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "a794e976d1f52a34ffce06fee098676aa5038dde3d72945d433b4e117cb1f57e"
+    },
+    "geometry/step/landing_skid_left.step": {
+      "bytes": 89761,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "4e9b57cf6a13cf26da72ce2f00a138af77d16db2ff64bd25045d0159acda32ba"
+    },
+    "geometry/step/landing_skid_right.step": {
+      "bytes": 89761,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "2ffc61ea1bd72655c64a4f8d3163ee2be8a95fd6535f1c3867b41d8cf2b255a3"
+    },
+    "geometry/step/stack_spacer_1.step": {
+      "bytes": 9971,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "54d0d089803152fe0db01d15fbc341e16865bd3bb3918483ff27700c8043232f"
+    },
+    "geometry/step/standoff_1.step": {
+      "bytes": 14429,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "724b13594745a57b5c7c93258bb61d11c5bea5f8473c982530fc466abb2e102c"
+    },
+    "geometry/step/step_manifest.json": {
+      "bytes": 3411,
+      "media_type": "application/json",
+      "role": "geometry_manifest",
+      "section": "geometry",
+      "sha256": "4decc8e8ae37d5c8337520a7c3ee6d5612a42247413b2d8bee1b659d887754f2"
+    },
+    "geometry/step/top_plate.step": {
+      "bytes": 97783,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "784f1a6ab4a1ebeb6a12ebe35c1d233ab92773698f22fcfd1be5aaf454d8a2f9"
+    },
+    "geometry/step/unibody_frame.step": {
+      "bytes": 322993,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "fdb070f4d40ca61666636acfb320120808a042e8b00e7055c1f95da8ec137824"
+    },
+    "geometry/step/wren4_structural_compound.step": {
+      "bytes": 2556398,
+      "media_type": "model/step",
+      "role": "cad_step",
+      "section": "geometry",
+      "sha256": "852a7c51d381d24ddc018d77b3aa0adf6a83f10c66ad9741a01d49062fd485fc"
+    },
+    "harness/harness.json": {
+      "bytes": 10652,
+      "media_type": "application/json",
+      "role": "harness_json",
+      "section": "harness",
+      "sha256": "eeb94d756675e8f32034be0a5ba46d6762bb8fbb4bdb57bb3a57e1f52dd1cc6b"
+    },
+    "harness/harness.md": {
+      "bytes": 2079,
+      "media_type": "text/markdown",
+      "role": "harness_doc",
+      "section": "harness",
+      "sha256": "55a74b76f7629c39db856c2c09477c8201ad84cbadd485de978ab61ec866ba4f"
+    },
+    "harness/harness.wireviz.yaml": {
+      "bytes": 4920,
+      "media_type": "application/yaml",
+      "role": "harness_wireviz",
+      "section": "harness",
+      "sha256": "bb442ccddd9ca046e433393b9c1970d8570435733c27a0e03bf288bdf382d3fd"
+    },
+    "manufacturing/fastener_schedule.json": {
+      "bytes": 656,
+      "media_type": "application/json",
+      "role": "fastener_schedule",
+      "section": "fastener_schedule",
+      "sha256": "c86f8eb23a83d7a7015087acedb81b6ad3de7b01bcf955ee32626b6749e3bb3b"
+    },
+    "manufacturing/traveler.json": {
+      "bytes": 32512,
+      "media_type": "application/json",
+      "role": "assembly_traveler",
+      "section": "assembly_traveler",
+      "sha256": "17f6dc816bdf1f172a42dab6f6a6caa155de5b8784702b9f7b3a5f21b4e6062b"
+    },
+    "manufacturing/traveler.md": {
+      "bytes": 8960,
+      "media_type": "text/markdown",
+      "role": "assembly_traveler",
+      "section": "assembly_traveler",
+      "sha256": "d67dbc542c48d0bf138f864ac95cd015e1a34fa5571558ffea8b56b4b85db200"
+    },
+    "okh.yaml": {
+      "bytes": 3558,
+      "media_type": "application/yaml",
+      "role": "okh_manifest",
+      "section": "metadata",
+      "sha256": "3be8c03ecff92a342658a8c1a603c90fdc275450e8b5b708a5dc0a831debc0fa"
+    },
+    "shop-package/README.md": {
+      "bytes": 657,
+      "media_type": "text/markdown",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "403389baef13aa94a623c30c167dab74a3a8ed2d71eb312da56234718ecebf65"
+    },
+    "shop-package/assembly.json": {
+      "bytes": 16042409,
+      "media_type": "application/json",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "4ddc68cb11d022886dbb3a9d71584e3b816628c753ab1c062cd269aa911d424a"
+    },
+    "shop-package/bill_of_materials.json": {
+      "bytes": 50238,
+      "media_type": "application/json",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "7d9450722c610bbaf5da64896d53a83a6ad45c2b1ff3d6608d800616cd6cacd0"
+    },
+    "shop-package/fabrication_readiness.json": {
+      "bytes": 8950,
+      "media_type": "application/json",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "fa0a4a37ad7b6560537e1c13dc6931fe8c583f4530242acf1da413695a28b57d"
+    },
+    "shop-package/manifest.json": {
+      "bytes": 1036,
+      "media_type": "application/json",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "ade024afad3eae2980a4d13c9b5a7d19c70019c2d4a1722c466e199f2e513508"
+    },
+    "shop-package/requirements_report.json": {
+      "bytes": 108,
+      "media_type": "application/json",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "a53230458369a14006dc84d45978df1dd16aab7af040d3932d72325b8d8ccd50"
+    },
+    "shop-package/shopping_list.md": {
+      "bytes": 3984,
+      "media_type": "text/markdown",
+      "role": "shop_package",
+      "section": "shop_package",
+      "sha256": "b11b89ab3cec4a588693433dc91bf728b8ee9d999df28595bd50d5df2213c391"
+    }
+  },
+  "okh_unmapped_fields": [
+    "package_sha256",
+    "files.<path>.sha256",
+    "evidence.build_ready",
+    "evidence.fab_ready",
+    "evidence.physical_validation",
+    "evidence.claims.<id>.evidence_class",
+    "sections.<name>.status=missing",
+    "bom.order_vs_fabricate_split_without_skus",
+    "import_non_upgrade_invariant",
+    "provenance.fork_lineage_evidence_history",
+    "shop-package/assembly.json"
+  ],
+  "package_id": "wren-4",
+  "package_sha256": "4c74bf6b057fe8225e02d7f7a97bdc36e5cb28f5ee51a800a8cc243d9b07d1d6",
+  "provenance": {
+    "author": {
+      "email": null,
+      "handle": null,
+      "name": "david@dmsinstitute.org",
+      "organization": null,
+      "url": null
+    },
+    "changelog": [
+      {
+        "author": "david@dmsinstitute.org",
+        "parent_package_sha256": null,
+        "summary": "Public CAD release",
+        "version": "0.2.1"
+      },
+      {
+        "author": "david@dmsinstitute.org",
+        "parent_package_sha256": "ce591fc844106b451fdddcdac422b78463ba38ec3e267714867301c3d5119425",
+        "summary": "Public release renamed Small Drone v0.1.",
+        "version": "0.1.0"
+      }
+    ],
+    "fork_lineage": [],
+    "licenses": {
+      "documentation": "Apache-2.0",
+      "hardware": "Apache-2.0",
+      "software": "Apache-2.0"
+    },
+    "parent_package_sha256": null
+  },
+  "schema": "franklin.device_package.v0.1",
+  "sections": {
+    "assembly_traveler": {
+      "detail": "8 work-instruction step(s) and 4 bring-up check template(s).",
+      "files": [
+        "manufacturing/traveler.json",
+        "manufacturing/traveler.md"
+      ],
+      "metadata": {},
+      "missing_items": [
+        "bench_bringup_execution"
+      ],
+      "present_items": [
+        "traveler.json",
+        "traveler.md"
+      ],
+      "status": "present"
+    },
+    "bom": {
+      "detail": "24 ORDER lines, 11 FABRICATE/PRINT lines, 0 missing (unsourced catalogue designations only).",
+      "files": [
+        "shop-package/bill_of_materials.json",
+        "shop-package/shopping_list.md"
+      ],
+      "metadata": {
+        "fabricate_print_count": 11,
+        "missing_count": 0,
+        "order_count": 24
+      },
+      "missing_items": [],
+      "present_items": [
+        "bill_of_materials.json",
+        "shopping_list.md"
+      ],
+      "status": "present"
+    },
+    "electronics": {
+      "detail": "No custom PCB CAD, Gerber/IPC-2581 fabrication outputs, or schematic PDFs are included (COTS electronics modules remain listed in BOM / harness).",
+      "files": [],
+      "metadata": {
+        "kicad_count": 0,
+        "pcb_fab_count": 0,
+        "schematic_pdf_count": 0
+      },
+      "missing_items": [
+        "kicad_sources",
+        "gerber_or_ipc2581",
+        "schematic_pdf"
+      ],
+      "present_items": [],
+      "status": "missing"
+    },
+    "fastener_schedule": {
+      "detail": "Fastener schedule artifact present with 0 derived hole-cut patterns (hardware installed in BOM without modeled cut-through bolt patterns).",
+      "files": [
+        "manufacturing/fastener_schedule.json"
+      ],
+      "metadata": {
+        "pattern_count": 0
+      },
+      "missing_items": [
+        "modeled_hole_bolt_patterns"
+      ],
+      "present_items": [
+        "fastener_schedule.json"
+      ],
+      "status": "partial"
+    },
+    "firmware": {
+      "detail": "Target board JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO); present: parameter_config; missing: compiled_binary, source.",
+      "files": [
+        "firmware/config/wren4_arducopter_starter.param",
+        "firmware/firmware_manifest.json"
+      ],
+      "metadata": {
+        "binary_count": 0,
+        "config_count": 1,
+        "firmware_family": "ArduCopter >= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)",
+        "source_count": 0,
+        "target_board": "JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)"
+      },
+      "missing_items": [
+        "compiled_binary",
+        "source"
+      ],
+      "present_items": [
+        "parameter_config"
+      ],
+      "status": "partial"
+    },
+    "geometry": {
+      "detail": "Exported 14 STEP, 20 STL, 0 3MF, 2 DXF files; missing: 3mf.",
+      "files": [
+        "geometry/dxf/dxf_manifest.json",
+        "geometry/dxf/top_plate_1p5mm.dxf",
+        "geometry/dxf/unibody_frame_2p5mm.dxf",
+        "geometry/print/aft_carrier.stl",
+        "geometry/print/antenna_mount.stl",
+        "geometry/print/cable_clip_port.stl",
+        "geometry/print/cable_clip_stbd.stl",
+        "geometry/print/camera_cradle.stl",
+        "geometry/print/canopy.stl",
+        "geometry/print/gimbal_damper_mount.stl",
+        "geometry/print/landing_skid_left.stl",
+        "geometry/print/landing_skid_right.stl",
+        "geometry/print/stack_spacer_1.stl",
+        "geometry/print/stack_spacer_2.stl",
+        "geometry/print/stack_spacer_3.stl",
+        "geometry/print/stack_spacer_4.stl",
+        "geometry/print/standoff_1.stl",
+        "geometry/print/standoff_2.stl",
+        "geometry/print/standoff_3.stl",
+        "geometry/print/standoff_4.stl",
+        "geometry/print/standoff_5.stl",
+        "geometry/print/stl_manifest.json",
+        "geometry/print/top_plate.stl",
+        "geometry/print/unibody_frame.stl",
+        "geometry/step/aft_carrier.step",
+        "geometry/step/antenna_mount.step",
+        "geometry/step/cable_clip_port.step",
+        "geometry/step/cable_clip_stbd.step",
+        "geometry/step/camera_cradle.step",
+        "geometry/step/canopy.step",
+        "geometry/step/gimbal_damper_mount.step",
+        "geometry/step/landing_skid_left.step",
+        "geometry/step/landing_skid_right.step",
+        "geometry/step/stack_spacer_1.step",
+        "geometry/step/standoff_1.step",
+        "geometry/step/step_manifest.json",
+        "geometry/step/top_plate.step",
+        "geometry/step/unibody_frame.step",
+        "geometry/step/wren4_structural_compound.step"
+      ],
+      "metadata": {
+        "3mf_count": 0,
+        "dxf_count": 2,
+        "formats": {
+          "3mf": false,
+          "dxf": true,
+          "step": true,
+          "stl": true
+        },
+        "step_count": 14,
+        "stl_count": 20
+      },
+      "missing_items": [
+        "3mf"
+      ],
+      "present_items": [
+        "step",
+        "stl",
+        "dxf"
+      ],
+      "status": "partial"
+    },
+    "harness": {
+      "detail": "5 connectors, 13 wire cuts, plus WireViz-compatible YAML.",
+      "files": [
+        "harness/harness.json",
+        "harness/harness.md",
+        "harness/harness.wireviz.yaml"
+      ],
+      "metadata": {
+        "connector_count": 5,
+        "cut_count": 13,
+        "passed": true,
+        "pin_map_count": 5
+      },
+      "missing_items": [],
+      "present_items": [
+        "harness.json",
+        "harness.wireviz.yaml",
+        "harness.md"
+      ],
+      "status": "present"
+    },
+    "requirements": {
+      "detail": "Requirements report present (passed=False).",
+      "files": [
+        "shop-package/requirements_report.json"
+      ],
+      "metadata": {
+        "passed": false
+      },
+      "missing_items": [
+        "requirements_pass_closure"
+      ],
+      "present_items": [
+        "requirements_report.json"
+      ],
+      "status": "partial"
+    },
+    "verification_evidence": {
+      "detail": "3 verification report(s) + fabrication_readiness.json; physical_validation=False.",
+      "files": [
+        "evidence/reports/bom_cost_breakdown.json",
+        "evidence/reports/cad-report.json",
+        "evidence/reports/flight-screen.json",
+        "evidence/verification_evidence.json"
+      ],
+      "metadata": {
+        "physical_validation": false,
+        "report_count": 3
+      },
+      "missing_items": [
+        "physical_validation"
+      ],
+      "present_items": [
+        "bom_cost_breakdown.json",
+        "cad-report.json",
+        "flight-screen.json",
+        "fabrication_readiness.json"
+      ],
+      "status": "partial"
+    }
+  },
+  "spec_version": "0.1",
+  "title": "Small Drone v0.1",
+  "version": "0.1.0"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "wren4.step_manifest.v1",
+  "count": 14,
+  "parts": [
+    {
+      "file": "unibody_frame.step",
+      "path": "[local path removed]",
+      "bytes": 322993,
+      "sha256": "fdb070f4d40ca61666636acfb320120808a042e8b00e7055c1f95da8ec137824",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "standoff_1.step",
+      "path": "[local path removed]",
+      "bytes": 14429,
+      "sha256": "724b13594745a57b5c7c93258bb61d11c5bea5f8473c982530fc466abb2e102c",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "top_plate.step",
+      "path": "[local path removed]",
+      "bytes": 97783,
+      "sha256": "784f1a6ab4a1ebeb6a12ebe35c1d233ab92773698f22fcfd1be5aaf454d8a2f9",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "landing_skid_left.step",
+      "path": "[local path removed]",
+      "bytes": 89761,
+      "sha256": "4e9b57cf6a13cf26da72ce2f00a138af77d16db2ff64bd25045d0159acda32ba",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "landing_skid_right.step",
+      "path": "[local path removed]",
+      "bytes": 89761,
+      "sha256": "2ffc61ea1bd72655c64a4f8d3163ee2be8a95fd6535f1c3867b41d8cf2b255a3",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "canopy.step",
+      "path": "[local path removed]",
+      "bytes": 1568089,
+      "sha256": "a29beffb65b71f14707a613ab2c75267df1b08b76d2b02a540ea8496a7ab4dd2",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "stack_spacer_1.step",
+      "path": "[local path removed]",
+      "bytes": 9971,
+      "sha256": "54d0d089803152fe0db01d15fbc341e16865bd3bb3918483ff27700c8043232f",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "gimbal_damper_mount.step",
+      "path": "[local path removed]",
+      "bytes": 40619,
+      "sha256": "a794e976d1f52a34ffce06fee098676aa5038dde3d72945d433b4e117cb1f57e",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "camera_cradle.step",
+      "path": "[local path removed]",
+      "bytes": 78525,
+      "sha256": "1d46fc71d2e87dbd451ad604d65ea217aebcd2dfcff4c0bcd70d31a47c1623e4",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "aft_carrier.step",
+      "path": "[local path removed]",
+      "bytes": 53150,
+      "sha256": "98f06073c6aef77d6db887b4196c4f7bd2f136d72e7891554ac3b259c5002b90",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "antenna_mount.step",
+      "path": "[local path removed]",
+      "bytes": 27649,
+      "sha256": "41c5f17a2040b740d05c74118e6641ab7e0efb95031d1a497c34be110008b5da",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "cable_clip_port.step",
+      "path": "[local path removed]",
+      "bytes": 44798,
+      "sha256": "beded11bd43da3e8756a19ca0c4a2290094c7851130a8a6a10b42c73a872f4be",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "cable_clip_stbd.step",
+      "path": "[local path removed]",
+      "bytes": 44855,
+      "sha256": "d7ae4f1b28c770eaccce094b7348027e95879000b793e218aafe7f7bc1a34865",
+      "units": "mm",
+      "format": "step"
+    },
+    {
+      "file": "wren4_structural_compound.step",
+      "path": "[local path removed]",
+      "bytes": 2556398,
+      "sha256": "852a7c51d381d24ddc018d77b3aa0adf6a83f10c66ad9741a01d49062fd485fc",
+      "units": "mm",
+      "format": "step"
+    }
+  ]
+}

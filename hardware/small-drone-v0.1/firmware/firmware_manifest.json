@@ -1,0 +1,14 @@
+{
+  "assembly_id": "wren4_budget_camera_quadcopter",
+  "binary_files": [],
+  "bound_artifacts": {},
+  "config_files": [
+    "firmware/config/wren4_arducopter_starter.param"
+  ],
+  "firmware_family": "ArduCopter >= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)",
+  "flashed": false,
+  "physical_validation": false,
+  "schema": "franklin.device_package.firmware.v0.1",
+  "source_files": [],
+  "target_board": "JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)"
+}
