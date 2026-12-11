@@ -24,6 +24,132 @@
           "ports": [
             {
               "designation": "",
+              "id": "to_removable_power_sled",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.07399999999999995
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_retention_handle",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.18,
+                  0.0,
+                  0.09699999999999998
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_front_perception_module",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.353,
+                  0.0,
+                  0.014999999999999958
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_front_optic_-1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.375,
+                  -0.047,
+                  0.014999999999999958
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_front_optic_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.375,
+                  0.047,
+                  0.014999999999999958
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_rear_service_panel",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.355,
+                  0.0,
+                  0.011999999999999955
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_rear_power_connector",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.369,
+                  0.034,
+                  0.009999999999999953
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_leg_rr_thigh",
               "kind": "face",
               "parameters": {},
@@ -37,6 +163,24 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.27,
+                  -0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             },
@@ -60,6 +204,24 @@
             },
             {
               "designation": "",
+              "id": "to_leg_rl_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.27,
+                  0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_leg_fr_thigh",
               "kind": "face",
               "parameters": {},
@@ -78,6 +240,24 @@
             },
             {
               "designation": "",
+              "id": "to_leg_fr_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.27,
+                  -0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_leg_fl_thigh",
               "kind": "face",
               "parameters": {},
@@ -91,6 +271,24 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.27,
+                  0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             },
@@ -162,6 +360,491 @@
         }
       },
       {
+        "instance_id": "removable_power_sled",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.removable_power_sled",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Removable Power Sled",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.31,
+                0.21,
+                0.048
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "retention_handle",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.retention_handle",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Retention Handle",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.029,
+                0.13,
+                0.028
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "front_perception_module",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.front_perception_module",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Front Perception Module",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.038,
+                0.17,
+                0.053
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "front_optic_-1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.front_optic_-1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Front Optic -1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.01,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0105,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "front_optic_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.front_optic_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Front Optic 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.01,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0105,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "rear_service_panel",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.rear_service_panel",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Rear Service Panel",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.018,
+                0.15,
+                0.065
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "rear_power_connector",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.rear_power_connector",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Rear Power Connector",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": 0.013,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0115,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
         "instance_id": "leg_rr_thigh",
         "nested_assembly": null,
         "part": {
@@ -209,6 +892,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.22096288290328525,
+                  0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.11048144145164263,
+                  0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -300,6 +1019,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.020481441451642657,
+                  0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -371,6 +1108,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -401,6 +1156,349 @@
                 "rotation_euler_xyz_rad": [
                   0.0,
                   0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rr_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rr_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rr_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rr_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  3.141592653589793
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rr_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
                   0.0
                 ]
               }
@@ -458,6 +1556,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.22096288290328525,
+                  -0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.11048144145164263,
+                  -0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -549,6 +1683,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.020481441451642657,
+                  -0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -620,6 +1772,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -650,6 +1820,349 @@
                 "rotation_euler_xyz_rad": [
                   0.0,
                   0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rl_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rl_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rl_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rl_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  3.141592653589793
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_rl_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
                   0.0
                 ]
               }
@@ -707,6 +2220,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22096288290328525,
+                  0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.11048144145164263,
+                  0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -798,6 +2347,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.020481441451642657,
+                  0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -869,6 +2436,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -900,6 +2485,349 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fr_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fr_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fr_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fr_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fr_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
+                  3.141592653589793
                 ]
               }
             }
@@ -956,6 +2884,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22096288290328525,
+                  -0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.11048144145164263,
+                  -0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -1047,6 +3011,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.020481441451642657,
+                  -0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1118,6 +3100,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1149,6 +3149,349 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fl_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fl_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fl_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fl_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.leg_fl_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
+                  3.141592653589793
                 ]
               }
             }
@@ -1200,6 +3543,42 @@
                   0.0,
                   0.0,
                   0.7799999999999999
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_torso_service_hatch",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.151,
+                  0.0,
+                  0.30999999999999994
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_torso_power_bus_envelope",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.12,
+                  0.0,
+                  0.08999999999999997
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -1314,6 +3693,42 @@
                   0.0
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_head_camera",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.075,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_head_camera_optic",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.098,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1333,6 +3748,286 @@
                 0.13,
                 0.16,
                 0.15
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "torso_service_hatch",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.torso_service_hatch",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Torso Service Hatch",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.025,
+                0.29,
+                0.2
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "head_camera",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.head_camera",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Head Camera",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.034,
+                0.072,
+                0.042
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "head_camera_optic",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.head_camera_optic",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Head Camera Optic",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.01,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.011,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "torso_power_bus_envelope",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.torso_power_bus_envelope",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Torso Power Bus Envelope",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.07,
+                0.17,
+                0.09
               ],
               "top_radius_m": null,
               "transform": {
@@ -1396,6 +4091,24 @@
                   0.0,
                   0.0,
                   0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_yaw_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.04500000000000004
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -1492,6 +4205,42 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_shoulder_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.08199999999999999,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_shoulder_hold_brake",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.11899999999999997,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1578,6 +4327,24 @@
                 "rotation_euler_xyz_rad": [
                   0.0,
                   1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_shoulder_output_bearing",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.07699999999999999,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
                   0.0
                 ]
               }
@@ -1670,6 +4437,78 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_elbow_drive",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.16,
+                  -0.05100000000000002,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_elbow_belt_guard",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.215,
+                  -0.03900000000000001,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_upper_harness_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0975,
+                  0.036500000000000005,
+                  0.02299999999999991
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_upper_harness_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.1965,
+                  0.03900000000000001,
+                  0.026999999999999913
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1757,6 +4596,78 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_elbow_output",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.03900000000000001,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_wrist_pitch_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22999999999999998,
+                  -0.04000000000000001,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_forearm_harness_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.09299999999999997,
+                  0.028999999999999998,
+                  0.020999999999999908
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_forearm_harness_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.19399999999999995,
+                  0.027999999999999997,
+                  0.021999999999999797
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -1848,6 +4759,24 @@
                   0.0
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_wrist_roll_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.04400000000000004,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1930,6 +4859,42 @@
                   0.07499999999999996,
                   0.0,
                   0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_wrist_camera_body",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.04500000000000004,
+                  0.0,
+                  0.040999999999999925
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_1_camera_optical_port",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.06800000000000006,
+                  0.0,
+                  0.040999999999999925
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -2048,6 +5013,1035 @@
         "world_transform": null
       },
       {
+        "instance_id": "arm_1_yaw_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_yaw_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Yaw Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.039,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0425,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_shoulder_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_shoulder_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Shoulder Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.056,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.06,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_shoulder_output_bearing",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_shoulder_output_bearing",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Shoulder Output Bearing",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.025,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.052,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_shoulder_hold_brake",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_shoulder_hold_brake",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Shoulder Hold Brake",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.016,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.043,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_elbow_drive",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_elbow_drive",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Elbow Drive",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.05,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.047,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_elbow_output",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_elbow_output",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Elbow Output",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.023,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.037,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_elbow_belt_guard",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_elbow_belt_guard",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Elbow Belt Guard",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.125,
+                0.02,
+                0.076
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_wrist_pitch_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_wrist_pitch_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Wrist Pitch Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.026,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.021,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_wrist_roll_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_wrist_roll_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Wrist Roll Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.025,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.024,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_wrist_camera_body",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_wrist_camera_body",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Wrist Camera Body",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04,
+                0.032,
+                0.022
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_camera_optical_port",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_camera_optical_port",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Camera Optical Port",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.007,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0065,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_upper_harness_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_upper_harness_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Upper Harness 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.08552192701290122,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.09368022428931236,
+                  0.05875582271572273
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_upper_harness_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_upper_harness_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Upper Harness 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.11299999999999999,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_forearm_harness_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_forearm_harness_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Forearm Harness 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.15401298646542763,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  -0.012986282920172497
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_1_forearm_harness_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_1_forearm_harness_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 1 Forearm Harness 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04804164859785724,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.04164257909858847,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
         "instance_id": "arm_2_dock",
         "nested_assembly": null,
         "part": {
@@ -2090,6 +6084,24 @@
                   0.0,
                   0.0,
                   0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_yaw_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.04500000000000004
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -2186,6 +6198,42 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_shoulder_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.08199999999999999,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_shoulder_hold_brake",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.119,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -2272,6 +6320,24 @@
                 "rotation_euler_xyz_rad": [
                   0.0,
                   1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_shoulder_output_bearing",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.07699999999999999,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
                   0.0
                 ]
               }
@@ -2364,6 +6430,78 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_elbow_drive",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.16,
+                  -0.05099999999999999,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_elbow_belt_guard",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.215,
+                  -0.03900000000000001,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_upper_harness_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0975,
+                  0.036500000000000005,
+                  0.02299999999999991
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_upper_harness_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.1965,
+                  0.03900000000000001,
+                  0.026999999999999913
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -2451,6 +6589,78 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_elbow_output",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.03900000000000001,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_wrist_pitch_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22999999999999998,
+                  -0.04000000000000001,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_forearm_harness_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.09299999999999997,
+                  0.028999999999999998,
+                  0.020999999999999908
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_forearm_harness_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.19399999999999995,
+                  0.027999999999999997,
+                  0.021999999999999797
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -2542,6 +6752,24 @@
                   0.0
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_wrist_roll_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.04400000000000004,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -2624,6 +6852,42 @@
                   0.07499999999999996,
                   0.0,
                   0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_wrist_camera_body",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.04500000000000004,
+                  0.0,
+                  0.040999999999999925
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_arm_2_camera_optical_port",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.06800000000000006,
+                  0.0,
+                  0.040999999999999925
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -2740,9 +7004,1178 @@
           "standard": "envelope only"
         },
         "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_yaw_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_yaw_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Yaw Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.039,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0425,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_shoulder_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_shoulder_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Shoulder Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.056,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.06,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_shoulder_output_bearing",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_shoulder_output_bearing",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Shoulder Output Bearing",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.025,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.052,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_shoulder_hold_brake",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_shoulder_hold_brake",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Shoulder Hold Brake",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.016,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.043,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_elbow_drive",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_elbow_drive",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Elbow Drive",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.05,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.047,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_elbow_output",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_elbow_output",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Elbow Output",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.023,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.037,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_elbow_belt_guard",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_elbow_belt_guard",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Elbow Belt Guard",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.125,
+                0.02,
+                0.076
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_wrist_pitch_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_wrist_pitch_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Wrist Pitch Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.026,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.021,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_wrist_roll_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_wrist_roll_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Wrist Roll Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.025,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.024,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_wrist_camera_body",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_wrist_camera_body",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Wrist Camera Body",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04,
+                0.032,
+                0.022
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_camera_optical_port",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_camera_optical_port",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Camera Optical Port",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.007,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0065,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_upper_harness_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_upper_harness_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Upper Harness 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.08552192701290122,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.09368022428931236,
+                  0.05875582271572273
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_upper_harness_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_upper_harness_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Upper Harness 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.11299999999999999,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_forearm_harness_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_forearm_harness_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Forearm Harness 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.15401298646542763,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.0,
+                  -0.012986282920172497
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "arm_2_forearm_harness_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "centaur.arm_2_forearm_harness_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Arm 2 Forearm Harness 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04804164859785724,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.04164257909858847,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
       }
     ],
     "mates": [
+      {
+        "child": "removable_power_sled",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_removable_power_sled",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "retention_handle",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_retention_handle",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "front_perception_module",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_front_perception_module",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "front_optic_-1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_front_optic_-1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "front_optic_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_front_optic_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "rear_service_panel",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_rear_service_panel",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "rear_power_connector",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_rear_power_connector",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
       {
         "child": "leg_rr_thigh",
         "child_port": "root",
@@ -2795,6 +8228,106 @@
         "offset_m": 0.0,
         "parent": "leg_rr_shin",
         "parent_port": "to_leg_rr_wheel_envelope",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_rr_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_thigh",
+        "parent_port": "to_leg_rr_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_wheel_envelope",
+        "parent_port": "to_leg_rr_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_thigh",
+        "parent_port": "to_leg_rr_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_shin",
+        "parent_port": "to_leg_rr_lower_wire_0",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -2864,6 +8397,106 @@
         ]
       },
       {
+        "child": "leg_rl_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_rl_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_thigh",
+        "parent_port": "to_leg_rl_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_wheel_envelope",
+        "parent_port": "to_leg_rl_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_thigh",
+        "parent_port": "to_leg_rl_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_shin",
+        "parent_port": "to_leg_rl_lower_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "leg_fr_thigh",
         "child_port": "root",
         "joint": "revolute",
@@ -2915,6 +8548,106 @@
         "offset_m": 0.0,
         "parent": "leg_fr_shin",
         "parent_port": "to_leg_fr_wheel_envelope",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_fr_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_thigh",
+        "parent_port": "to_leg_fr_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_wheel_envelope",
+        "parent_port": "to_leg_fr_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_thigh",
+        "parent_port": "to_leg_fr_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_shin",
+        "parent_port": "to_leg_fr_lower_wire_0",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -2984,6 +8717,106 @@
         ]
       },
       {
+        "child": "leg_fl_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_fl_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_thigh",
+        "parent_port": "to_leg_fl_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_wheel_envelope",
+        "parent_port": "to_leg_fl_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_thigh",
+        "parent_port": "to_leg_fl_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_shin",
+        "parent_port": "to_leg_fl_lower_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "torso_spine",
         "child_port": "root",
         "joint": "fixed",
@@ -3015,6 +8848,86 @@
         "offset_m": 0.0,
         "parent": "torso_spine",
         "parent_port": "to_sensor_head",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "torso_service_hatch",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "torso_spine",
+        "parent_port": "to_torso_service_hatch",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "head_camera",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "sensor_head",
+        "parent_port": "to_head_camera",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "head_camera_optic",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "sensor_head",
+        "parent_port": "to_head_camera_optic",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "torso_power_bus_envelope",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "torso_spine",
+        "parent_port": "to_torso_power_bus_envelope",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -3184,6 +9097,306 @@
         ]
       },
       {
+        "child": "arm_1_yaw_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_dock",
+        "parent_port": "to_arm_1_yaw_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_shoulder_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_shoulder_yaw",
+        "parent_port": "to_arm_1_shoulder_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_shoulder_output_bearing",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_shoulder_pitch",
+        "parent_port": "to_arm_1_shoulder_output_bearing",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_shoulder_hold_brake",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_shoulder_yaw",
+        "parent_port": "to_arm_1_shoulder_hold_brake",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_elbow_drive",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_upper_arm_roll",
+        "parent_port": "to_arm_1_elbow_drive",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_elbow_output",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_elbow_pitch",
+        "parent_port": "to_arm_1_elbow_output",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_elbow_belt_guard",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_upper_arm_roll",
+        "parent_port": "to_arm_1_elbow_belt_guard",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_wrist_pitch_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_elbow_pitch",
+        "parent_port": "to_arm_1_wrist_pitch_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_wrist_roll_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_wrist_pitch",
+        "parent_port": "to_arm_1_wrist_roll_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_wrist_camera_body",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_wrist_roll",
+        "parent_port": "to_arm_1_wrist_camera_body",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_camera_optical_port",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_wrist_roll",
+        "parent_port": "to_arm_1_camera_optical_port",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_upper_harness_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_upper_arm_roll",
+        "parent_port": "to_arm_1_upper_harness_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_upper_harness_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_upper_arm_roll",
+        "parent_port": "to_arm_1_upper_harness_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_forearm_harness_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_elbow_pitch",
+        "parent_port": "to_arm_1_forearm_harness_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_1_forearm_harness_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_1_elbow_pitch",
+        "parent_port": "to_arm_1_forearm_harness_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "arm_2_dock",
         "child_port": "root",
         "joint": "fixed",
@@ -3342,6 +9555,306 @@
           0.0,
           0.0
         ]
+      },
+      {
+        "child": "arm_2_yaw_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_dock",
+        "parent_port": "to_arm_2_yaw_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_shoulder_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_shoulder_yaw",
+        "parent_port": "to_arm_2_shoulder_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_shoulder_output_bearing",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_shoulder_pitch",
+        "parent_port": "to_arm_2_shoulder_output_bearing",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_shoulder_hold_brake",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_shoulder_yaw",
+        "parent_port": "to_arm_2_shoulder_hold_brake",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_elbow_drive",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_upper_arm_roll",
+        "parent_port": "to_arm_2_elbow_drive",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_elbow_output",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_elbow_pitch",
+        "parent_port": "to_arm_2_elbow_output",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_elbow_belt_guard",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_upper_arm_roll",
+        "parent_port": "to_arm_2_elbow_belt_guard",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_wrist_pitch_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_elbow_pitch",
+        "parent_port": "to_arm_2_wrist_pitch_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_wrist_roll_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_wrist_pitch",
+        "parent_port": "to_arm_2_wrist_roll_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_wrist_camera_body",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_wrist_roll",
+        "parent_port": "to_arm_2_wrist_camera_body",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_camera_optical_port",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_wrist_roll",
+        "parent_port": "to_arm_2_camera_optical_port",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_upper_harness_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_upper_arm_roll",
+        "parent_port": "to_arm_2_upper_harness_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_upper_harness_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_upper_arm_roll",
+        "parent_port": "to_arm_2_upper_harness_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_forearm_harness_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_elbow_pitch",
+        "parent_port": "to_arm_2_forearm_harness_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "arm_2_forearm_harness_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "arm_2_elbow_pitch",
+        "parent_port": "to_arm_2_forearm_harness_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
       }
     ],
     "name": "Centaur v0.1",
@@ -3349,7 +9862,7 @@
     "requirement_records": []
   },
   "author": "DMS Institute",
-  "content_sha256": "be6a631a971fc09283025b5dbb0bb58f0eca01710e296bb283a9eba725f47917",
+  "content_sha256": "d003048301fed6be691b698d61e3b8bc8ba085287a8ae959d2351476247b58f5",
   "created_utc": "2026-12-11T00:00:00Z",
   "document_id": "centaur-v0-1",
   "notes": "Two interchangeable arms and a fixed torso on the wheeled base. Concept only. Dual-arm load reactions, stopping, clearance and physical load testing are open.",

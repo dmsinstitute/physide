@@ -78,6 +78,60 @@
             },
             {
               "designation": "",
+              "id": "to_power_distribution",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.007999999999999998
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_battery_retention_band",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.035
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_battery_connector",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.041,
+                  0.0,
+                  0.012
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_boom_0",
               "kind": "face",
               "parameters": {},
@@ -411,6 +465,219 @@
         "world_transform": null
       },
       {
+        "instance_id": "power_distribution",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.power_distribution",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Power Distribution",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.027,
+                0.026,
+                0.004
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "battery_retention_band",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.battery_retention_band",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Battery Retention Band",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.017,
+                0.031,
+                0.004
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "battery_connector",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.battery_connector",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Battery Connector",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.013,
+                0.012,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
         "instance_id": "boom_0",
         "nested_assembly": null,
         "part": {
@@ -452,7 +719,43 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011000000000000003
+                  0.010000000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_0_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0303,
+                  0.0303,
+                  -0.002999999999999999
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_0_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.007800000000000001,
+                  0.007800000000000001,
+                  0.0010000000000000044
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -534,6 +837,24 @@
             },
             {
               "designation": "",
+              "id": "to_motor_bell_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.007000000000000003
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_prop_reference_0",
               "kind": "face",
               "parameters": {},
@@ -541,7 +862,7 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011
+                  0.012
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -555,20 +876,16 @@
             {
               "bore_clear": true,
               "collides": true,
-              "color_hex": "#327bb3",
-              "height_m": null,
+              "color_hex": "#424d5e",
+              "height_m": 0.015,
               "inner_radius_m": null,
               "material": "unspecified",
-              "radius_m": null,
+              "radius_m": 0.008,
               "recipe": null,
               "resolution_m": null,
               "segments": 0,
-              "shape": "box",
-              "size_m": [
-                0.016,
-                0.016,
-                0.017
-              ],
+              "shape": "cylinder",
+              "size_m": null,
               "top_radius_m": null,
               "transform": {
                 "position_m": [
@@ -580,6 +897,215 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_bell_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_bell_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Bell 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.004,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0075,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_0_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_0_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 0 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04176984558266884,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.095909836299795,
+                  -2.356194490192345
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_0_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_0_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 0 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.022421418331586434,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.17936098501158246,
+                  -2.356194490192345
                 ]
               }
             }
@@ -701,7 +1227,43 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011000000000000003
+                  0.010000000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_1_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0303,
+                  -0.0303,
+                  -0.002999999999999999
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_1_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.007800000000000001,
+                  -0.007800000000000001,
+                  0.0010000000000000044
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -783,6 +1345,24 @@
             },
             {
               "designation": "",
+              "id": "to_motor_bell_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.007000000000000003
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_prop_reference_1",
               "kind": "face",
               "parameters": {},
@@ -790,7 +1370,7 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011
+                  0.012
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -804,20 +1384,16 @@
             {
               "bore_clear": true,
               "collides": true,
-              "color_hex": "#327bb3",
-              "height_m": null,
+              "color_hex": "#424d5e",
+              "height_m": 0.015,
               "inner_radius_m": null,
               "material": "unspecified",
-              "radius_m": null,
+              "radius_m": 0.008,
               "recipe": null,
               "resolution_m": null,
               "segments": 0,
-              "shape": "box",
-              "size_m": [
-                0.016,
-                0.016,
-                0.017
-              ],
+              "shape": "cylinder",
+              "size_m": null,
               "top_radius_m": null,
               "transform": {
                 "position_m": [
@@ -829,6 +1405,215 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_bell_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_bell_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Bell 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.004,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0075,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_1_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_1_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 1 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04176984558266884,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.095909836299795,
+                  2.356194490192345
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_1_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_1_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 1 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.022421418331586434,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.17936098501158246,
+                  2.356194490192345
                 ]
               }
             }
@@ -950,7 +1735,43 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011000000000000003
+                  0.010000000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_2_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.0303,
+                  0.0303,
+                  -0.002999999999999999
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_2_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.007800000000000001,
+                  0.007800000000000001,
+                  0.0010000000000000044
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -1032,6 +1853,24 @@
             },
             {
               "designation": "",
+              "id": "to_motor_bell_2",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.007000000000000003
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_prop_reference_2",
               "kind": "face",
               "parameters": {},
@@ -1039,7 +1878,7 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011
+                  0.012
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -1053,20 +1892,16 @@
             {
               "bore_clear": true,
               "collides": true,
-              "color_hex": "#327bb3",
-              "height_m": null,
+              "color_hex": "#424d5e",
+              "height_m": 0.015,
               "inner_radius_m": null,
               "material": "unspecified",
-              "radius_m": null,
+              "radius_m": 0.008,
               "recipe": null,
               "resolution_m": null,
               "segments": 0,
-              "shape": "box",
-              "size_m": [
-                0.016,
-                0.016,
-                0.017
-              ],
+              "shape": "cylinder",
+              "size_m": null,
               "top_radius_m": null,
               "transform": {
                 "position_m": [
@@ -1078,6 +1913,215 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_bell_2",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_bell_2",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Bell 2",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.004,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0075,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_2_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_2_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 2 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04176984558266884,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.095909836299795,
+                  -0.7853981633974483
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_2_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_2_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 2 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.022421418331586434,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.17936098501158246,
+                  -0.7853981633974483
                 ]
               }
             }
@@ -1199,7 +2243,43 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011000000000000003
+                  0.010000000000000002
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_3_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.0303,
+                  -0.0303,
+                  -0.002999999999999999
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_motor_lead_3_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.007800000000000001,
+                  -0.007800000000000001,
+                  0.0010000000000000044
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -1281,6 +2361,24 @@
             },
             {
               "designation": "",
+              "id": "to_motor_bell_3",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.007000000000000003
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_prop_reference_3",
               "kind": "face",
               "parameters": {},
@@ -1288,7 +2386,7 @@
                 "position_m": [
                   0.0,
                   0.0,
-                  0.011
+                  0.012
                 ],
                 "rotation_euler_xyz_rad": [
                   0.0,
@@ -1302,20 +2400,16 @@
             {
               "bore_clear": true,
               "collides": true,
-              "color_hex": "#327bb3",
-              "height_m": null,
+              "color_hex": "#424d5e",
+              "height_m": 0.015,
               "inner_radius_m": null,
               "material": "unspecified",
-              "radius_m": null,
+              "radius_m": 0.008,
               "recipe": null,
               "resolution_m": null,
               "segments": 0,
-              "shape": "box",
-              "size_m": [
-                0.016,
-                0.016,
-                0.017
-              ],
+              "shape": "cylinder",
+              "size_m": null,
               "top_radius_m": null,
               "transform": {
                 "position_m": [
@@ -1327,6 +2421,215 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_bell_3",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_bell_3",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Bell 3",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.004,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0075,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_3_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_3_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 3 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.04176984558266884,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.095909836299795,
+                  0.7853981633974483
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "motor_lead_3_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "pinion-mini.motor_lead_3_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Motor Lead 3 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.022421418331586434,
+                0.003,
+                0.003
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -0.17936098501158246,
+                  0.7853981633974483
                 ]
               }
             }
@@ -1469,6 +2772,66 @@
         ]
       },
       {
+        "child": "power_distribution",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "core_frame",
+        "parent_port": "to_power_distribution",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "battery_retention_band",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "core_frame",
+        "parent_port": "to_battery_retention_band",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "battery_connector",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "core_frame",
+        "parent_port": "to_battery_connector",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "boom_0",
         "child_port": "root",
         "joint": "fixed",
@@ -1500,6 +2863,66 @@
         "offset_m": 0.0,
         "parent": "boom_0",
         "parent_port": "to_motor_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_bell_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "motor_0",
+        "parent_port": "to_motor_bell_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_0_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_0",
+        "parent_port": "to_motor_lead_0_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_0_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_0",
+        "parent_port": "to_motor_lead_0_1",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -1569,6 +2992,66 @@
         ]
       },
       {
+        "child": "motor_bell_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "motor_1",
+        "parent_port": "to_motor_bell_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_1_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_1",
+        "parent_port": "to_motor_lead_1_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_1_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_1",
+        "parent_port": "to_motor_lead_1_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "prop_reference_1",
         "child_port": "root",
         "joint": "revolute",
@@ -1620,6 +3103,66 @@
         "offset_m": 0.0,
         "parent": "boom_2",
         "parent_port": "to_motor_2",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_bell_2",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "motor_2",
+        "parent_port": "to_motor_bell_2",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_2_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_2",
+        "parent_port": "to_motor_lead_2_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_2_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_2",
+        "parent_port": "to_motor_lead_2_1",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -1689,6 +3232,66 @@
         ]
       },
       {
+        "child": "motor_bell_3",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "motor_3",
+        "parent_port": "to_motor_bell_3",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_3_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_3",
+        "parent_port": "to_motor_lead_3_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "motor_lead_3_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "boom_3",
+        "parent_port": "to_motor_lead_3_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "prop_reference_3",
         "child_port": "root",
         "joint": "revolute",
@@ -1714,7 +3317,7 @@
     "requirement_records": []
   },
   "author": "DMS Institute",
-  "content_sha256": "5c3d7d4c90cd916cbdd8bc9f99a7de12520bc33bef25295c70e2c9e57a748dde",
+  "content_sha256": "a8642d2ac1388cb113d232234eedba1d1999faabed40f1db88fc32ef7dc64956",
   "created_utc": "2026-12-11T00:00:00Z",
   "document_id": "pinion-mini-v0-1",
   "notes": "Compact quadcopter packaging around a 240 g design target. Concept only. Housing and mounting details, measured mass, thrust, radio range and flight testing are open.",

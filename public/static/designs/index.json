@@ -25,133 +25,133 @@
       "id": "pinion-mini",
       "title": "Extra Small Drone v0.1",
       "summary": "Compact quadcopter packaging around a 240 g design target.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/pinion-mini.html",
-      "assembly_guide_url": "pinion-mini-v0-1.md",
+      "assembly_guide_url": "pinion-mini-hardware-v01.md",
       "preview": {
-        "url": "pinion-mini-studio-v01.webp",
+        "url": "pinion-mini-hardware-v01.webp",
         "alt": "Compact quadcopter concept with four rotors and a graphite chassis"
       },
       "package": {
-        "url": "5927a61d96406903be30134ad06612f9e1473b4e73bd4fb5727686861df41731.fdev.zip",
-        "bytes": 25274,
-        "sha256": "5927a61d96406903be30134ad06612f9e1473b4e73bd4fb5727686861df41731"
+        "url": "0375f528006f4933b48667f22aa0948abde791573e04c07c7d53f7fed0af42f2.fdev.zip",
+        "bytes": 28636,
+        "sha256": "0375f528006f4933b48667f22aa0948abde791573e04c07c7d53f7fed0af42f2"
       }
     },
     {
       "id": "actuator-bench",
       "title": "Shared Actuator Bench v0.1",
       "summary": "Reusable fixture for S, M and L actuator prototypes.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/actuator-bench.html",
-      "assembly_guide_url": "actuator-bench-v0-1.md",
+      "assembly_guide_url": "actuator-bench-hardware-v01.md",
       "preview": {
-        "url": "actuator-bench-studio-v01.webp",
+        "url": "actuator-bench-hardware-v01.webp",
         "alt": "Bench fixture concept with three actuator mounts and test levers"
       },
       "package": {
-        "url": "9421b97c1c36d8d922907d6abaebc8786de74b3754ffd32c4bacbc4ef0bd208f.fdev.zip",
-        "bytes": 24410,
-        "sha256": "9421b97c1c36d8d922907d6abaebc8786de74b3754ffd32c4bacbc4ef0bd208f"
+        "url": "025bf9f550d970ba3b73e55e74fdccf0202964de8fcd35bf26b9967b4d96d19c.fdev.zip",
+        "bytes": 27153,
+        "sha256": "025bf9f550d970ba3b73e55e74fdccf0202964de8fcd35bf26b9967b4d96d19c"
       }
     },
     {
       "id": "shared-arm",
       "title": "Shared 10 kg Arm v0.1",
       "summary": "Six-axis arm with 600 mm reach to the nominal load center.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/shared-arm.html",
-      "assembly_guide_url": "shared-arm-v0-1.md",
+      "assembly_guide_url": "shared-arm-hardware-v01.md",
       "preview": {
-        "url": "shared-arm-studio-v01.webp",
+        "url": "shared-arm-hardware-v01.webp",
         "alt": "Six-axis arm concept with a shoulder dock and captured-load tool"
       },
       "package": {
-        "url": "f716c9dbd365e646730dbc68ccdf3dfe7ced12ed9225ed3659e54c9ec7e8bcb1.fdev.zip",
-        "bytes": 24166,
-        "sha256": "f716c9dbd365e646730dbc68ccdf3dfe7ced12ed9225ed3659e54c9ec7e8bcb1"
+        "url": "701b823d4f803ee4a1757ec9efaceab8b2d57bbcefd7f7ed43e46583648148b2.fdev.zip",
+        "bytes": 28549,
+        "sha256": "701b823d4f803ee4a1757ec9efaceab8b2d57bbcefd7f7ed43e46583648148b2"
       }
     },
     {
       "id": "wheeled-dog",
       "title": "Wheeled-Leg Dog v0.1",
       "summary": "Four wheel pods on reusable two-pitch-axis leg layouts with room for optional abduction.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/wheeled-dog.html",
-      "assembly_guide_url": "wheeled-dog-v0-1.md",
+      "assembly_guide_url": "wheeled-dog-hardware-v01.md",
       "preview": {
-        "url": "wheeled-dog-studio-v01.webp",
+        "url": "wheeled-dog-hardware-v01.webp",
         "alt": "Four-legged robot concept with independent wheel pods"
       },
       "package": {
-        "url": "8ccdcccd152c270a90baa06d8b291a15cc64cf15527f52e799e25511ab097799.fdev.zip",
-        "bytes": 25212,
-        "sha256": "8ccdcccd152c270a90baa06d8b291a15cc64cf15527f52e799e25511ab097799"
+        "url": "e7239809dfd0b0524d0405b67d2fcbb2c298231d038e03ef96df3b37cdc6f624.fdev.zip",
+        "bytes": 31425,
+        "sha256": "e7239809dfd0b0524d0405b67d2fcbb2c298231d038e03ef96df3b37cdc6f624"
       }
     },
     {
       "id": "dog-with-arm",
       "title": "Dog With Arm v0.1",
       "summary": "Common 10 kg target arm and raised front dock on the wheeled dog.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/dog-with-arm.html",
-      "assembly_guide_url": "dog-with-arm-v0-1.md",
+      "assembly_guide_url": "dog-with-arm-hardware-v01.md",
       "preview": {
-        "url": "dog-with-arm-studio-v01.webp",
+        "url": "dog-with-arm-hardware-v01.webp",
         "alt": "Wheeled quadruped concept with a front-mounted arm"
       },
       "package": {
-        "url": "b7d2a3d8aa439c44d931f304cfd0ecab294d314cf810b131a10eee305856974f.fdev.zip",
-        "bytes": 27817,
-        "sha256": "b7d2a3d8aa439c44d931f304cfd0ecab294d314cf810b131a10eee305856974f"
+        "url": "510e02b2001872a69d9f58ccd9c4f0c79fa35e0006c30d4fb7e7c76dd7b0d41d.fdev.zip",
+        "bytes": 37831,
+        "sha256": "510e02b2001872a69d9f58ccd9c4f0c79fa35e0006c30d4fb7e7c76dd7b0d41d"
       }
     },
     {
       "id": "centaur",
       "title": "Centaur v0.1",
       "summary": "Two interchangeable arms and a fixed torso on the wheeled base.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/centaur.html",
-      "assembly_guide_url": "centaur-v0-1.md",
+      "assembly_guide_url": "centaur-hardware-v01.md",
       "preview": {
-        "url": "centaur-studio-v01.webp",
+        "url": "centaur-hardware-v01.webp",
         "alt": "Wheeled robot concept with two arms mounted on a fixed torso"
       },
       "package": {
-        "url": "2b0b9b0fdee8f98f009ef5b34ad35ec2c3229ad6c76f2fd713b002e390068265.fdev.zip",
-        "bytes": 29352,
-        "sha256": "2b0b9b0fdee8f98f009ef5b34ad35ec2c3229ad6c76f2fd713b002e390068265"
+        "url": "f2952334cbce583b70a6097ce9626e007340ee3c05807a7e5b935ea45b72b2c6.fdev.zip",
+        "bytes": 43479,
+        "sha256": "f2952334cbce583b70a6097ce9626e007340ee3c05807a7e5b935ea45b72b2c6"
       }
     },
     {
       "id": "humanoid",
       "title": "Humanoid v0.1",
       "summary": "Biped lower body with the same torso and interchangeable arms.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "DMS Institute",
       "physical_validation": false,
       "page_url": "robot-drafts/humanoid.html",
-      "assembly_guide_url": "humanoid-v0-1.md",
+      "assembly_guide_url": "humanoid-hardware-v01.md",
       "preview": {
-        "url": "humanoid-studio-v01.webp",
+        "url": "humanoid-hardware-v01.webp",
         "alt": "Biped concept with a fixed sensor head and two interchangeable arms"
       },
       "package": {
-        "url": "90cf61c09b036215c871bcb8a1c7897b70a37c90de7b5ced7337c6de1dd05386.fdev.zip",
-        "bytes": 29180,
-        "sha256": "90cf61c09b036215c871bcb8a1c7897b70a37c90de7b5ced7337c6de1dd05386"
+        "url": "3ca54f3dc4a5f78e702343d09923f04fefb70201c82ec328e0e72e9fc315da27.fdev.zip",
+        "bytes": 40412,
+        "sha256": "3ca54f3dc4a5f78e702343d09923f04fefb70201c82ec328e0e72e9fc315da27"
       }
     }
   ]

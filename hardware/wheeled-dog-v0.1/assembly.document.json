@@ -24,6 +24,132 @@
           "ports": [
             {
               "designation": "",
+              "id": "to_removable_power_sled",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.07399999999999995
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_retention_handle",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.18,
+                  0.0,
+                  0.09699999999999998
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_front_perception_module",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.353,
+                  0.0,
+                  0.014999999999999958
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_front_optic_-1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.375,
+                  -0.047,
+                  0.014999999999999958
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_front_optic_1",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.375,
+                  0.047,
+                  0.014999999999999958
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_rear_service_panel",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.355,
+                  0.0,
+                  0.011999999999999955
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_rear_power_connector",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.369,
+                  0.034,
+                  0.009999999999999953
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_leg_rr_thigh",
               "kind": "face",
               "parameters": {},
@@ -37,6 +163,24 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.27,
+                  -0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             },
@@ -60,6 +204,24 @@
             },
             {
               "designation": "",
+              "id": "to_leg_rl_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.27,
+                  0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_leg_fr_thigh",
               "kind": "face",
               "parameters": {},
@@ -78,6 +240,24 @@
             },
             {
               "designation": "",
+              "id": "to_leg_fr_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.27,
+                  -0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
               "id": "to_leg_fl_thigh",
               "kind": "face",
               "parameters": {},
@@ -91,6 +271,24 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_hip_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.27,
+                  0.28200000000000003,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -144,6 +342,491 @@
         }
       },
       {
+        "instance_id": "removable_power_sled",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.removable_power_sled",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Removable Power Sled",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.31,
+                0.21,
+                0.048
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "retention_handle",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.retention_handle",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Retention Handle",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.029,
+                0.13,
+                0.028
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "front_perception_module",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.front_perception_module",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Front Perception Module",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.038,
+                0.17,
+                0.053
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "front_optic_-1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.front_optic_-1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Front Optic -1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.01,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0105,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "front_optic_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.front_optic_1",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Front Optic 1",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#467287",
+              "height_m": 0.01,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0105,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "rear_service_panel",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.rear_service_panel",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Rear Service Panel",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.018,
+                0.15,
+                0.065
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "rear_power_connector",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.rear_power_connector",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Rear Power Connector",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#e38b42",
+              "height_m": 0.013,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0115,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
         "instance_id": "leg_rr_thigh",
         "nested_assembly": null,
         "part": {
@@ -191,6 +874,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.22096288290328525,
+                  0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.11048144145164263,
+                  0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -282,6 +1001,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.020481441451642657,
+                  0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -353,6 +1090,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rr_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -383,6 +1138,349 @@
                 "rotation_euler_xyz_rad": [
                   0.0,
                   0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rr_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rr_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rr_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rr_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  3.141592653589793
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rr_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rr_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rr Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
                   0.0
                 ]
               }
@@ -440,6 +1538,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.22096288290328525,
+                  -0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.11048144145164263,
+                  -0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -531,6 +1665,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.020481441451642657,
+                  -0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -602,6 +1754,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_rl_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -632,6 +1802,349 @@
                 "rotation_euler_xyz_rad": [
                   0.0,
                   0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rl_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rl_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rl_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rl_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  3.141592653589793
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_rl_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_rl_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Rl Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
                   0.0
                 ]
               }
@@ -689,6 +2202,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22096288290328525,
+                  0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.11048144145164263,
+                  0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -780,6 +2329,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.020481441451642657,
+                  0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -851,6 +2418,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fr_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  -0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -882,6 +2467,349 @@
                   0.0,
                   0.0,
                   0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fr_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fr_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fr_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fr_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fr_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fr_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fr Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
+                  3.141592653589793
                 ]
               }
             }
@@ -938,6 +2866,42 @@
                   0.0,
                   1.5707963267948966,
                   1.5707963267948966
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_knee_motor",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.22096288290328525,
+                  -0.04199999999999998,
+                  -0.09367712836690201
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_upper_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.11048144145164263,
+                  -0.032999999999999974,
+                  -0.016338564183450976
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
                 ]
               }
             }
@@ -1029,6 +2993,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_lower_wire_0",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.020481441451642657,
+                  -0.030999999999999972,
+                  -0.10366143581654902
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1100,6 +3082,24 @@
                   1.5707963267948966
                 ]
               }
+            },
+            {
+              "designation": "",
+              "id": "to_leg_fl_wheel_hub",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.04099999999999998,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
             }
           ],
           "solids": [
@@ -1138,9 +3138,492 @@
           "standard": "envelope only"
         },
         "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_hip_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fl_hip_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Hip Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.049,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0525,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_knee_motor",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fl_knee_motor",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Knee Motor",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#424d5e",
+              "height_m": 0.04,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.045,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_wheel_hub",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fl_wheel_hub",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Wheel Hub",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#a0a9b4",
+              "height_m": 0.012,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": 0.0415,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_upper_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fl_upper_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Upper Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.24365382884453965,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.4349948885427159,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "leg_fl_lower_wire_0",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "wheeled-dog.leg_fl_lower_wire_0",
+          "mass_kg": null,
+          "material": "unspecified",
+          "name": "Leg Fl Lower Wire 0",
+          "parameters": {
+            "geometry_status": "missing",
+            "procurement": "estimate",
+            "shape_fidelity": "envelope_only"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "root",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#242d39",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "unspecified",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.20544794089585108,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.3700678098916195,
+                  3.141592653589793
+                ]
+              }
+            }
+          ],
+          "standard": "envelope only"
+        },
+        "world_transform": null
       }
     ],
     "mates": [
+      {
+        "child": "removable_power_sled",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_removable_power_sled",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "retention_handle",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_retention_handle",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "front_perception_module",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_front_perception_module",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "front_optic_-1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_front_optic_-1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "front_optic_1",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_front_optic_1",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "rear_service_panel",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_rear_service_panel",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "rear_power_connector",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_rear_power_connector",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
       {
         "child": "leg_rr_thigh",
         "child_port": "root",
@@ -1193,6 +3676,106 @@
         "offset_m": 0.0,
         "parent": "leg_rr_shin",
         "parent_port": "to_leg_rr_wheel_envelope",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_rr_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_thigh",
+        "parent_port": "to_leg_rr_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_wheel_envelope",
+        "parent_port": "to_leg_rr_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_thigh",
+        "parent_port": "to_leg_rr_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rr_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rr_shin",
+        "parent_port": "to_leg_rr_lower_wire_0",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -1262,6 +3845,106 @@
         ]
       },
       {
+        "child": "leg_rl_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_rl_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_thigh",
+        "parent_port": "to_leg_rl_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_wheel_envelope",
+        "parent_port": "to_leg_rl_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_thigh",
+        "parent_port": "to_leg_rl_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_rl_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_rl_shin",
+        "parent_port": "to_leg_rl_lower_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "child": "leg_fr_thigh",
         "child_port": "root",
         "joint": "revolute",
@@ -1313,6 +3996,106 @@
         "offset_m": 0.0,
         "parent": "leg_fr_shin",
         "parent_port": "to_leg_fr_wheel_envelope",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_fr_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_thigh",
+        "parent_port": "to_leg_fr_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_wheel_envelope",
+        "parent_port": "to_leg_fr_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_thigh",
+        "parent_port": "to_leg_fr_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fr_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fr_shin",
+        "parent_port": "to_leg_fr_lower_wire_0",
         "pose": 0.0,
         "role": "tree",
         "roll_rad": 0.0,
@@ -1380,6 +4163,106 @@
           0.0,
           0.0
         ]
+      },
+      {
+        "child": "leg_fl_hip_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "dog_chassis",
+        "parent_port": "to_leg_fl_hip_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_knee_motor",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_thigh",
+        "parent_port": "to_leg_fl_knee_motor",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_wheel_hub",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_wheel_envelope",
+        "parent_port": "to_leg_fl_wheel_hub",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_upper_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_thigh",
+        "parent_port": "to_leg_fl_upper_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "leg_fl_lower_wire_0",
+        "child_port": "root",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "leg_fl_shin",
+        "parent_port": "to_leg_fl_lower_wire_0",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
       }
     ],
     "name": "Wheeled-Leg Dog v0.1",
@@ -1387,7 +4270,7 @@
     "requirement_records": []
   },
   "author": "DMS Institute",
-  "content_sha256": "58818c292f77c084ef4a78fd776eddb8dfc6e1c20ddbc2e0fea9fc915116165a",
+  "content_sha256": "63e99841357e7b17115390ba5046f88d4988d3a3c44eff9f9a5800e7dad64b77",
   "created_utc": "2026-12-11T00:00:00Z",
   "document_id": "wheeled-dog-v0-1",
   "notes": "Four wheel pods on reusable two-pitch-axis leg layouts with room for optional abduction. Concept only. Loaded placement, braking, lateral stability, obstacle negotiation and actuator qualification are open.",

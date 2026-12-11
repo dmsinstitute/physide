@@ -57,13 +57,14 @@ def draft_page(item):
     <p class="breadcrumb"><a href="/designs/">Hardware Repository</a></p>
     <h1>{title}</h1>
     <p class="lede">{summary}</p>
+    <p>Hardware layout draft · Fabrication and physical testing pending</p>
     <div class="hwr-product-actions">
       <a class="button button-primary" href="/static/designs/{archive}" download>Download Franklin package</a>
       <a href="/static/designs/{guide}">Design notes</a>
       <a href="/static/designs/robot-line-budget.json">Shared parts budget</a>
     </div>
   </div>
-{hero(img, alt, "Concept render from the draft assembly. Fabrication, assembly and physical tests are pending.")}
+{hero(img, alt, "Render of the hardware layout draft. Housings and cable runs show proposed packaging.")}
 </main>
 </body>
 </html>
@@ -73,6 +74,8 @@ def draft_page(item):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("renders", type=Path)
+    parser.add_argument("--suffix", default="studio-v01")
+    parser.add_argument("--skip-wren", action="store_true")
     args = parser.parse_args()
     index = ASSETS / "index.json"
     data = json.loads(index.read_text())
@@ -80,7 +83,9 @@ if __name__ == "__main__":
     grid_text = grid.read_text()
     for item in data["designs"]:
         slug = item["id"]
-        new = f"{slug}-studio-v01.webp"
+        if args.skip_wren and slug == "wren-4":
+            continue
+        new = f"{slug}-{args.suffix}.webp"
         with Image.open(args.renders / f"{slug}.png") as im:
             assert im.size == (1200, 750), slug
             im.convert("RGB").save(ASSETS / new, "WEBP", quality=91, method=6)
